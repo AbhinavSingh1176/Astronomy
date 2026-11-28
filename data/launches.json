@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-28T07:56:59.163Z",
+ "fetched": "2026-11-28T20:13:27.335Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -29,7 +29,7 @@
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
    "name": "Falcon 9 Block 5 | USSF-380",
-   "net": "2026-11-29T04:39:03.000Z",
+   "net": "2026-11-29T06:26:45.000Z",
    "win": [
     "2026-11-29T04:39:00.000Z",
     "2026-11-29T08:39:00.000Z"
@@ -53,12 +53,12 @@
   {
    "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-   "net": "2026-11-29T15:47:00.000Z",
+   "net": "2026-11-29T15:47:23.000Z",
    "win": [
-    "2026-11-29T15:47:00.000Z",
-    "2026-11-29T15:47:00.000Z"
+    "2026-11-29T15:47:23.000Z",
+    "2026-11-29T15:47:23.000Z"
    ],
-   "prec": "Minute",
+   "prec": "Second",
    "status": "Go",
    "statusName": "Go for Launch",
    "provider": "SpaceX",

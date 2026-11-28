@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-28T07:56:56.347Z",
+ "fetched": "2026-11-28T20:13:25.997Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,56 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "57d6f4e8f0ae",
+   "t": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+   "site": "Spaceflight Now",
+   "date": "2026-11-28T19:17:04.000Z",
+   "sum": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
+   "desk": "launch",
+   "who": [
+    "NASA",
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "26b8bbed4ddb",
+   "t": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
+   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+   "site": "Spaceflight Now",
+   "date": "2026-11-28T14:05:09.000Z",
+   "sum": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled during a window that opens at 8:39 p.m. PST / 11:39 p.m. EST on Nov. 28 (0439 UTC on Nov. 29).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "321de432c6e4",
+   "t": "NASA’s Giant Pressure Cooker Reveals How Venus Hides Clues to Its Potential Watery Past",
+   "url": "https://www.universetoday.com/articles/nasas-giant-pressure-cooker-reveals-how-venus-hides-clues-to-its-potential-watery-past",
+   "site": "Universe Today",
+   "date": "2026-11-28T11:30:34.000Z",
+   "sum": "Venus will be drawing a lot of attention in the near future. So far, no spacecraft has survived on its surface for more than a few hours, and that was back in the 1970s and ‘80s. But a series of new missions coming up should give us a clearer picture of what exactly exists on the surface there. And a new paper, available in The Planetary Science Journal from Sara Taeko Port, a postdoc researcher at the University of…",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "bd7de2445889",
+   "t": "Rocket Lab Electron launch marks new record for small-lift rocket",
+   "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+   "site": "Spaceflight Now",
+   "date": "2026-11-28T10:11:47.000Z",
+   "sum": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
+   "desk": "launch",
+   "who": [
+    "JAXA",
+    "Rocket Lab"
+   ]
+  },
   {
    "id": "3faa9475649e",
    "t": "HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System",
@@ -477,16 +527,6 @@
    "who": []
   },
   {
-   "id": "9ab83d7ee14a",
-   "t": "Comet Encke's Shape and Heat Revealed in Thermal Glow",
-   "url": "https://www.universetoday.com/articles/comet-enckes-shape-and-heat-revealed-in-thermal-glow",
-   "site": "Universe Today",
-   "date": "2026-11-25T09:45:07.000Z",
-   "sum": "Comets are time capsules of the origins of the solar system, containing materials that have existed for billions of years. While comets primarily orbit in the farthest reaches of the solar system, specifically the Kuiper Belt or Oort Cloud, some make their way closer to the Sun. When this happens, the increased heat cause cometary icy material to evaporate, producing a spectacular tail while also revealing the rocky…",
-   "desk": "launch",
-   "who": []
-  },
-  {
    "id": "cecb33e1b7ed",
    "t": "Georgia’s Pecan Belt",
    "url": "https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt/",
@@ -881,30 +921,6 @@
    "desk": "astronomy",
    "who": [
     "NASA"
-   ]
-  },
-  {
-   "id": "3f6729e1f5d8",
-   "t": "Laser Focus at the Top of the World",
-   "url": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
-   "site": "NASA",
-   "date": "2026-11-23T05:01:00.000Z",
-   "sum": "A next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape, has debuted in Svalbard, Norway.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "fc3f35dac0ed",
-   "t": "China details its path to a crewed Moon landing before 2030",
-   "url": "https://www.nasaspaceflight.com/2026/11/china-roundup-2026-11/",
-   "site": "NASASpaceflight",
-   "date": "2026-11-22T22:31:24.000Z",
-   "sum": "China has set out its most detailed roadmap yet for landing astronauts on the Moon… The post China details its path to a crewed Moon landing before 2030 appeared first on NASASpaceFlight.com.",
-   "desk": "missions",
-   "who": [
-    "CNSA"
    ]
   },
   {
