@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-28T07:56:55.524Z",
+ "fetched": "2026-11-29T20:38:53.032Z",
  "source": "arXiv API (export.arxiv.org)",
  "papers": [
   {
@@ -2402,19 +2402,6 @@
    "cat": "astro-ph.CO",
    "abs": "Lattice simulations are a powerful tool for studying the nonlinear evolution of inflationary fluctuations. The exponential expansion, however, makes it challenging to cover a broad range of scales relevant for the dynamics, limiting how many e-folds a single fixed grid can follow. We develop a three-dimensional zoom-in lattice method to follow inflationary fluctuations over a broad range of scales from the adiabatic subhorizon regime through horizon crossing. Every few e-folds, the grid is refined into one or more subgrids, with small-scale power injected and large-scale fluctuations inherited from previous generations. Each zoom shifts the resolved band while keeping its dynamic range fixed. This extends the duration over which lattice simulations can follow inflationary fluctuations from a few e-folds to tens of e-folds. In a Starobinsky benchmark evolved for 50 e-folds, the curvature power spectrum agrees with linear theory. In a model with an oscillatory feature, the zoom-in simulations recover the peak seen in a high-resolution fixed-grid run and show scale-dependent non-Gaussianity.",
    "comment": "23 pages, 12 figures, 3 tables",
-   "jref": "",
-   "doi": ""
-  },
-  {
-   "id": "2611.32729",
-   "t": "A Gauge Pathway to an Ultralight Axion through a Hidden Portal",
-   "by": [
-    "Claudio Corianø`"
-   ],
-   "date": "2026-11-24",
-   "cat": "hep-ph",
-   "abs": "We study a gauge realization of an ultralight axion with a hidden $SU(2)$ interaction, an Abelian vector portal, a charged Higgs and a Stückelberg field. The vector absorbs one scalar combination and leaves a physical phase. Its normalization is fixed by the Higgs and Stückelberg scales, while hidden confinement generates its mass. Keeping this phase ultralight requires an additional symmetry: the displayed gauge charges alone allow large phase-dependent scalar interactions. We quantify the suppression required of these interactions. Pure-$SU(2)$ lattice results relate the susceptibility to physical confinement scales; one- and two-loop running illustrate the dependence on the chosen high-energy coupling. We derive the coherent radiation-era density and exhibit an initial angle giving the reference dark-matter abundance for $F_χ\\simeq10^{17}\\,\\GeV$ and zero-temperature mass $m_{χ,0}=3\\times10^{-20}\\,\\eV$. We follow the confined population through number-changing and number-conserving limits and bound its energy contribution. An illustrative inflaton background satisfies the stated vacuum and isocurvature tests, conditional on control of a large portal correction to its potential. Its cold hidden history requires a hidden-to-visible reheating fraction near $5\\times10^{-12}$, whose microscopic origin remains an input. A second, gauge-anomaly-free model gives the same physical phase scale using two charged Higgs singlets. These constructions specify conditional cosmological examples and the additional protection and reheating mechanisms needed to complete them.",
-   "comment": "39 pages, 2 figures",
    "jref": "",
    "doi": ""
   },
@@ -4997,6 +4984,23 @@
    "cat": "astro-ph.CO",
    "abs": "End-to-end uncertainty propagation in scientific inference often requires repeated evaluation of coupled simulators spanning multiple physical domains, often at prohibitive computational cost. Global 21-cm cosmology is an extreme example: a millikelvin cosmological signal must be separated from radio foregrounds and instrumental effects four orders of magnitude larger, making inference acutely sensitive to model misspecification. Reliable recovery is therefore contingent on an exceptionally accurate model that jointly propagates uncertainty through the complete observational chain. We present a differentiable, GPU-accelerated hybrid forward model combining neural emulation of the cosmological signal, a physics-informed multi-resolution parameterisation of the galactic foregrounds, and a linear surrogate model of the antenna. This unifies simulators spanning astrophysics and computational electromagnetics while reducing evaluation time by a factor of $7.2\\times10^{7}$. Using GPU-accelerated Nested Slice Sampling, we benchmark the framework across 100 unseen signal realisations and find that 94 injected profiles lie entirely within their corresponding 95% credible bands. Together, the simulator and reference Nested Slice Sampling results provide a demanding benchmark of posterior calibration, mode coverage, and evidence accuracy across next-generation stochastic samplers, simulation-based inference, and variational inference frameworks.",
    "comment": "25 pages, 4 figures, Accepted at the Sim2Science, NeurIPS 2026",
+   "jref": "",
+   "doi": ""
+  },
+  {
+   "id": "2611.30437",
+   "t": "Post-Newtonian expansion of the energy and angular momentum flux radiated to infinity: Eccentric-equatorial orbits about a Kerr black hole",
+   "by": [
+    "Jezreel C. Castillo",
+    "Christopher Munna",
+    "Zachary Nasipak",
+    "J. David Brown",
+    "Charles R. Evans"
+   ],
+   "date": "2026-11-23",
+   "cat": "gr-qc",
+   "abs": "We present analytical expressions for the energy and angular momentum fluxes radiated to infinity by a (nonspinning) point mass in an eccentric-equatorial orbit about a Kerr black hole. These results build upon our previous work involving point masses on eccentric orbits about a Schwarzschild black hole. We now adopt the Teukolsky formalism in first-order black hole perturbation theory to extend our methods to Kerr. We obtain the expressions using the method of Mano, Suzuki, and Takasugi, which provides infinite-series analytical solutions to the Teukolsky equation that we generate using Mathematica. The expressions presented are obtained as a double expansion in the post-Newtonian (PN) compactness parameter $1/p$, where $p$ is the dimensionless semi-latus rectum, and in the eccentricity $e$, up to 10PN and $e^{20}$, extending beyond prior 6PN and $e^{16}$ results available for generic orbits. We characterize how the PN flux coefficients depend on the black hole spin $a$ and $e$, and find a set of spin-dependent components that can be resummed as closed-form expressions in $e$. The analytical expressions are then validated with numerical comparisons against high-precision sample results from an independent Teukolsky code and with a broader set of numerically interpolated values derived from a flux data set produced with the same code. For $a=0.9M$, the numerically evaluated 10PN fluxes match current interpolated flux grids ($\\sim10^{-7}$) for $p\\gtrsim20$ to $75$ as $e$ ranges from $0.1$ to $0.7$, where they could replace Teukolsky-code results.",
+   "comment": "23 pages, 3 figures",
    "jref": "",
    "doi": ""
   }

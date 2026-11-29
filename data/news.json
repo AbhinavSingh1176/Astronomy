@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29T07:37:05.680Z",
+ "fetched": "2026-11-29T20:38:53.682Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,40 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "42d7d1f9da4b",
+   "t": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "site": "NASA",
+   "date": "2026-11-29T20:17:39.000Z",
+   "sum": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "3f08b98fd35f",
+   "t": "What’s Happening in Space Policy November 29-December 5, 2026",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-11-29T18:38:06.000Z",
+   "sum": "Here is SpacePolicyOnline.com’s list of space policy events for the week of November 29-December 5, 2026 and any insight we can offer about them. The House and Senate are in […]",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "9db442e45cb0",
+   "t": "Can Orbital AI Data Centers Ever Beat Earth on Price?",
+   "url": "https://www.universetoday.com/articles/can-orbital-ai-data-centers-ever-beat-earth-on-price",
+   "site": "Universe Today",
+   "date": "2026-11-29T12:05:24.000Z",
+   "sum": "Over the past few days we’ve been covering a series of papers by Dr. Slava Turyshev, a physicist at NASA’s Jet Propulsion Laboratory, about the realities of orbital data centers. After looking at the launch feasibility, replacement cost, and possibility of powering them via nuclear reactors, a final paper ties them all together to answer the core question of whether we should build these data centers at all – will…",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "71c975191447",
    "t": "New Model Suggests Earth-Class Planet Lurks Beyond Pluto",
@@ -435,18 +469,6 @@
    "sum": "Observations by the Event Horizon Telescope Collaboration resolved the innermost region of the blazar 3C 279 powerful jet emitted in unprecedented detail.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "157b60a92812",
-   "t": "The Physics Wall Facing Orbital AI Data Centers",
-   "url": "https://www.universetoday.com/articles/the-physics-wall-facing-orbital-ai-data-centers",
-   "site": "Universe Today",
-   "date": "2026-11-25T19:36:56.000Z",
-   "sum": "Basing entire business plans on back-of-the-envelope calculations might not seem like the best idea. However, according to a new paper available in preprint on arXiv by Dr. Slava Turyshev of NASA’s Jet Propulsion Laboratory, that is precisely what the companies touting orbital AI data centers are doing. While on paper, the math looks good, the physical constraints of actually utilizing all the processing power and…",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "ecb5d293ef4c",
@@ -878,30 +900,6 @@
    "sum": "This Nov. 19, 2026, image shows gastric microtumors grown within an Encapsulates biochip. The Encapsulate-1 investigation studies patient-derived tumor samples aboard the International Space Station to better understand how cancer cells move and interact in microgravity. The results could help researchers develop further testing to predict a patient’s risk of metastasis and support more personalized […]",
    "desk": "missions",
    "who": []
-  },
-  {
-   "id": "d7229f632137",
-   "t": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
-   "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
-   "site": "NASA",
-   "date": "2026-11-23T17:23:50.000Z",
-   "sum": "NASA is seeking industry partners to develop and test the first nuclear reactor designed to provide electricity on the Moon, a major step toward establishing a sustained human presence on the lunar surface. Lunar Reactor-1 (LR-1) will be a small fission power system that will generate 20 kilowatts of electricity, enough to power approximately 16 […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "bac9e080d06b",
-   "t": "NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space",
-   "url": "https://www.nasa.gov/missions/europa-clipper/nasa-documentary-captures-europa-clippers-journey-into-deep-space/",
-   "site": "NASA",
-   "date": "2026-11-23T16:08:23.000Z",
-   "sum": "NASA invites the world behind the scenes to witness the story of Europa Clipper’s journey from a far-off vision to a cutting-edge deep space exploration mission with the release of the agency’s newest documentary, “The Europa Concept.” The documentary will air on NASA+, the NASA app, and the agency’s website starting Monday, Nov. 23, and […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "27d18c82bf6d",
