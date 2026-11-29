@@ -2,6 +2,30 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2611-34789",
+   "arxiv": "2611.34789",
+   "t": "The THESAN-ZOOM project: interpreting candidate Population III-enriched absorption line systems during reionization",
+   "by": "Giulia Pruto, Laura Keating, Rahul Kannan and 7 others",
+   "date": "2026-11-25",
+   "added": "2026-11-29",
+   "cat": "astro-ph.GA",
+   "status": "23 pages, 15 figures, submitted to MNRAS",
+   "url": "https://arxiv.org/abs/2611.34789",
+   "one": "Our results indicate that a single abundance ratio plane, such as the commonly used [Si/O] vs. [C/O], cannot conclusively distinguish Pop III enrichment from enrichment by subsequent populations of stars.",
+   "q": "With JWST, metal absorption lines are now being detected at increasingly high redshift, where signatures of the first generation of stars (Population III) may be observable. Interpreting observations of possible Pop III-enriched gas is challenging, as metals released by stars inevitably mix with pristine gas accreting onto galaxies and recycled gas from different episodes of star formation.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "population-iii",
+    "redshift",
+    "reionisation"
+   ],
+   "links": []
+  },
+  {
    "id": "2611-33798",
    "arxiv": "2611.33798",
    "t": "Less massive black holes in faint hosts: SED fitting of Little Red Dots within the Black Hole Star scenario",
@@ -319,6 +343,76 @@
    ],
    "links": [
     "canon:hewish-1968"
+   ]
+  },
+  {
+   "id": "2611-31419",
+   "arxiv": "2611.31419",
+   "t": "A New Population of Jovian Exoplanets Suitable For Direct Imaging with the Habitable Worlds Observatory, the Roman Coronagraph, and ELTs Identified from HARPS Radial-Velocity Data and Hipparcos-Gaia Astrometry",
+   "by": "Jie Li, Thayne Currie, Yiting Li and 5 others",
+   "date": "2026-11-23",
+   "added": "2026-11-29",
+   "cat": "astro-ph.EP",
+   "status": "29 pages, 8 figures, 8 tables; submitted for publication to AJ on Sept 18, 2026; revised to address referee comments and resubmitted. Zenodo link to full set of files for target analysis will be made available in the near future",
+   "url": "https://arxiv.org/abs/2611.31419",
+   "one": "It provides a new sample of targets for future direct-imaging observations, and shows a path forward for timely vetting of targets for exo-Earth imaging with the Habitable Worlds Observatory.",
+   "q": "We jointly analyze archival radial-velocity data from the HARPS spectrograph and astrometry from Hipparcos and Gaia to identify and constrain the dynamical properties of new and known long-period jovian exoplanets. Our search yields 14 new confirmed planets with masses of 0.04--6.1 M_Jup and semimajor axes of 0.1--12.6 au.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Planets include a super-Jupiter in a near-Saturn-like orbit producing a strong astrometric acceleration (HIP 669 b), an eccentric Jupiter around a K star with a modest acceleration (HIP 39039 b), a 74-day-orbit warm Neptune (HIP 64550 b), and a giant planet around a Tier A Habitable Worlds Observatory target that may endanger any habitable zone Earth (HIP 17378 b)."
+    ],
+    [
+     "From the abstract (2)",
+     "Our modeling also constrains the dynamical masses and orbits for 32 previously known radial-velocity-discovered planets."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "coronagraph",
+    "spectrum"
+   ],
+   "links": [
+    "obj:jupiter",
+    "obj:saturn",
+    "canon:mayor-queloz-1995"
+   ]
+  },
+  {
+   "id": "2611-30643",
+   "arxiv": "2611.30643",
+   "t": "Stars on the ascending helium giant branch: II. A metal-rich luminous helium sdO gone astray",
+   "by": "M. Pritzkuleit, M. Dorsch, M. Miller Bertolami and 5 others",
+   "date": "2026-11-23",
+   "added": "2026-11-29",
+   "cat": "astro-ph.SR",
+   "status": "Accepted for publication in Astronomy & Astrophysics. 15 pages, 10 figures, 3 tables",
+   "url": "https://arxiv.org/abs/2611.30643",
+   "one": "Its orbit, with a pericentre of ~3.5 kpc, together with its high metallicity suggests that G5369 most likely originated in the inner Galaxy.",
+   "q": "Hot subdwarf stars with masses above ~0.7~M☉ expand after core helium exhaustion and ascend the helium giant branch before entering the white dwarf (WD) cooling track. In the first paper of this series, we identified the luminous helium-rich hot subdwarf HE~1518-0948 (HE~1518) as the product of a massive He-WD+He-WD merger in this evolutionary phase.",
+   "how": "Here we present a detailed analysis of a second luminous helium-rich O-type hot subdwarf (He-sdO), Gaia~DR3~5369742867090186624 (G5369).",
+   "found": [
+    [
+     "From the abstract (1)",
+     "We derive an effective temperature of 55~000±2500~K, a surface gravity of logg = 4.85±0.15, and an upper limit on the hydrogen abundance of log(n_He/n_H)>2.5."
+    ],
+    [
+     "From the abstract (2)",
+     "The close similarity of its atmospheric parameters and its helium and carbon abundances to those of HE~1518 indicates that G5369 is also likely the product of a massive He-WD+He-WD merger."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "parsec",
+    "white-dwarf"
+   ],
+   "links": [
+    "canon:gaia-2016"
    ]
   },
   {

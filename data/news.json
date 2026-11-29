@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-28T20:13:25.997Z",
+ "fetched": "2026-11-29T07:37:05.680Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,48 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "71c975191447",
+   "t": "New Model Suggests Earth-Class Planet Lurks Beyond Pluto",
+   "url": "https://www.universetoday.com/articles/new-model-suggests-earth-class-planet-lurks-beyond-pluto",
+   "site": "Universe Today",
+   "date": "2026-11-29T03:14:56.000Z",
+   "sum": "The longstanding hypothesis that “Planet Nine” exists in the far reaches of the solar system beyond the orbit of Neptune has torn apart the scientific community. This is based on formation and evolution models of the solar system beyond 50 astronomical units (AU), which is considered the outer edge of the main Kuiper Belt, potentially revealing the existing of a large planetary object. For context, the planet…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "3582425fcc8f",
+   "t": "The Outer Solar System May Have Provided Earth's \"Core Carbon\"",
+   "url": "https://www.universetoday.com/articles/the-outer-solar-system-may-have-provided-earths-core-carbon",
+   "site": "Universe Today",
+   "date": "2026-11-29T02:22:18.000Z",
+   "sum": "A research team that includes Yale cosmochemist Damanveer Grewal makes the first observational estimate of the isotopic composition of carbon in Earth’s core.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "c961af855020",
+   "t": "Exploding Microscopic Black Holes Warmed Young Universe",
+   "url": "https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe",
+   "site": "Universe Today",
+   "date": "2026-11-29T00:22:47.000Z",
+   "sum": "Understanding the origin and evolution of black holes is quite endeavor, including how they form, behave, what they’re made of, what happens when they collide, and even what happens if you fall into one. But now imagine trying to understand black holes of the early universe, known as primordial black holes, and how they behaved almost immediately after the Big Bang. How did they contribute to the formation and…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "7fa8e37ca933",
+   "t": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+   "site": "NASASpaceflight",
+   "date": "2026-11-28T21:44:33.000Z",
+   "sum": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo… The post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
   {
    "id": "57d6f4e8f0ae",
    "t": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
@@ -453,16 +495,6 @@
    ]
   },
   {
-   "id": "f2c96cf1e648",
-   "t": "ALMA Reveals a Dying Star's Final Breath, Encoded In a Giant Ring of Gas",
-   "url": "https://www.universetoday.com/articles/alma-reveals-a-dying-stars-final-breath-encoded-in-a-giant-ring-of-gas",
-   "site": "Universe Today",
-   "date": "2026-11-25T17:24:35.000Z",
-   "sum": "About 6,500 years ago, a dying star emitted its final thermal pulse. That dying breath created a giant ring of gas detected by ALMA. Then only 700 years ago, the star formed an hourglass nebula. Theory predicted this, but this is the first direct evidence supporting it.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "2ce157bbec38",
    "t": "Uranus Joins the Thanksgiving Feast",
    "url": "https://skyandtelescope.org/astronomy-news/uranus-joins-the-thanksgiving-feast/",
@@ -495,16 +527,6 @@
    "who": []
   },
   {
-   "id": "5bfb69bf9021",
-   "t": "Using Lunar Craters as Free Radiation Shields for Moon Base Nuclear Reactors",
-   "url": "https://www.universetoday.com/articles/using-lunar-craters-as-free-radiation-shields-for-moon-base-nuclear-reactors",
-   "site": "Universe Today",
-   "date": "2026-11-25T16:03:13.000Z",
-   "sum": "Powering any future lunar base is a massive engineering challenge. The two-week lunar night can drain batteries charged by solar panels during the two-week day, if the batteries themselves can even withstand the freezing temperatures that go along with it. So, for decades at this point, engineers have planned to use a nuclear reactor to at least partially power any future human settlement on the Moon. A new paper…",
-   "desk": "other",
-   "who": []
-  },
-  {
    "id": "1d9cf67cf255",
    "t": "NASA’s Hubble Views Ocean of Stars in Groundwork for Roman",
    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/",
@@ -515,16 +537,6 @@
    "who": [
     "NASA"
    ]
-  },
-  {
-   "id": "87b8109efa24",
-   "t": "A New Discovery is Re-Drawing the Map of the Milky Way",
-   "url": "https://www.universetoday.com/articles/a-new-discovery-is-re-drawing-the-map-of-the-milky-way",
-   "site": "Universe Today",
-   "date": "2026-11-25T13:13:45.000Z",
-   "sum": "New research shows that star formation is occurring in the Milky Way's central bar. This goes against previous research, and against observations of other barred spiral galaxies. The discovery by a PhD student shows a vast rotating structure of stars near the centre of our Galaxy is driving enormous shock fronts through clouds of gas, compressing them and creating conditions for new stars to form.",
-   "desk": "astronomy",
-   "who": []
   },
   {
    "id": "cecb33e1b7ed",
@@ -900,28 +912,6 @@
    "sum": "Wispy blue ribbons of stellar matter float deep in the cosmos, appearing like the waving tails of betta fish. This stunning snapshot features the best, most detailed view of supernova remnant SNR G295.5+09.7 to date. It was captured by the U.S. Department of Energy-fabricated Dark Energy Camera, mounted on the U.S. National Science Foundation Víctor M. Blanco 4-meter Telescope at Cerro Tololo Inter-American…",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "bc82422266c7",
-   "t": "Eutelsat Wins $60 Million US Space Force Contract",
-   "url": "https://europeanspaceflight.com/eutelsat-wins-60-million-us-space-force-contract/",
-   "site": "European Spaceflight",
-   "date": "2026-11-23T15:02:19.000Z",
-   "sum": "The US arm of European satellite operator Eutelsat has secured a two-year contract worth more than $60 million to provide satellite communications services to the US armed forces. Announced on 17 November, the contract covers the provision of satellite connectivity through Eutelsat’s OneWeb low Earth orbit constellation, alternative positioning, navigation and timing (PNT) capabilities, and […] The post Eutelsat…",
-   "desk": "policy",
-   "who": []
-  },
-  {
-   "id": "67813de0a1c8",
-   "t": "NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution",
-   "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
-   "site": "NASA",
-   "date": "2026-11-23T15:00:00.000Z",
-   "sum": "NASA’s James Webb Space Telescope has painted a vibrant tapestry of the legendary supernova remnant Cassiopeia A (Cas A). Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and will eventually seed a new generation of stars and planets. This high-resolution, mid-infrared observation from Webb […]",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "4254262d52d5",
