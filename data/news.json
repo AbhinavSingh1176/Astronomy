@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29T20:38:53.682Z",
+ "fetched": "2026-11-30T08:34:58.784Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,38 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "ab6a375bb974",
+   "t": "Alpenglow Bathes Himalayas in Gold",
+   "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+   "site": "NASA",
+   "date": "2026-11-30T05:01:00.000Z",
+   "sum": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "7752e6db247d",
+   "t": "Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar",
+   "url": "https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar",
+   "site": "Universe Today",
+   "date": "2026-11-30T02:17:39.000Z",
+   "sum": "Universe Today has had the recent privilege of exploring several groundbreaking studies regarding black holes in the early universe, including the relationship between primordial black holes and young stars and microscopic black holes reheating the early universe. To complement these incredible studies, we now explore supermassive black holes of the early universe, which was recently published in the journal Science…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "5940d85ee1d3",
+   "t": "Pakistan’s First Astronaut Returns to Earth on Shenzhou-23",
+   "url": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-11-30T01:49:25.000Z",
+   "sum": "Pakistan’s first astronaut returned to Earth today after 5 days on China’s Tiangong space station. Muhammad Zeeshan Ali launched on Tuesday (EST) on Shenzhou-24 with two Chinese taikonauts and came […]",
+   "desk": "launch",
+   "who": [
+    "CNSA"
+   ]
+  },
   {
    "id": "42d7d1f9da4b",
    "t": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
@@ -461,16 +493,6 @@
    "who": []
   },
   {
-   "id": "772cb48c4e8e",
-   "t": "The Event Horizon Telescope Views the Dynamics and Geometry of a Black Hole Jet in Extreme Detail",
-   "url": "https://www.universetoday.com/articles/the-event-horizon-telescope-views-the-dynamics-and-geometry-of-a-black-hole-jet-in-extreme-detailele",
-   "site": "Universe Today",
-   "date": "2026-11-25T20:25:00.000Z",
-   "sum": "Observations by the Event Horizon Telescope Collaboration resolved the innermost region of the blazar 3C 279 powerful jet emitted in unprecedented detail.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "ecb5d293ef4c",
    "t": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
    "url": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
@@ -868,38 +890,6 @@
    "who": [
     "NASA"
    ]
-  },
-  {
-   "id": "3f6e6e0248b4",
-   "t": "Russia will launch a routine ISS supply mission tomorrow—apparently, it's a big secret",
-   "url": "https://arstechnica.com/space/2026/11/russia-will-launch-a-routine-iss-supply-mission-tomorrow-apparently-its-a-big-secret/",
-   "site": "Arstechnica",
-   "date": "2026-11-23T20:34:51.000Z",
-   "sum": "\"I would ask you to please reach out to Roscosmos directly.\"",
-   "desk": "launch",
-   "who": [
-    "Roscosmos"
-   ]
-  },
-  {
-   "id": "216c428804e1",
-   "t": "As it happened: NG-25 preview news teleconference",
-   "url": "https://spaceflightnow.com/2026/11/23/as-it-happened-ng-25-preview-news-teleconference/",
-   "site": "Spaceflight Now",
-   "date": "2026-11-23T18:00:35.000Z",
-   "sum": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "25af7379426c",
-   "t": "Studying Cancer Cells in Microgravity",
-   "url": "https://www.nasa.gov/image-article/studying-cancer-cells-in-microgravity/",
-   "site": "NASA",
-   "date": "2026-11-23T17:28:37.000Z",
-   "sum": "This Nov. 19, 2026, image shows gastric microtumors grown within an Encapsulates biochip. The Encapsulate-1 investigation studies patient-derived tumor samples aboard the International Space Station to better understand how cancer cells move and interact in microgravity. The results could help researchers develop further testing to predict a patient’s risk of metastasis and support more personalized […]",
-   "desk": "missions",
-   "who": []
   },
   {
    "id": "27d18c82bf6d",

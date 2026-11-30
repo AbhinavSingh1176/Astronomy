@@ -2,6 +2,108 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2611-36596",
+   "arxiv": "2611.36596",
+   "t": "Revisiting the electromagnetic perspective on the black hole mass distribution",
+   "by": "Aina S. Nambena, Fabian R. N. Schneider, Eva Laplace and 4 others",
+   "date": "2026-11-26",
+   "added": "2026-11-30",
+   "cat": "astro-ph.HE",
+   "status": "12 pages, 6 figures, 3 tables. Accepted for publication in Astronomy & Astrophysics (A&A)",
+   "url": "https://arxiv.org/abs/2611.36596",
+   "one": "Across all models, we find a dominant component at 5-10M☉, encompassing about half of the systems.",
+   "q": "Gravitational wave (GW) detections have opened a new window into our Universe, offering unprecedented insights into stellar-mass black holes (BHs), while electromagnetic (EM) searches provide a complementary perspective. This gap does not appear in GW observations.",
+   "how": "Previous EM studies suggested a mass gap between the most massive neutron stars (NSs) and the least massive BHs, based on 20 BH mass measurements. Here, we compile an updated sample of 40 BHs with known masses from X-ray binaries, inert BH binary systems, and one microlensing event, doubling the previous EM sample.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "This peak is well described by a Gaussian with μ= 8.2_-0.5^+0.5M☉ and σ=2.6_-0.4^+0.5M☉."
+    ],
+    [
+     "From the abstract (2)",
+     "Below 5M☉, the BH mass distribution declines smoothly and shows no evidence for a sharp NS-BH mass gap."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-wave",
+    "neutron-star"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2611-35579",
+   "arxiv": "2611.35579",
+   "t": "The Search for DB Double White Dwarf Binary Candidates from DESI, SDSS, and LAMOST",
+   "by": "Keyan Li, Huahui Yan, Jingkun Zhao and Gang Zhao",
+   "date": "2026-11-26",
+   "added": "2026-11-30",
+   "cat": "astro-ph.SR",
+   "status": "Accepted for publication in ApJ",
+   "url": "https://arxiv.org/abs/2611.35579",
+   "one": "Follow-up spectroscopic observations are required to confirm these candidates and to constrain their orbital parameters.",
+   "q": "Double white dwarfs (DWDs) are candidate progenitors of Type Ia supernovae and promising Galactic gravitational wave sources. Previous large-scale radial velocity (RV) variability searches for DWDs have been restricted almost exclusively to hydrogen-atmosphere (DA) white dwarfs (WDs), leaving the helium-atmosphere (DB) essentially unexplored.",
+   "how": "We present the first systematic search for RV-variable DB WDs and DB DWD binary candidates.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Our initial sample is taken from the DB WD catalogue classified from DESI DR1, which we crossmatched with LAMOST DR13 and SDSS DR20 (including the SDSS-V daily spectra) to collect multi-epoch spectra."
+    ],
+    [
+     "From the abstract (2)",
+     "We measured RVs from the spectra by template fitting, and assessed the significance of RV variability with a χ²-based test, selecting candidates with -logp > 3."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "gravitational-wave",
+    "radial-velocity",
+    "spectrum",
+    "supernova"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2611-35331",
+   "arxiv": "2611.35331",
+   "t": "A Featureless JWST NIRISS/SOSS Spectrum Reveals No Primary Atmosphere on the Hot Super-Earth TOI-1685b and Suggests Sequestration of Light Elements in the Interior",
+   "by": "Hanna Adamski, Hilke E. Schlichting, Bjorn Benneke and 11 others",
+   "date": "2026-11-25",
+   "added": "2026-11-30",
+   "cat": "astro-ph.EP",
+   "status": "26 pages, 11 figures. Accepted for publication in ApJ",
+   "url": "https://arxiv.org/abs/2611.35331",
+   "one": "Despite uncertainties of 20 ppm for 30-nm bins, we detect no spectral features beyond a broad trend attributable to stellar contamination.",
+   "q": "The frequency and properties of atmospheres around close-in rocky planets orbiting late-type stars remain poorly understood. Transmission spectroscopy provides a means of searching for such atmospheres by identifying atomic and molecular absorption features.",
+   "how": "Here, we present the first JWST NIRISS/SOSS (0.6-2.8μm) transmission spectrum of the hot (T_eq ~1060 K), short-period super-Earth TOI-1685b (Mₚ = 3.03±0.33 M⊕, Rₚ = 1.43±0.04 R⊕), orbiting an M2.5V star.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Combined with previous JWST/NIRSpec transit observations, these results are compatible with the absence of a substantial atmosphere, high-altitude gray clouds, or a compact atmosphere with mean molecular mass above 7 g/mol ($ > 3σ$)."
+    ],
+    [
+     "From the abstract (2)",
+     "Chemical-equilibrium retrievals rule out cloud-free, low-mean-molecular-mass atmospheres with surface pressures above 1 mbar."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "spectrum"
+   ],
+   "links": []
+  },
+  {
    "id": "2611-34789",
    "arxiv": "2611.34789",
    "t": "The THESAN-ZOOM project: interpreting candidate Population III-enriched absorption line systems during reionization",
