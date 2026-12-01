@@ -2,6 +2,110 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2611-38452",
+   "arxiv": "2611.38452",
+   "t": "JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks",
+   "by": "Charles Mentzer, Daniel Harsono, Jennifer B. Bergner and 11 others",
+   "date": "2026-11-28",
+   "added": "2026-12-01",
+   "cat": "astro-ph.SR",
+   "status": "23 pages, 12 main figures, 5 appendix figures, 1 table, accepted in ApJ",
+   "url": "https://arxiv.org/abs/2611.38452",
+   "one": "Including these targets, we have roughly doubled the detections of PAHs around T Tauri stars and have shown through the combination of edge-on disks and JWST constraints on gas excitation and ice composition, PAHs emerge as a powerful diagnostic of…",
+   "q": "Polycyclic aromatic hydrocarbons (PAHs) are ubiquitous carbonaceous species in the interstellar medium (ISM) that have been elusive in low-mass protoplanetary disks. In higher-mass protoplanetary disks, they are widely used as diagnostics of disk surface chemistry, UV processing, and ionization structure.",
+   "how": "Using NIRSpec and MIRI IFU observations from the JEDIce survey, we analyze near- and mid-infrared emission features commonly attributed to PAHs.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "We investigate the spatial distribution of PAHs in these edge-on disks utilizing band ratios (i.e., 3.3/11.3 μm, 11.3/7.7 μm, and 3.4/3.3 μm) to constrain PAH representative sizes, ionization, and the aliphatic fraction (ηₐₗᵢ)."
+    ],
+    [
+     "From the abstract (2)",
+     "PAHs are detected toward 3 out of 6 disks in our sample, whose band ratios have constrained their sizes to ≈ 30-100 N_C, with ionization fractions typically lower than 50% and ηₐₗᵢ above typical ISM processing levels of 4-6%."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "protoplanetary-disc"
+   ],
+   "links": [
+    "obj:jwst"
+   ]
+  },
+  {
+   "id": "2611-38159",
+   "arxiv": "2611.38159",
+   "t": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
+   "by": "Nicolas Waehner, Carolina Cuesta-Lazaro, Daniel Muthukrishna and 2 others",
+   "date": "2026-11-27",
+   "added": "2026-12-01",
+   "cat": "astro-ph.EP",
+   "status": "10 pages, 2 figures, 1 table. Accepted at the Machine Learning and the Physical Sciences Workshop (ML4PS), NeurIPS 2026",
+   "url": "https://arxiv.org/abs/2611.38159",
+   "one": "This method is a step towards detection significances that account for every plausible absorber, and for the robust detection of life on other planets.",
+   "q": "The search for life on other planets hinges on a single number: the statistical significance of a biosignature gas detection. Quantifying it robustly is hard: signals may sit close to the noise level, different molecules overlap in wavelength, and the Bayesian analysis needed to account for every plausible absorber becomes intractable as the number of free parameters grows, with nested sampling, the standard tool, becoming impractical beyond roughly 30 parameters.",
+   "how": "Here, we introduce a scalable machine learning alternative to nested sampling for Bayesian model comparison in exoplanet atmosphere retrieval: a Savage-Dickey density ratio (SDDR) method based on Neural Ratio Estimation (NRE).",
+   "found": [
+    [
+     "From the abstract (1)",
+     "In a controlled three-parameter scenario where the true Bayes factor is known, SDDR-NRE has the lowest error and stays calibrated up to lnK = 10, while the alternatives break down at or before lnK ≈ 5."
+    ],
+    [
+     "From the abstract (2)",
+     "It then scales to a twenty-one-parameter atmosphere, where it reproduces the nested sampling posteriors and recovers lnK with an RMSE of 0.99 nats in about 5 ms per spectrum, against a nested sampling reference whose own runs disagree by 0.61 nats and take 2.5-11 hours per spectrum."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "biosignature",
+    "sigma"
+   ],
+   "links": [
+    "canon:mayor-queloz-1995"
+   ]
+  },
+  {
+   "id": "2611-38373",
+   "arxiv": "2611.38373",
+   "t": "Energy injection versus scaling symmetry as solutions to the Hubble tension after ACT DR6 and DESI DR2",
+   "by": "Asantha Cooray and Alessandro Melchiorri",
+   "date": "2026-11-27",
+   "added": "2026-12-01",
+   "cat": "astro-ph.CO",
+   "status": "21+15 pages, 7 figures, code and data used in this study are available from the authors",
+   "url": "https://arxiv.org/abs/2611.38373",
+   "one": "The data thus do not exclude the scaling symmetry, but a complete model that realizes it is still missing.",
+   "q": "Without SH0ES, minimal thermo-coupled early dark energy gives H_0=69.2\\kms at its best fit; at H_0=71\\kms its effective χ² lies 16.2 above the LCDM{} minimum, while axion-like early dark energy lies 8.7 below it. Planck polarization at 200 ≤ ℓ<400 accounts for most of the penalty in the thermo-coupled model.",
+   "how": "We test two ways to raise the Hubble constant inferred from the cosmic microwave background, energy injection before recombination and a scaling symmetry of the cosmological observables, using Planck, ACT DR6, CMB lensing, DESI DR2 baryon acoustic oscillations and Pantheon+ supernovae, with and without the SH0ES calibration.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The scaling symmetry, realized with a mirror dark sector and correlated changes in the fine-structure constant α and the electron mass, admits fits at H_0\\simeq72--75\\kms after refitting the cosmological parameters."
+    ],
+    [
+     "From the abstract (2)",
+     "At the scaling benchmark λ=1.077, the synchronous and exact-copy dark-atom models give a cosmic age of 12.75\\,Gyr."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "cosmic-microwave-background",
+    "dark-energy",
+    "gravitational-lensing",
+    "hubble-constant"
+   ],
+   "links": [
+    "obj:cmb",
+    "canon:penzias-wilson-1965"
+   ]
+  },
+  {
    "id": "2611-36596",
    "arxiv": "2611.36596",
    "t": "Revisiting the electromagnetic perspective on the black hole mass distribution",

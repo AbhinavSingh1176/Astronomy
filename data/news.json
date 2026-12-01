@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30T08:34:58.784Z",
+ "fetched": "2026-12-01T02:22:58.307Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,102 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "e8f3dafcbc24",
+   "t": "Water Vapor Reveals Black Hole Characteristics",
+   "url": "https://www.universetoday.com/articles/water-vapor-reveals-black-hole-characteristics",
+   "site": "Universe Today",
+   "date": "2026-11-30T23:21:29.000Z",
+   "sum": "Black holes aren't the easiest things to spot in the Universe. They suck in everything that gets too close, including light. However, astronomers have other ways of detecting these objects. For one, the material that spirals into a black hole gets superheated, and that gives off radiation, often in the form of X-rays and radio emissions. It's not the black hole itself, but the surrounding region that reveals clues…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "8fcb9fee46dd",
+   "t": "Faraway Object Beckons From The Very Infant Universe",
+   "url": "https://www.universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe",
+   "site": "Universe Today",
+   "date": "2026-11-30T21:38:36.000Z",
+   "sum": "It took a little doing, but an international group of astronomers has measured the most distant Little Red Dot (LRD) known. It's actually a supermassive black hole existing in an infant galaxy at a time when the Universe was at most only 500 million years old. That's awfully early for such a massive monster to have formed in such a short time.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "7c8bcb238783",
+   "t": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+   "site": "NASASpaceflight",
+   "date": "2026-11-30T21:17:30.000Z",
+   "sum": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "CNSA",
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "192c94e061fc",
+   "t": "Searching for Trapped Dark Matter in the Sun, Earth, Jupiter and White Dwarfs",
+   "url": "https://www.universetoday.com/articles/searching-for-trapped-dark-matter-in-the-sun-earth-jupiter-and-white-dwarfs",
+   "site": "Universe Today",
+   "date": "2026-11-30T20:45:30.000Z",
+   "sum": "Physicists are searching everywhere for dark matter. If dark matter is weakly interacting massive particles (WIMPS), then it's theoretically possible they can become trapped in the Sun, Earth, Jupiter, even white dwarfs, and then be forced to self-annihilate. Physicists can't search for WIMPS directly, but they can observe these bodies for the results of DM self-annihilation.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "56845783f016",
+   "t": "This Year's Antarctic Ozone Hole Was One of the Largest in Almost 50 Years",
+   "url": "https://www.universetoday.com/articles/this-years-antarctic-ozone-hole-was-one-of-the-largest-in-almost-50-years",
+   "site": "Universe Today",
+   "date": "2026-11-30T17:23:08.000Z",
+   "sum": "Antarctic ozone holes are seasonal and one forms every year. The 2025 seasonal ozone hole was pretty small, but this year’s ozone hole was one of the largest in 48 years. A particularly strong polar vortex was the cause, and the hole is now closing as warmer, ozone-rich air from mid-latitudes penetrates Antarctica.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "131208538a85",
+   "t": "Hubble Studies Galaxy Similar to Milky Way",
+   "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+   "site": "NASA",
+   "date": "2026-11-30T16:16:57.000Z",
+   "sum": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
+   "desk": "astronomy",
+   "who": [
+    "NASA",
+    "ESA"
+   ]
+  },
+  {
+   "id": "a676dbd585c3",
+   "t": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
+   "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
+   "site": "SpaceNews",
+   "date": "2026-11-30T14:00:00.000Z",
+   "sum": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […] The post OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight. appeared first on SpaceNews.",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "cf1cfee2b6bf",
+   "t": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
+   "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+   "site": "NASASpaceflight",
+   "date": "2026-11-30T13:04:28.000Z",
+   "sum": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "cd8114d1497c",
+   "t": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
+   "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
+   "site": "European Spaceflight",
+   "date": "2026-11-30T11:54:30.000Z",
+   "sum": "German rocket builder Isar Aerospace has unveiled plans to develop a partially reusable super heavy-lift launch vehicle capable of delivering payloads of up to 50 tonnes to low Earth orbit. The company plans to launch the rocket for the first time in 2031. Announced on 30 November during the inauguration of the company’s new headquarters […] The post Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket…",
+   "desk": "launch",
+   "who": []
+  },
   {
    "id": "ab6a375bb974",
    "t": "Alpenglow Bathes Himalayas in Gold",
@@ -370,9 +466,10 @@
    "url": "https://www.eso.org/public/news/eso2614/",
    "site": "ESO",
    "date": "2026-11-26T17:00:00.000Z",
-   "sum": "",
+   "sum": "On 25 November, the Federal Communications Commission (FCC), a US federal agency, announced that it has authorised SpaceX to deploy a constellation of one million satellites for data centres in space.",
    "desk": "launch",
    "who": [
+    "SpaceX",
     "ESO"
    ]
   },
@@ -397,18 +494,6 @@
    "who": []
   },
   {
-   "id": "fc16ca5375fe",
-   "t": "Chang'e-6 Samples Reveal the Violent Chain Reaction That Built the Moon’s Largest Crater",
-   "url": "https://www.universetoday.com/articles/change-6-samples-reveal-the-violent-chain-reaction-that-built-the-moons-largest-crater",
-   "site": "Universe Today",
-   "date": "2026-11-26T13:31:00.000Z",
-   "sum": "One of the most prominent features on the Moon is one we can’t regularly see, at least not completely. The South Pole-Aitken (SPA) basin is one of the largest, oldest, and deepest impact craters on the Moon, and until recently we’ve only been able to observe it from afar - and even then only when we sent orbiters around to the far side, which is never in direct line of sight with the Earth. Recently China has been…",
-   "desk": "missions",
-   "who": [
-    "CNSA"
-   ]
-  },
-  {
    "id": "3263af2535d3",
    "t": "Thales Alenia Space to Establish Dedicated Company for Cargo Return Services",
    "url": "https://europeanspaceflight.com/thales-alenia-space-to-establish-dedicated-company-for-cargo-return-services/",
@@ -416,16 +501,6 @@
    "date": "2026-11-26T13:13:32.000Z",
    "sum": "Thales Alenia Space is planning to establish a dedicated company to support the development and commercialisation of its proposed space station cargo transportation service. In a joint statement published on 13 November, Italian trade unions FIM, FIOM and UILM detailed the outcome of a meeting with Thales Alenia Space’s executive management team. One of the […] The post Thales Alenia Space to Establish Dedicated…",
    "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "a32129f81b9c",
-   "t": "Universe Today's AI Policy",
-   "url": "https://www.universetoday.com/articles/universe-todays-ai-policy",
-   "site": "Universe Today",
-   "date": "2026-11-26T09:45:00.000Z",
-   "sum": "AI is everywhere. But is it here, inside Universe Today right now? Here's a rant, loosely disguised as a policy, that's really just a pity party.",
-   "desk": "astronomy",
    "who": []
   },
   {
@@ -458,28 +533,6 @@
    "date": "2026-11-26T00:42:50.000Z",
    "sum": "FCC Chairman Brendan Carr announced today that the FCC has approved Elon Musk’s request to launch one million satellites to low Earth orbit to serve as data centers in space. […]",
    "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "c46593d91078",
-   "t": "Euclid's Record-Setting Quasar Probes Black Hole Formation",
-   "url": "https://www.universetoday.com/articles/euclids-record-setting-quasar-probes-black-hole-formation",
-   "site": "Universe Today",
-   "date": "2026-11-25T23:04:11.000Z",
-   "sum": "The ESA's Euclid Space Telescope has found a record-setting quasar. Euclid found it at redshift z=8.13, corresponding to about 630 million years after the Big Bang. It beats the record by about 40 million years. How these quasars formed is puzzling, but each new detection at greater distances leads incrementally toward an answer.",
-   "desk": "missions",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "edd366153c25",
-   "t": "Study Finds Artemis Astronauts Will Enjoy Moon-Grown Potatoes",
-   "url": "https://www.universetoday.com/articles/study-finds-artemis-astronauts-will-enjoy-moon-grown-potatoes",
-   "site": "Universe Today",
-   "date": "2026-11-25T22:53:09.000Z",
-   "sum": "Researchers have shown that potatoes grown in simulated lunar soil fortified with organic matter are safe to eat and can achieve growth and yields comparable to those produced on Earth.",
-   "desk": "missions",
    "who": []
   },
   {
@@ -833,62 +886,6 @@
    "desk": "launch",
    "who": [
     "SpaceX"
-   ]
-  },
-  {
-   "id": "a102ef894568",
-   "t": "Live coverage: SpaceX to launch classified payload for the U.S. Space Force",
-   "url": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
-   "site": "Spaceflight Now",
-   "date": "2026-11-23T22:21:32.000Z",
-   "sum": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC).",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "f88e7c68619f",
-   "t": "Live coverage: Arianespace to launch Amazon Leo sats amid rocket crunch",
-   "url": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
-   "site": "Spaceflight Now",
-   "date": "2026-11-23T22:14:49.000Z",
-   "sum": "The Leo Europe 4 mission will the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana is scheduled during a window that opens at 8:09 a.m. Kourou Time (6:09 a.m. EST / 1109 UTC).",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "e747137f6267",
-   "t": "NASA seeks to begin ‘intergalactic freight network’ with $1.3 billion block purchase of rockets, orbital transfer vehicles",
-   "url": "https://spaceflightnow.com/2026/11/23/nasa-seeks-to-begin-intergalactic-freight-network-with-1-3-billion-block-purchase-of-rockets-orbital-transfer-vehicles/",
-   "site": "Spaceflight Now",
-   "date": "2026-11-23T21:49:16.000Z",
-   "sum": "NASA announced the purchase of multiple modes of transportation to the Moon’s surface and cis-lunar space to help establish an understanding of what’s needed to execute on their Moon Base program agenda.",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "f7e00e01281c",
-   "t": "Progress MS-36 set to launch to ISS from Baikonur",
-   "url": "https://www.nasaspaceflight.com/2026/11/progress-ms-36/",
-   "site": "NASASpaceflight",
-   "date": "2026-11-23T21:32:11.000Z",
-   "sum": "The fourth and final Progress cargo ship resupply mission to the International Space Station of… The post Progress MS-36 set to launch to ISS from Baikonur appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "02af000e203f",
-   "t": "NASA Awards Contract for NOAA’s Near Earth Orbit Network Program",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-contract-for-noaas-near-earth-orbit-network-program/",
-   "site": "NASA",
-   "date": "2026-11-23T21:10:03.000Z",
-   "sum": "NASA, on behalf of the National Oceanic and Atmospheric Administration (NOAA), has awarded a contract to Northrop Grumman Systems Corporation for the Sounder for Microwave-Based Applications (SMBA) instruments on NOAA’s Near Earth Orbit Network (NEON) satellites. The cost-plus-fixed-fee, firm-fixed-price, and time-and-materials hybrid contract has a value of $290.6 million. The period of performance runs from […]",
-   "desk": "policy",
-   "who": [
-    "NASA"
    ]
   },
   {
