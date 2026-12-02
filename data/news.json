@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01T02:22:58.307Z",
+ "fetched": "2026-12-02T02:49:43.207Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,203 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "c3022f3abc62",
+   "t": "Organization Release: Exploring the Hidden Universe",
+   "url": "http://noirlab.edu/public/news/noirlab2630/",
+   "site": "NOIRLab",
+   "date": "2026-12-01T21:30:00.000Z",
+   "sum": "The night sky holds far more than our eyes can see. Stars emerge inside clouds of dust, stellar explosions leave behind extraordinary remnants, and colliding galaxies trigger new generations of stars. Using previously unreleased images from NSF NOIRLab, funded by the U.S. National Science Foundation, Exploring the Hidden Universe invites students, educators, and curious explorers to discover these cosmic stories…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "bf2ab80619ba",
+   "t": "NASA Launches Foundation Model to Support Medical Research",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "site": "NASA",
+   "date": "2026-12-01T20:00:48.000Z",
+   "sum": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "0353ce1cccfa",
+   "t": "FCC Greenlights Controversial Plan for 1 Million AI Data Center Satellites",
+   "url": "https://skyandtelescope.org/astronomy-news/fcc-greenlights-controversial-plan-for-1-million-ai-data-center-satellites/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-01T19:22:08.000Z",
+   "sum": "The approval hinges on SpaceX’s ability to launch 100,000 of these satellites by 2035. The post FCC Greenlights Controversial Plan for 1 Million AI Data Center Satellites appeared first on Sky & Telescope.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "2ced889ce600",
+   "t": "A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave",
+   "url": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave",
+   "site": "Universe Today",
+   "date": "2026-12-01T18:07:40.000Z",
+   "sum": "Tycho Brahe was an astronomer from before the invention of the telescope, known for his strong observational skills. He observed a supernova explosion in 1572 and now it's named after him. Tycho's supernova remnant is only several thousand light years away and has been extensively observed as its shock wave travels outward. Now there's a new movie of the SNR's expansion based on 30 years of observations from Chandra…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "7f92ae9410de",
+   "t": "The Rise of Astrosociology: How Can Archaeology and Inform Analog Astronaut Missions?",
+   "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-how-can-archaeology-and-inform-analog-astronaut-missions",
+   "site": "Universe Today",
+   "date": "2026-12-01T17:39:28.000Z",
+   "sum": "The Astrosociology Research Institute was founded in 2008 as part of a growing movement dedicated to examining humanity's future in space through the lens of the social sciences and related disciplines. The goal is to approach human spaceflight with the intent of ensuring that humanity will not only survive in space, but flourish.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "fa3a24daeba3",
+   "t": "What’s Up: December 2026 Skywatching Tips from NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+   "site": "NASA",
+   "date": "2026-12-01T17:00:05.000Z",
+   "sum": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "e538e338de57",
+   "t": "Hubble Spots Sea of Stars",
+   "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+   "site": "NASA",
+   "date": "2026-12-01T16:13:32.000Z",
+   "sum": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "e343b8da1df8",
+   "t": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+   "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-01T15:47:48.000Z",
+   "sum": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "19134b5f3ada",
+   "t": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+   "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+   "site": "SpaceNews",
+   "date": "2026-12-01T15:45:53.000Z",
+   "sum": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on SpaceNews.",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "5f72cfc80d5e",
+   "t": "Starship V3 build and test timelines point toward rapid cadence",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-01T15:44:49.000Z",
+   "sum": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "e1e049416b9a",
+   "t": "Swedish MPs Want to Send Astronaut to the Moon by 2036",
+   "url": "https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/",
+   "site": "European Spaceflight",
+   "date": "2026-12-01T13:22:30.000Z",
+   "sum": "Six members of Sweden’s Liberal Party have submitted a motion to the country’s parliament calling for the adoption of a national objective to send a Swedish astronaut to the Moon by 2036. The motion, submitted on 27 November, is part of a broader proposal that includes six motions aimed at strengthening Sweden’s position in the […] The post Swedish MPs Want to Send Astronaut to the Moon by 2036 appeared first on…",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "a9836e9d1ba8",
+   "t": "ESA’s Hera Spies an Unusual ‘Asteroid Eclipse’",
+   "url": "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse",
+   "site": "Universe Today",
+   "date": "2026-12-01T12:15:00.000Z",
+   "sum": "ESA’s Hera mission team gave us our first good looks at asteroid Didymos and its moonlet Dimorphos last month, showing the handiwork of NASA’s DART mission, which impacted Dimorphos in 2022. To our eye, it looks like the impact took a good chunk off of the tiny moon Dimorphos during its historic impact. But I’m still fascinated by the image showing Dimorphos casting its shadow back on Didymos. Hera’s Framing Camera…",
+   "desk": "missions",
+   "who": [
+    "NASA",
+    "ESA"
+   ]
+  },
+  {
+   "id": "f9bb980a41ec",
+   "t": "Chandra Uncovers Dust-Shrouded Details in a High-Mass X-ray Binary",
+   "url": "https://www.universetoday.com/articles/chandra-uncovers-dust-shrouded-details-in-a-high-mass-x-ray-binary",
+   "site": "Universe Today",
+   "date": "2026-12-01T12:14:33.000Z",
+   "sum": "Astronomers used NASA's Chandra X-ray Observatory to examine a particularly dusty High-Mass X-ray Binary (HMXB). These systems feature a supergiant star and a compact companion, either a black hole or a neutron star. Their interactions create a dusty cocoon that shrouds both. Chandra can see through that dust, but can it help them determine the nature of the companion?",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "9362b1eb9097",
+   "t": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+   "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+   "site": "SpaceNews",
+   "date": "2026-12-01T11:00:00.000Z",
+   "sum": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering appeared first on SpaceNews.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "33e6ca635bfe",
+   "t": "Exoplanet Hazes May Fuel Prebiotic Chemistry",
+   "url": "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry",
+   "site": "Universe Today",
+   "date": "2026-12-01T06:58:39.000Z",
+   "sum": "Insights into exoplanet habitability has grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was habitable exoplanets are Earth-sized and orbit in the habitable zone of their stars like Earth, planets and moons in our solar system combined with the thousands of confirmed exoplanets, have challenged that notion. This includes an exoplanet’s atmosphere, as observational…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "9e6293342826",
+   "t": "December Podcast: Orion Arising",
+   "url": "https://skyandtelescope.org/stargazing-and-observing/astronomy-podcasts/sky-tour-podcast-december-2026/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-01T06:00:00.000Z",
+   "sum": "This episode takes you on a guided audio tour of the stars and planets that you’ll see overhead during December. Get ready for what’s usually the year’s best meteor shower, be amazed by five bright planets, and welcome the arrival of Orion’s bright stars. So grab your curiosity, bundle up, and come along on this month’s Sky Tour. The post December Podcast: Orion Arising appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "a0c2b34bd64d",
+   "t": "Nor’easter Churns Atlantic Waters",
+   "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+   "site": "NASA",
+   "date": "2026-12-01T05:00:00.000Z",
+   "sum": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "46d64df3d072",
+   "t": "Enceladus' Icy Plumes Reveal Secrets Beneath Its Surface",
+   "url": "https://www.universetoday.com/articles/enceladus-icy-plumes-reveal-secrets-beneath-its-surface",
+   "site": "Universe Today",
+   "date": "2026-12-01T04:11:36.000Z",
+   "sum": "The plumes of Saturn’s moon, Enceladus, are one of the most incredible spectacles in our solar system, as they have been observed shooting massive amounts of water, water ice, and other substances from Enceladus’ subsurface ocean. Discovered and studied by NASA’s now-retired Cassini spacecraft, Enceladus’ plumes represent significant evidence that geological, and potentially astrobiological, activity is brewing deep…",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "e8f3dafcbc24",
    "t": "Water Vapor Reveals Black Hole Characteristics",
@@ -373,18 +570,6 @@
    ]
   },
   {
-   "id": "005691c52f2b",
-   "t": "Should Space Data Centers Run on Solar Panels, Nuclear Reactors, or Both?",
-   "url": "https://www.universetoday.com/articles/should-space-data-centers-run-on-solar-panels-nuclear-reactors-or-both",
-   "site": "Universe Today",
-   "date": "2026-11-27T12:41:18.000Z",
-   "sum": "The last few days we’ve been covering a series of papers by Dr. Slava Turyshev of NASA’s Jet Propulsion Laboratory about the constraints surrounding the use of orbital data centers in space. One that has come up repeatedly is weight, and the solar panels used to power these data centers contribute a significant portion of that weight. So why not go with an alternative power source? Nuclear energy in space…",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "244344bf90cf",
    "t": "This Week's Sky at a Glance, November 27 – December 6",
    "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-november-27-december-6/",
@@ -405,18 +590,6 @@
    "who": []
   },
   {
-   "id": "c17a567f5d37",
-   "t": "Astronomers Discover a Hidden Binary in a Star System Used to Calibrate the JWST",
-   "url": "https://www.universetoday.com/articles/astronomers-discover-a-hidden-binary-in-a-star-system-used-to-calibrate-the-jwst",
-   "site": "Universe Today",
-   "date": "2026-11-26T23:08:59.000Z",
-   "sum": "Researchers from the Xinjiang Astronomical Observatory of the Chinese Academy of Sciences have discovered a binary system in a field used to calibrate the JWST's optics.",
-   "desk": "astronomy",
-   "who": [
-    "CNSA"
-   ]
-  },
-  {
    "id": "9f2a4f1eae45",
    "t": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
    "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
@@ -429,18 +602,6 @@
    ]
   },
   {
-   "id": "b4cb231df996",
-   "t": "Slingshot Earth: NASA's Europa Clipper Will Gain Speed and Tests Its Instruments During Its Earth Flyby",
-   "url": "https://www.universetoday.com/articles/slingshot-earth-nasas-europa-clipper-will-gain-speed-and-tests-its-instruments-during-its-earth-flyb",
-   "site": "Universe Today",
-   "date": "2026-11-26T21:04:40.000Z",
-   "sum": "NASA's Europa Clipper launched in October 2024, on its way to the Jupiter system. But it hasn't left the inner Solar System yet. It used a gravity braking maneuver at Mars in March 2025 to direct it back toward Earth. In a few days, it will use this encounter with Earth to boost its speed toward Jupiter and its moon Europa. This upcoming flyby is also a final opportunity to calibrate the spacecraft's instruments…",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "3fd0ea4b8f58",
    "t": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
    "url": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
@@ -448,16 +609,6 @@
    "date": "2026-11-26T17:53:00.000Z",
    "sum": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United […] The post The ‘bare-knuckled’ future of life in space with Tim Marshall appeared first on SpaceNews.",
    "desk": "other",
-   "who": []
-  },
-  {
-   "id": "2295eb31f28a",
-   "t": "AI Helps Three Powerful Supercomputers Simulate The Milky Way In Extraordinary Detail",
-   "url": "https://www.universetoday.com/articles/ai-helps-three-powerful-supercomputers-simulate-the-milky-way-in-extraordinary-detail",
-   "site": "Universe Today",
-   "date": "2026-11-26T17:31:34.000Z",
-   "sum": "Researchers have combined the power of three supercomputers to simulate the Milky Way in extraordinary detail. The effort also incorporated a new AI surrogate model of supernovae. The simulation employed 5.4 trillion particles, which is about 10,000 times more than other state-of-the-art simulations.",
-   "desk": "astronomy",
    "who": []
   },
   {
@@ -472,26 +623,6 @@
     "SpaceX",
     "ESO"
    ]
-  },
-  {
-   "id": "f79dcf57cbaf",
-   "t": "Detection of Vaporized Rock Reveals the Birth of a Solar System",
-   "url": "https://www.universetoday.com/articles/detection-of-vaporized-rock-reveals-the-birth-of-a-solar-system",
-   "site": "Universe Today",
-   "date": "2026-11-26T16:40:33.000Z",
-   "sum": "Astronomers have detected titanium oxide in gas form for the first time around a young, massive star. The detection offers a rare glimpse into the very earliest stages of solar system formation, before the formation of planets and asteroids.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "eaac8eb2e9e8",
-   "t": "Robots, Not Astronauts, Will Have to Fix Space Data Centers",
-   "url": "https://www.universetoday.com/articles/robots-not-astronauts-will-have-to-fix-space-data-centers",
-   "site": "Universe Today",
-   "date": "2026-11-26T16:28:00.000Z",
-   "sum": "Yesterday we explored some of the difficulties facing orbital data centers in our look at the bottleneck of launching enough solar panels and radiative cooling systems to power the AI computing boom in space. JPL physicist Dr. Slava Turyshev, who wrote the paper at the center of that article, also published a follow-up study in August, available in preprint on arXiv, about how getting the hardware off the ground is…",
-   "desk": "missions",
-   "who": []
   },
   {
    "id": "3263af2535d3",
@@ -785,110 +916,6 @@
    "who": []
   },
   {
-   "id": "8d0e58502c37",
-   "t": "Webb Reveals New Details in Supernova Remnant",
-   "url": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant/",
-   "site": "NASA",
-   "date": "2026-11-24T16:51:27.000Z",
-   "sum": "NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A (Cas A) in this high-resolution, mid-infrared image released on Nov. 23, 2026. Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and will eventually seed a new generation of stars and […]",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "d30af3bbf8c0",
-   "t": "Tiangong Space Station to welcome first international visitor",
-   "url": "https://www.nasaspaceflight.com/2026/11/shenzhou-24/",
-   "site": "NASASpaceflight",
-   "date": "2026-11-24T16:26:52.000Z",
-   "sum": "China is preparing to launch the Shenzhou-24 crewed spacecraft to the Tiangong (“heavenly palace”) space… The post Tiangong Space Station to welcome first international visitor appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "CNSA"
-   ]
-  },
-  {
-   "id": "4059bf6cbecc",
-   "t": "NASA may get $2 billion boost as White House seeks to accelerate Artemis",
-   "url": "https://arstechnica.com/space/2026/11/nasa-may-get-2-billion-boost-as-white-house-seeks-to-accelerate-artemis/",
-   "site": "Arstechnica",
-   "date": "2026-11-24T16:12:46.000Z",
-   "sum": "\"Without this funding, activities would be delayed.\"",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "d97b339455e3",
-   "t": "NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes",
-   "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
-   "site": "NASA",
-   "date": "2026-11-24T15:44:38.000Z",
-   "sum": "Science instruments for NASA’s Dragonfly are starting to arrive at the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, where the car-sized rotorcraft is coming together for its mission to explore Saturn’s largest moon, Titan. First to check in: DragonCam, which consists of seven cameras designed to characterize Titan’s surface at multiple scales during […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "a11c17585fd3",
-   "t": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
-   "url": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
-   "site": "SpaceNews",
-   "date": "2026-11-24T15:17:50.000Z",
-   "sum": "Bremen, 18 November 2026 – Simera Sense, Spacemanic, Zaitra and World from Space have signed a Memorandum of Understanding in Bremen to cooperate on a complete mission solution built around […] The post Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution appeared first on SpaceNews.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "7b9fce499d3b",
-   "t": "NASA Hubble’s New View of NGC 4394 Raises the Bar",
-   "url": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
-   "site": "NASA",
-   "date": "2026-11-24T13:58:28.000Z",
-   "sum": "The brilliant galaxy NGC 4394 with its distinct galactic bar takes center stage in this Hubble Space Telescope image",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "9955d03265a0",
-   "t": "BepiColombo Enters Orbit Around Mercury Despite “Software Glitch”",
-   "url": "https://europeanspaceflight.com/bepicolombo-enters-orbit-around-mercury-despite-software-glitch/",
-   "site": "European Spaceflight",
-   "date": "2026-11-24T08:50:01.000Z",
-   "sum": "The European Space Agency’s BepiColombo mission has successfully entered orbit around Mercury despite a software glitch that resulted in a shorter-than-planned thruster burn. According to the agency’s 23 November update, the BepiColombo spacecraft reoriented itself at 17:51 CET on 21 November, resulting in a planned loss of communications with Earth. At 19:24 CET, the spacecraft […] The post BepiColombo Enters Orbit…",
-   "desk": "missions",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "e3618abe24d1",
-   "t": "Eruption Extends Iwo Jima’s Beach",
-   "url": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
-   "site": "NASA",
-   "date": "2026-11-24T05:01:00.000Z",
-   "sum": "A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "441e0830693d",
-   "t": "Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits",
-   "url": "https://www.nasaspaceflight.com/2026/11/northrop-sixth-f9-cygnus-antares-waits/",
-   "site": "NASASpaceflight",
-   "date": "2026-11-23T23:28:00.000Z",
-   "sum": "Northrop Grumman has contracted a sixth Falcon 9 launch for its Cygnus resupply spacecraft, extending… The post Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
    "id": "27d18c82bf6d",
    "t": "Photo Release: Dark Energy Camera Captures the Betta Fish Nebula Swimming Through Space",
    "url": "http://noirlab.edu/public/news/noirlab2629/",
@@ -931,42 +958,12 @@
    "who": []
   },
   {
-   "id": "fe0c8b02ff6b",
-   "t": "Watch Jupiter's Moons Eclipse and Occult One Another",
-   "url": "https://skyandtelescope.org/astronomy-news/watch-jupiters-moons-eclipse-and-occult-one-another/",
-   "site": "Sky & Telescope",
-   "date": "2026-11-18T16:46:25.000Z",
-   "sum": "Jupiter routinely occults and eclipses its four bright Galilean moons. Over the next few months, the moons get in on the act, eclipsing and occulting one another! The post Watch Jupiter's Moons Eclipse and Occult One Another appeared first on Sky & Telescope.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "5499709ba059",
-   "t": "Voyager 1's Linda Spilker on the Mission's Light-Day Milestone",
-   "url": "https://skyandtelescope.org/astronomy-news/voyager-1s-linda-spilker-on-the-light-day-milestone/",
-   "site": "Sky & Telescope",
-   "date": "2026-11-17T13:00:00.000Z",
-   "sum": "Hear from Voyager Project Scientist Linda Spilker as she discusses the latest updates from the Voyager probes — and what it means now that Voyager 1 has reached 1 light-day from Earth. The post Voyager 1's Linda Spilker on the Mission's Light-Day Milestone appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": []
-  },
-  {
    "id": "4bb676381451",
    "t": "Photo Release: NSF NOIRLab-operated Facilities Capture Brightening Nearby Supernova",
    "url": "http://noirlab.edu/public/news/noirlab2628/",
    "site": "NOIRLab",
    "date": "2026-11-12T21:23:32.000Z",
    "sum": "Newly discovered supernova SN 2026ahvu in the nearby spiral galaxy NGC 1433 bedazzles new images from the Dark Energy Camera and the International Gemini Observatory. Caught early and still approaching its expected maximum brightness, SN 2026ahvu gives astronomers a valuable opportunity to study a stellar explosion as it unfolds. NSF NOIRLab is coordinating observations across the facilities it operates, working…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "b675a9da97e4",
-   "t": "Science Release: Astronomers Discover Nāpōwawāʻenakaulua, the Oldest Compact Quasar Pair in the Universe",
-   "url": "http://noirlab.edu/public/news/noirlab2627/",
-   "site": "NOIRLab",
-   "date": "2026-11-10T18:00:00.000Z",
-   "sum": "The oldest pair of compact quasars ever observed has been found only 900 million years after the Big Bang. Scientists say there is no theoretical explanation for how the pair of actively feeding black holes grew so massive at such an early time in the history of the Universe. The pair of quasars has been given the Hawaiian name Nāpōwawāʻenakaulua.",
    "desk": "astronomy",
    "who": []
   }

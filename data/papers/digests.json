@@ -35,6 +35,105 @@
    ]
   },
   {
+   "id": "2611-38144",
+   "arxiv": "2611.38144",
+   "t": "Gravitational-Wave Fingerprints of White Dwarfs Ignited by Primordial Black Holes",
+   "by": "Loris Del Grosso, Alexander Kusenko, Shing-Chi Leung and Surjeet Rajendran",
+   "date": "2026-11-27",
+   "added": "2026-12-02",
+   "cat": "gr-qc",
+   "status": "10 pages, 5 figures, supplementary material available",
+   "url": "https://arxiv.org/abs/2611.38144",
+   "one": "We show that gravitational waves (GWs) can distinguish this channel from the standard astrophysical ones: a double-degenerate merger is preceded by a milli- to decihertz inspiral, while a single-degenerate explosion, ignited near the center, leaves only a weak GW memory.",
+   "q": "An asteroid-mass primordial black hole (PBH) transiting a white dwarf can ignite a thermonuclear runaway, leading to a Type Ia supernova. Should such an event be observed, it would point to asteroid-mass PBHs as constituting all of the dark matter.",
+   "how": "Using hydrodynamical simulations, we find that a white dwarf ignited off-center by an asteroid-mass PBH produces a GW memory ~ ten times larger than in the single-degenerate channel, detectable by DECIGO out to ≃ 280 kpc, which covers the Galactic halo and its satellite galaxies.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "dark-matter",
+    "gravitational-wave",
+    "parsec"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2611-37786",
+   "arxiv": "2611.37786",
+   "t": "JWST/MIRI analysis of star formation and supermassive black hole growth from cosmic dawn to cosmic noon",
+   "by": "Jordan C. J. D'Silva, Christopher J. Conselice, Duncan Austin and 6 others",
+   "date": "2026-11-27",
+   "added": "2026-12-02",
+   "cat": "astro-ph.GA",
+   "status": "20 pages, 13 figures. Submitted for publication in MNRAS. Comments welcome!",
+   "url": "https://arxiv.org/abs/2611.37786",
+   "one": "The stellar masses of LRDs can be ≈ 2~dex lower if the fitted Balmer break largely originates from a non-stellar component.",
+   "q": "We investigate the union of star formation and supermassive black hole (SMBH) growth from cosmic dawn to cosmic noon with the Mid-Infrared Instrument (MIRI) on the James Webb Space Telescope (JWST). Photometric redshifts, stellar masses, star formation rates (SFRs) and active galactic nucleus (AGN) bolometric luminosities from a sample of 3218 galaxies at 1 ≲ z ≲ 10 are inferred by EAZY and PROSPECT spectral energy distribution (SED) fitting.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The fraction of galaxies hosting significant AGN ( ≥ 10 per cent of the fitted SED in the rest-frame UV or integrated 3-20 μm) across redshift and their AGN luminosities (mathrmL_AGN ≳ 10⁴⁴ erg s⁻¹) from broadband fitting are generally in agreement with spectroscopic results."
+    ],
+    [
+     "From the abstract (2)",
+     "Significant AGNs are especially prevalent in galaxies with mathrmM⋆ ≲ 10⁹ M☉ and at z ≳ 2, and are located across the breadth of the mathrmSFR-M⋆ plane."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "active-galactic-nucleus",
+    "black-hole",
+    "redshift",
+    "reionisation"
+   ],
+   "links": [
+    "obj:jwst",
+    "canon:carniani-2024"
+   ]
+  },
+  {
+   "id": "2611-36976",
+   "arxiv": "2611.36976",
+   "t": "The Astrometric Companion Mass Function: Two white dwarf -- neutron star candidates and a tool for finding white dwarf -- black hole binaries",
+   "by": "Gijs Nelemans, Paul Groot, Anthony G. A. Brown and 3 others",
+   "date": "2026-11-27",
+   "added": "2026-12-02",
+   "cat": "astro-ph.SR",
+   "status": "Resubmitted to A&A after referee comments",
+   "url": "https://arxiv.org/abs/2611.36976",
+   "one": "We show that in the current data with orbital solutions, there are no WD with BH companions.",
+   "q": "Many compact stellar objects form through binary evolution. So far, all combinations of white dwarfs (WDs), neutron stars (NSs) and black holes (BHs) have been confirmed, apart from WD-- BH binaries.",
+   "how": "We use it to identify two Gaia DR3 WDs that likely have NS companions and one other that likely has a massive WD companion. Using simulations we show that the probability to detect WD -- BH binaries, if they exist within about 200pc, increases significantly in Gaia DR4.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "We propose an adaptation of Shahaf et al (2019)'s Astrometric Mass Ratio Function: the Astrometric Companion Mass Function, that is better suited for WD visual primary stars."
+    ],
+    [
+     "From the abstract (2)",
+     "The DR3 data also contains another 34 likely double WD binaries."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "neutron-star",
+    "white-dwarf"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
    "id": "2611-38159",
    "arxiv": "2611.38159",
    "t": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
