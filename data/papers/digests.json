@@ -2,6 +2,97 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-04351",
+   "arxiv": "2612.04351",
+   "t": "Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy",
+   "by": "Keiya Hirashima, Naoto Harada, Takayuki R. Saitoh and 14 others",
+   "date": "2026-12-02",
+   "added": "2026-12-03",
+   "cat": "astro-ph.GA",
+   "status": "13 pages, 11 figures, 2 tables, 2026 ACM Gordon Bell Prize Finalist. Published in SC26: International Conference for High Performance Computing, Networking, Storage and Analysis, 2026",
+   "url": "https://arxiv.org/abs/2612.04351",
+   "one": "The code is highly portable, achieving 101 billion and 135 billion particles processed per second with 37,908 GPUs on OLCF Frontier and 20,736 GPUs on JSC JUPITER, respectively, while maintaining high kernel performance across Intel, AMD, and NVIDIA GPUs.",
+   "q": "Resolving individual stars in simulations of the Milky Way (MW), where we live, is essential to understanding its formation and time evolution. Recent multi-wavelength, multi-modal observations have shown the detailed structures of the MW.",
+   "how": "Leveraging exascale systems, we present PHEASANT: star-by-star MW Galaxy simulations including physics across multiple spatiotemporal scales with up to 5.4 trillion particles, ~10,000 times more particles than the state-of-the-art. On Aurora, our code processes 144 billion particles per second using 60,236 GPUs, approximately three times the throughput of a state-of-the-art N-body/smoothed particle hydrodynamics simulation, while its gravitational interaction kernel achieved 976~PFLOP/s in FP32.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [],
+   "links": [
+    "obj:jupiter",
+    "obj:milky-way"
+   ]
+  },
+  {
+   "id": "2612-01624",
+   "arxiv": "2612.01624",
+   "t": "Near-infrared activity evolution and dust coma properties of interstellar comet 3I/ATLAS from the SYSU 80 cm Infrared Telescope",
+   "by": "Yun Shi, Qing Zhang, Bin Ma and 18 others",
+   "date": "2026-12-01",
+   "added": "2026-12-03",
+   "cat": "astro-ph.EP",
+   "status": "Accepted for publication in Astronomy & Astrophysics",
+   "url": "https://arxiv.org/abs/2612.01624",
+   "one": "The J-band brightness shows no significant asymmetry across perihelion, and the scattering cross-section within the aperture does not track the instantaneous gas production.",
+   "q": "We investigate the near-infrared brightness and coma structure of interstellar comet 3I/ATLAS across perihelion and constrain the heliocentric dependence of its dust activity. We monitored 3I/ATLAS in the J band from July 2025 to March 2026 with the Sun Yat-sen University 80 cm Infrared Telescope, supplemented by JHKₛ photometry from the Infrared Survey Facility.",
+   "how": "We measured the comet on comet-aligned stacks using a fixed projected aperture radius of 5000 km, fitted the light curve with a phase-corrected power law, and derived Afρ and its radial profile.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Before perihelion, the comet brightened from J=16.69±0.09 mag at 4.43 au to 14.52±0.02 mag at 2.32 au."
+    ],
+    [
+     "From the abstract (2)",
+     "After perihelion, it faded from 14.07±0.09 mag at 2.97 au to 18.03±0.19 mag at 4.87 au."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "interstellar-object"
+   ],
+   "links": [
+    "canon:meech-2017"
+   ]
+  },
+  {
+   "id": "2612-02330",
+   "arxiv": "2612.02330",
+   "t": "21 cm Signatures of Mass-varying Dark Matter",
+   "by": "Sourav Pal and Tanima Duary",
+   "date": "2026-12-01",
+   "added": "2026-12-03",
+   "cat": "astro-ph.CO",
+   "status": "",
+   "url": "https://arxiv.org/abs/2612.02330",
+   "one": "A Fisher analysis shows that degeneracies with the stellar astrophysics, rather than instrumental sensitivity, limit the HERA constraints on M and zₜ.",
+   "q": "In mass-varying dark matter (MVDM) the dark matter particle is massless at early times and acquires its present-day mass M around a transition redshift zₜ. Perturbations that enter the horizon before the transition are erased by free streaming, which suppresses the formation of the low-mass halos that host the first galaxies.",
+   "how": "We present the first study of MVDM with the 21~cm signal from cosmic dawn and reionization, using semi-numerical simulations that include both Population~II stars in atomic-cooling halos and Population~III stars in molecular-cooling minihalos, with Lyman--Werner and streaming-velocity feedback, for 30 ≤ M ≤ 10⁴ eV and 10⁵ ≤ zₜ ≤ 10⁷.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Models with M ≲ 100 eV almost entirely erase the absorption trough of the global signal, a late transition (zₜ=10⁵) delays it to z ≈ 8--9, and for zₜ ≳ 10⁶ and M ≳ 10³ eV it is nearly twice as deep as in ΛCDM."
+    ],
+    [
+     "From the abstract (2)",
+     "All models differ significantly from ΛCDM in the 21~cm power spectrum measurable by HERA."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "dark-matter",
+    "redshift",
+    "reionisation"
+   ],
+   "links": [
+    "canon:rubin-ford-1970"
+   ]
+  },
+  {
    "id": "2611-38452",
    "arxiv": "2611.38452",
    "t": "JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks",

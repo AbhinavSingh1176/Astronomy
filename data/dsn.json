@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02T02:49:42.506Z",
+ "fetched": "2026-12-03T07:38:16.797Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -23,95 +23,61 @@
      "targets": []
     },
     {
-     "name": "DSS23",
-     "az": 197,
-     "el": 43,
+     "name": "DSS25",
+     "az": 70,
+     "el": 45,
      "up": [
       {
-       "sc": "MMS 1",
+       "sc": "ESCAPADE Blue",
        "rate": 0,
-       "band": "S",
-       "power": 0.2
+       "band": "X",
+       "power": 0.3
       }
      ],
      "down": [
       {
-       "sc": "MMS 1",
-       "rate": 2500000,
-       "band": "S",
+       "sc": "ESCAPADE Blue",
+       "rate": 8000,
+       "band": "X",
        "power": -110
       }
      ],
      "targets": [
       {
-       "code": "MMS1",
-       "name": "MMS 1",
-       "km": 173000,
-       "rtlt": 1.15
-      }
-     ]
-    },
-    {
-     "name": "DSS25",
-     "az": 224,
-     "el": 25,
-     "up": [
-      {
-       "sc": "OSIRIS-REx",
-       "rate": 0,
-       "band": "X",
-       "power": 18
-      }
-     ],
-     "down": [
-      {
-       "sc": "OSIRIS-REx",
-       "rate": 200,
-       "band": "X",
-       "power": -150
-      }
-     ],
-     "targets": [
-      {
-       "code": "ORX",
-       "name": "OSIRIS-REx",
-       "km": 77200000,
-       "rtlt": 515
+       "code": "ESCB",
+       "name": "ESCAPADE Blue",
+       "km": 7110000,
+       "rtlt": 47.5
       }
      ]
     },
     {
      "name": "DSS24",
-     "az": 84,
+     "az": 82,
      "el": 11,
-     "up": [
-      {
-       "sc": "James Webb Space Telescope",
-       "rate": 0,
-       "band": "S",
-       "power": 4.9
-      }
-     ],
-     "down": [
-      {
-       "sc": "James Webb Space Telescope",
-       "rate": 28000000,
-       "band": "K",
-       "power": -99
-      },
-      {
-       "sc": "James Webb Space Telescope",
-       "rate": 40000,
-       "band": "S",
-       "power": -120
-      }
-     ],
+     "up": [],
+     "down": [],
      "targets": [
       {
-       "code": "JWST",
-       "name": "James Webb Space Telescope",
-       "km": 1700000,
-       "rtlt": 11.3
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": 173000000,
+       "rtlt": 1160
+      }
+     ]
+    },
+    {
+     "name": "DSS23",
+     "az": 82,
+     "el": 11,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "M01O",
+       "name": "Mars Odyssey",
+       "km": 173000000,
+       "rtlt": 1160
       }
      ]
     }
@@ -122,35 +88,6 @@
    "name": "Madrid, Spain",
    "dishes": [
     {
-     "name": "DSS56",
-     "az": 111,
-     "el": 41,
-     "up": [
-      {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 0,
-       "band": "S",
-       "power": 5
-      }
-     ],
-     "down": [
-      {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 3000000,
-       "band": "X",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": 175000000,
-       "rtlt": 1170
-      }
-     ]
-    },
-    {
      "name": "DSS55",
      "az": 0,
      "el": 90,
@@ -159,34 +96,105 @@
      "targets": []
     },
     {
-     "name": "DSS63",
-     "az": 118,
-     "el": 41,
+     "name": "DSS56",
+     "az": 177,
+     "el": 43,
+     "up": [
+      {
+       "sc": "Korea Pathfinder Lunar Orbiter",
+       "rate": 0,
+       "band": "X",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "Korea Pathfinder Lunar Orbiter",
+       "rate": 8192,
+       "band": "S",
+       "power": -110
+      },
+      {
+       "sc": "Korea Pathfinder Lunar Orbiter",
+       "rate": 8500000,
+       "band": "X",
+       "power": -95
+      }
+     ],
+     "targets": [
+      {
+       "code": "KPLO",
+       "name": "Korea Pathfinder Lunar Orbiter",
+       "km": 382000,
+       "rtlt": 2.55
+      }
+     ]
+    },
+    {
+     "name": "DSS65",
+     "az": 228,
+     "el": 54,
+     "up": [
+      {
+       "sc": "Trace Gas Orbiter",
+       "rate": 0,
+       "band": "S",
+       "power": 10
+      }
+     ],
+     "down": [],
+     "targets": [
+      {
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": 173000000,
+       "rtlt": 1160
+      },
+      {
+       "code": "TGO",
+       "name": "Trace Gas Orbiter",
+       "km": 173000000,
+       "rtlt": 1160
+      }
+     ]
+    },
+    {
+     "name": "DSS54",
+     "az": 177,
+     "el": 43,
      "up": [],
      "down": [],
      "targets": [
       {
-       "code": "PSYC",
-       "name": "Psyche",
-       "km": 225000000,
-       "rtlt": 1500
+       "code": "LRO",
+       "name": "Lunar Reconnaissance Orbiter",
+       "km": null,
+       "rtlt": null
       }
      ]
     },
     {
      "name": "DSS53",
-     "az": 111,
+     "az": 161,
      "el": 41,
      "up": [],
      "down": [],
      "targets": [
       {
-       "code": "M20",
-       "name": "Mars 2020 (Perseverance)",
-       "km": 175000000,
-       "rtlt": 1170
+       "code": "STA",
+       "name": "STEREO A",
+       "km": 172000000,
+       "rtlt": 1150
       }
      ]
+    },
+    {
+     "name": "DSS63",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
     }
    ]
   },
@@ -196,16 +204,8 @@
    "dishes": [
     {
      "name": "DSS34",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS35",
-     "az": 45,
-     "el": 82,
+     "az": 256,
+     "el": 35,
      "up": [
       {
        "sc": "Europa Clipper",
@@ -219,44 +219,24 @@
        "sc": "Europa Clipper",
        "rate": 357200,
        "band": "X",
-       "power": -120
+       "power": -110
       }
      ],
      "targets": [
       {
        "code": "EURC",
        "name": "Europa Clipper",
-       "km": 1730000,
-       "rtlt": 11.6
+       "km": 531000,
+       "rtlt": 3.54
       }
      ]
     },
     {
      "name": "DSS43",
-     "az": 65,
-     "el": 62,
-     "up": [
-      {
-       "sc": "New Horizons",
-       "rate": 0,
-       "band": "X",
-       "power": 18
-      }
-     ],
-     "down": [
-      {
-       "sc": "New Horizons",
-       "rate": 0,
-       "band": "X",
-       "power": -160
-      },
-      {
-       "sc": "New Horizons",
-       "rate": 793.6,
-       "band": "X",
-       "power": -150
-      }
-     ],
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
      "targets": [
       {
        "code": "NHPC",
@@ -268,8 +248,43 @@
     },
     {
      "name": "DSS36",
-     "az": 0,
-     "el": 74,
+     "az": 230,
+     "el": 35,
+     "up": [
+      {
+       "sc": "Transiting Exoplanet Survey Satellite",
+       "rate": 0,
+       "band": "S",
+       "power": 0.1
+      }
+     ],
+     "down": [
+      {
+       "sc": "Transiting Exoplanet Survey Satellite",
+       "rate": 16000,
+       "band": "S",
+       "power": -120
+      },
+      {
+       "sc": "Transiting Exoplanet Survey Satellite",
+       "rate": 125000000,
+       "band": "K",
+       "power": -90
+      }
+     ],
+     "targets": [
+      {
+       "code": "TESS",
+       "name": "Transiting Exoplanet Survey Satellite",
+       "km": 363000,
+       "rtlt": 2.42
+      }
+     ]
+    },
+    {
+     "name": "DSS35",
+     "az": 264,
+     "el": 26,
      "up": [
       {
        "sc": "SOHO",
@@ -290,8 +305,8 @@
       {
        "code": "SOHO",
        "name": "SOHO",
-       "km": 1270000,
-       "rtlt": 8.49
+       "km": 1280000,
+       "rtlt": 8.57
       }
      ]
     }
