@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03T07:38:16.797Z",
+ "fetched": "2026-12-04T07:59:28.474Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -24,19 +24,48 @@
     },
     {
      "name": "DSS25",
-     "az": 70,
-     "el": 45,
+     "az": 85,
+     "el": 54,
      "up": [
       {
-       "sc": "ESCAPADE Blue",
+       "sc": "Europa Clipper",
        "rate": 0,
        "band": "X",
-       "power": 0.3
+       "power": 18
       }
      ],
      "down": [
       {
-       "sc": "ESCAPADE Blue",
+       "sc": "Europa Clipper",
+       "rate": 357100,
+       "band": "X",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "EURC",
+       "name": "Europa Clipper",
+       "km": 494000,
+       "rtlt": 3.3
+      }
+     ]
+    },
+    {
+     "name": "DSS23",
+     "az": 72,
+     "el": 50,
+     "up": [
+      {
+       "sc": "ESCAPADE Gold",
+       "rate": 0,
+       "band": "X",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "ESCAPADE Gold",
        "rate": 8000,
        "band": "X",
        "power": -110
@@ -44,40 +73,38 @@
      ],
      "targets": [
       {
-       "code": "ESCB",
-       "name": "ESCAPADE Blue",
-       "km": 7110000,
-       "rtlt": 47.5
+       "code": "ESCG",
+       "name": "ESCAPADE Gold",
+       "km": 7010000,
+       "rtlt": 46.8
       }
      ]
     },
     {
      "name": "DSS24",
-     "az": 82,
-     "el": 11,
-     "up": [],
-     "down": [],
-     "targets": [
+     "az": 85,
+     "el": 15,
+     "up": [
       {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": 173000000,
-       "rtlt": 1160
+       "sc": "Mars Odyssey",
+       "rate": 0,
+       "band": "X",
+       "power": 18
       }
-     ]
-    },
-    {
-     "name": "DSS23",
-     "az": 82,
-     "el": 11,
-     "up": [],
+     ],
      "down": [],
      "targets": [
       {
        "code": "M01O",
        "name": "Mars Odyssey",
-       "km": 173000000,
-       "rtlt": 1160
+       "km": 172000000,
+       "rtlt": 1150
+      },
+      {
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": 172000000,
+       "rtlt": 1150
       }
      ]
     }
@@ -97,13 +124,42 @@
     },
     {
      "name": "DSS56",
-     "az": 177,
-     "el": 43,
+     "az": 168,
+     "el": 41,
+     "up": [
+      {
+       "sc": "STEREO A",
+       "rate": 0,
+       "band": "X",
+       "power": 9.9
+      }
+     ],
+     "down": [
+      {
+       "sc": "STEREO A",
+       "rate": 480000,
+       "band": "X",
+       "power": -120
+      }
+     ],
+     "targets": [
+      {
+       "code": "STA",
+       "name": "STEREO A",
+       "km": 172000000,
+       "rtlt": 1150
+      }
+     ]
+    },
+    {
+     "name": "DSS65",
+     "az": 171,
+     "el": 37,
      "up": [
       {
        "sc": "Korea Pathfinder Lunar Orbiter",
        "rate": 0,
-       "band": "X",
+       "band": "S",
        "power": 0.2
       }
      ],
@@ -118,78 +174,50 @@
        "sc": "Korea Pathfinder Lunar Orbiter",
        "rate": 8500000,
        "band": "X",
-       "power": -95
+       "power": -93
       }
      ],
      "targets": [
       {
        "code": "KPLO",
        "name": "Korea Pathfinder Lunar Orbiter",
-       "km": 382000,
-       "rtlt": 2.55
-      }
-     ]
-    },
-    {
-     "name": "DSS65",
-     "az": 228,
-     "el": 54,
-     "up": [
-      {
-       "sc": "Trace Gas Orbiter",
-       "rate": 0,
-       "band": "S",
-       "power": 10
-      }
-     ],
-     "down": [],
-     "targets": [
-      {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": 173000000,
-       "rtlt": 1160
-      },
-      {
-       "code": "TGO",
-       "name": "Trace Gas Orbiter",
-       "km": 173000000,
-       "rtlt": 1160
-      }
-     ]
-    },
-    {
-     "name": "DSS54",
-     "az": 177,
-     "el": 43,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "LRO",
-       "name": "Lunar Reconnaissance Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS53",
-     "az": 161,
-     "el": 41,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "STA",
-       "name": "STEREO A",
-       "km": 172000000,
-       "rtlt": 1150
+       "km": 387000,
+       "rtlt": 2.58
       }
      ]
     },
     {
      "name": "DSS63",
+     "az": 93,
+     "el": 23,
+     "up": [],
+     "down": [
+      {
+       "sc": "Voyager 1",
+       "rate": 40,
+       "band": "X",
+       "power": -160
+      }
+     ],
+     "targets": [
+      {
+       "code": "VGR1",
+       "name": "Voyager 1",
+       "km": 25900000000,
+       "rtlt": 173000
+      }
+     ]
+    },
+    {
+     "name": "DSS54",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS53",
      "az": 0,
      "el": 90,
      "up": [],
@@ -203,93 +231,14 @@
    "name": "Canberra, Australia",
    "dishes": [
     {
-     "name": "DSS34",
-     "az": 256,
-     "el": 35,
-     "up": [
-      {
-       "sc": "Europa Clipper",
-       "rate": 0,
-       "band": "X",
-       "power": 18
-      }
-     ],
-     "down": [
-      {
-       "sc": "Europa Clipper",
-       "rate": 357200,
-       "band": "X",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "EURC",
-       "name": "Europa Clipper",
-       "km": 531000,
-       "rtlt": 3.54
-      }
-     ]
-    },
-    {
-     "name": "DSS43",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "NHPC",
-       "name": "New Horizons",
-       "km": 10000000000,
-       "rtlt": 66800
-      }
-     ]
-    },
-    {
      "name": "DSS36",
-     "az": 230,
-     "el": 35,
-     "up": [
-      {
-       "sc": "Transiting Exoplanet Survey Satellite",
-       "rate": 0,
-       "band": "S",
-       "power": 0.1
-      }
-     ],
-     "down": [
-      {
-       "sc": "Transiting Exoplanet Survey Satellite",
-       "rate": 16000,
-       "band": "S",
-       "power": -120
-      },
-      {
-       "sc": "Transiting Exoplanet Survey Satellite",
-       "rate": 125000000,
-       "band": "K",
-       "power": -90
-      }
-     ],
-     "targets": [
-      {
-       "code": "TESS",
-       "name": "Transiting Exoplanet Survey Satellite",
-       "km": 363000,
-       "rtlt": 2.42
-      }
-     ]
-    },
-    {
-     "name": "DSS35",
-     "az": 264,
-     "el": 26,
+     "az": 262,
+     "el": 23,
      "up": [
       {
        "sc": "SOHO",
        "rate": 0,
-       "band": "X",
+       "band": "S",
        "power": 0.1
       }
      ],
@@ -305,8 +254,93 @@
       {
        "code": "SOHO",
        "name": "SOHO",
-       "km": 1280000,
-       "rtlt": 8.57
+       "km": 1290000,
+       "rtlt": 8.62
+      }
+     ]
+    },
+    {
+     "name": "DSS35",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [
+      {
+       "sc": "Voyager 2",
+       "rate": 0,
+       "band": "X",
+       "power": -170
+      }
+     ],
+     "targets": [
+      {
+       "code": "VGR2",
+       "name": "Voyager 2",
+       "km": 21700000000,
+       "rtlt": 145000
+      }
+     ]
+    },
+    {
+     "name": "DSS34",
+     "az": 214,
+     "el": 55,
+     "up": [],
+     "down": [
+      {
+       "sc": "Voyager 2",
+       "rate": 160,
+       "band": "X",
+       "power": -160
+      },
+      {
+       "sc": "Voyager 2",
+       "rate": 160,
+       "band": "X",
+       "power": -160
+      }
+     ],
+     "targets": [
+      {
+       "code": "VGR2",
+       "name": "Voyager 2",
+       "km": 21700000000,
+       "rtlt": 145000
+      }
+     ]
+    },
+    {
+     "name": "DSS43",
+     "az": 274,
+     "el": 42,
+     "up": [
+      {
+       "sc": "New Horizons",
+       "rate": 0,
+       "band": "X",
+       "power": 19
+      }
+     ],
+     "down": [
+      {
+       "sc": "New Horizons",
+       "rate": 793.6,
+       "band": "X",
+       "power": -150
+      },
+      {
+       "sc": "New Horizons",
+       "rate": 0,
+       "band": "X",
+       "power": -160
+      }
+     ],
+     "targets": [
+      {
+       "code": "NHPC",
+       "name": "New Horizons",
+       "km": 10000000000,
+       "rtlt": 66900
       }
      ]
     }

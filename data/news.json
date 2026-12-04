@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03T07:38:17.238Z",
+ "fetched": "2026-12-04T07:59:29.218Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,237 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "b672e0bf11e7",
+   "t": "Major Storm Soaks Southern California",
+   "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+   "site": "NASA",
+   "date": "2026-12-04T05:01:00.000Z",
+   "sum": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "51703bcdc1a8",
+   "t": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+   "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-04T01:38:38.000Z",
+   "sum": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "caa8baa02782",
+   "t": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
+   "url": "https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe",
+   "site": "Universe Today",
+   "date": "2026-12-04T01:30:50.000Z",
+   "sum": "Dark matter may reveal itself through fingerprints left behind in galaxies and galaxy clusters. Physicists have now developed new tools to investigate what such signatures might look like, potentially bringing us a step closer to understanding the elusive nature of dark matter.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "e2437747def9",
+   "t": "Long Live the Water Bears, Maybe!",
+   "url": "https://www.universetoday.com/articles/long-live-the-water-bears-maybe",
+   "site": "Universe Today",
+   "date": "2026-12-04T00:59:24.000Z",
+   "sum": "The search for life in the Universe always faces a fundamental question: where are the safest habitats for life? The answer depends on what kind of life you're talking about and the habitats where it's already been found. For now, the safest one is still the only one we know about: Earth. And, at that, Earth has a bunch of different habitats where some of the hardiest forms of life thrive.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "e6eb0a62d650",
+   "t": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
+   "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-03T23:34:08.000Z",
+   "sum": "NASA announced this afternoon that Lori Glaze will retire at the end of the month. Glaze heads the Human Spaceflight Mission Directorate that oversees the Artemis lunar program, the International […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "4654a5f3d71b",
+   "t": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+   "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+   "site": "NASA",
+   "date": "2026-12-03T21:14:28.000Z",
+   "sum": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "9eb1ceadf4c1",
+   "t": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+   "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-03T21:01:59.000Z",
+   "sum": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "8ec08f40052e",
+   "t": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
+   "url": "https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury",
+   "site": "Universe Today",
+   "date": "2026-12-03T20:57:35.000Z",
+   "sum": "Bepi-Colombo is finally in orbit around Mercury. The combined ESA/JAXA mission features a unique two-orbiter design. Among the many question it hopes to answer is the mystery of Mercury's shrinkage.",
+   "desk": "missions",
+   "who": [
+    "ESA",
+    "JAXA"
+   ]
+  },
+  {
+   "id": "b8f7d1b14c83",
+   "t": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+   "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+   "site": "NASA",
+   "date": "2026-12-03T19:27:00.000Z",
+   "sum": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "6e81a0c0344a",
+   "t": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+   "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+   "site": "SpaceNews",
+   "date": "2026-12-03T18:19:00.000Z",
+   "sum": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "eddbd192e67b",
+   "t": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
+   "url": "https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing",
+   "site": "Universe Today",
+   "date": "2026-12-03T18:18:22.000Z",
+   "sum": "Oxygen doesn’t usually seem like it’s heavy. But when you have to haul literal tons of it up to the Moon for astronauts to breathe and power their rockets, it quickly becomes apparent that it’d be better not to. Enter the idea of in-situ resource utilization (ISRU), where scientists and engineers make use of the resources available in space – and in this particular case, the massive amount of oxygen held in the…",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "7b1bccb767e7",
+   "t": "Colliding Sunspots Generate Powerful Flares",
+   "url": "https://www.universetoday.com/articles/colliding-sunspots-generate-powerful-flares",
+   "site": "Universe Today",
+   "date": "2026-12-03T18:04:41.000Z",
+   "sum": "The Sun's magnetic fields drive its sunspots, flares, and coronal mass ejections. But how it all fits together has been difficult to understand in detail. New simulations based on real observations of one of the Sun's active periods show how colliding sunspots and the energy they concentrate are at the heart of the Sun's most powerful X-flares.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "a8b7409fcd59",
+   "t": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+   "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+   "site": "NASA",
+   "date": "2026-12-03T18:00:00.000Z",
+   "sum": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "c07f41861398",
+   "t": "I Am Artemis: Patricia Ortiz",
+   "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+   "site": "NASA",
+   "date": "2026-12-03T17:00:00.000Z",
+   "sum": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "55937553ede9",
+   "t": "The threats to space and the space industry in 2027",
+   "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+   "site": "SpaceNews",
+   "date": "2026-12-03T16:44:38.000Z",
+   "sum": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the space industry in 2027 appeared first on SpaceNews.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "020c00ccc471",
+   "t": "Astronaut Installs IROSA",
+   "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+   "site": "NASA",
+   "date": "2026-12-03T15:40:36.000Z",
+   "sum": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "3670c09d5f2f",
+   "t": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
+   "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
+   "site": "European Spaceflight",
+   "date": "2026-12-03T14:01:21.000Z",
+   "sum": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability could cost €9 billion. The proposed crew transportation capability will […] The post European Crew Launch Capability Could…",
+   "desk": "launch",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "6016062781d8",
+   "t": "NASA's Europa Clipper Flies Past Earth On Way to Jupiter",
+   "url": "https://skyandtelescope.org/astronomy-news/nasas-europa-clipper-flies-past-earth-on-way-to-jupiter/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-03T14:00:00.000Z",
+   "sum": "NASA’s massive Europa Clipper spacecraft zooms past Earth en route to Jupiter's icy moon Europa. The post NASA's Europa Clipper Flies Past Earth On Way to Jupiter appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "19b90d287a57",
+   "t": "A Dim, Long-Lasting Supernova That Defies Expectations",
+   "url": "https://www.universetoday.com/articles/a-dim-long-lasting-supernova-that-defies-expectations",
+   "site": "Universe Today",
+   "date": "2026-12-03T13:52:45.000Z",
+   "sum": "When white dwarfs explode, they're called Type Ia supernovae. Astronomers use them as standard candles in the cosmic distance ladder because they know they're all the same brightness. But they've found one extraordinarily dim, long-lasting one. Is it time to rethink their utility as standard candles?",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "7f2a2cb29f30",
+   "t": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+   "site": "NASA",
+   "date": "2026-12-03T07:56:43.000Z",
+   "sum": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "60cb0b1f5ee1",
+   "t": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+   "site": "NASA",
+   "date": "2026-12-03T07:12:31.000Z",
+   "sum": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
+   "desk": "missions",
+   "who": []
+  },
   {
    "id": "9581608352ba",
    "t": "America’s First Homestead Claim",
@@ -520,16 +751,6 @@
    "who": []
   },
   {
-   "id": "7752e6db247d",
-   "t": "Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar",
-   "url": "https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar",
-   "site": "Universe Today",
-   "date": "2026-11-30T02:17:39.000Z",
-   "sum": "Universe Today has had the recent privilege of exploring several groundbreaking studies regarding black holes in the early universe, including the relationship between primordial black holes and young stars and microscopic black holes reheating the early universe. To complement these incredible studies, we now explore supermassive black holes of the early universe, which was recently published in the journal Science…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "5940d85ee1d3",
    "t": "Pakistan’s First Astronaut Returns to Earth on Shenzhou-23",
    "url": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/",
@@ -561,48 +782,6 @@
    "date": "2026-11-29T18:38:06.000Z",
    "sum": "Here is SpacePolicyOnline.com’s list of space policy events for the week of November 29-December 5, 2026 and any insight we can offer about them. The House and Senate are in […]",
    "desk": "policy",
-   "who": []
-  },
-  {
-   "id": "9db442e45cb0",
-   "t": "Can Orbital AI Data Centers Ever Beat Earth on Price?",
-   "url": "https://www.universetoday.com/articles/can-orbital-ai-data-centers-ever-beat-earth-on-price",
-   "site": "Universe Today",
-   "date": "2026-11-29T12:05:24.000Z",
-   "sum": "Over the past few days we’ve been covering a series of papers by Dr. Slava Turyshev, a physicist at NASA’s Jet Propulsion Laboratory, about the realities of orbital data centers. After looking at the launch feasibility, replacement cost, and possibility of powering them via nuclear reactors, a final paper ties them all together to answer the core question of whether we should build these data centers at all – will…",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "71c975191447",
-   "t": "New Model Suggests Earth-Class Planet Lurks Beyond Pluto",
-   "url": "https://www.universetoday.com/articles/new-model-suggests-earth-class-planet-lurks-beyond-pluto",
-   "site": "Universe Today",
-   "date": "2026-11-29T03:14:56.000Z",
-   "sum": "The longstanding hypothesis that “Planet Nine” exists in the far reaches of the solar system beyond the orbit of Neptune has torn apart the scientific community. This is based on formation and evolution models of the solar system beyond 50 astronomical units (AU), which is considered the outer edge of the main Kuiper Belt, potentially revealing the existing of a large planetary object. For context, the planet…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "3582425fcc8f",
-   "t": "The Outer Solar System May Have Provided Earth's \"Core Carbon\"",
-   "url": "https://www.universetoday.com/articles/the-outer-solar-system-may-have-provided-earths-core-carbon",
-   "site": "Universe Today",
-   "date": "2026-11-29T02:22:18.000Z",
-   "sum": "A research team that includes Yale cosmochemist Damanveer Grewal makes the first observational estimate of the isotopic composition of carbon in Earth’s core.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "c961af855020",
-   "t": "Exploding Microscopic Black Holes Warmed Young Universe",
-   "url": "https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe",
-   "site": "Universe Today",
-   "date": "2026-11-29T00:22:47.000Z",
-   "sum": "Understanding the origin and evolution of black holes is quite endeavor, including how they form, behave, what they’re made of, what happens when they collide, and even what happens if you fall into one. But now imagine trying to understand black holes of the early universe, known as primordial black holes, and how they behaved almost immediately after the Big Bang. How did they contribute to the formation and…",
-   "desk": "astronomy",
    "who": []
   },
   {
@@ -640,18 +819,6 @@
    "desk": "launch",
    "who": [
     "SpaceX"
-   ]
-  },
-  {
-   "id": "321de432c6e4",
-   "t": "NASA’s Giant Pressure Cooker Reveals How Venus Hides Clues to Its Potential Watery Past",
-   "url": "https://www.universetoday.com/articles/nasas-giant-pressure-cooker-reveals-how-venus-hides-clues-to-its-potential-watery-past",
-   "site": "Universe Today",
-   "date": "2026-11-28T11:30:34.000Z",
-   "sum": "Venus will be drawing a lot of attention in the near future. So far, no spacecraft has survived on its surface for more than a few hours, and that was back in the 1970s and ‘80s. But a series of new missions coming up should give us a clearer picture of what exactly exists on the surface there. And a new paper, available in The Planetary Science Journal from Sara Taeko Port, a postdoc researcher at the University of…",
-   "desk": "missions",
-   "who": [
-    "NASA"
    ]
   },
   {
@@ -700,38 +867,6 @@
    ]
   },
   {
-   "id": "a718103def77",
-   "t": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-   "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-   "site": "NASASpaceflight",
-   "date": "2026-11-27T14:52:40.000Z",
-   "sum": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "4ac137b7816e",
-   "t": "Hundreds of ArianeGroup Workers Strike in Bremen",
-   "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
-   "site": "European Spaceflight",
-   "date": "2026-11-27T14:32:07.000Z",
-   "sum": "Nearly 650 employees at ArianeGroup’s facility in Bremen, Germany, participated in a 24-hour strike on 24 November. The facility is responsible for the production of Ariane 6 upper stages. In a statement published on 24 November, German trade union IG Metall announced that nearly 39,000 employees at 22 facilities across northern Germany had participated in […] The post Hundreds of ArianeGroup Workers Strike in…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "6121335bd5a3",
-   "t": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-   "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-   "site": "NASA",
-   "date": "2026-11-27T14:22:00.000Z",
-   "sum": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking…",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "244344bf90cf",
    "t": "This Week's Sky at a Glance, November 27 – December 6",
    "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-november-27-december-6/",
@@ -739,38 +874,6 @@
    "date": "2026-11-27T09:56:00.000Z",
    "sum": "Orion rises in the east after dinnertime. On the opposite side of the sky the Northern Cross will later plant itself, then sink. The late-night waning Moon invites your telescope for unusual perspectives on the lunar landscape. The Moon moves on to collude with Jupiter, Mars, and Regulus. (What are they up to?) The post This Week's Sky at a Glance, November 27 – December 6 appeared first on Sky & Telescope.",
    "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "0ec96d1f0c9d",
-   "t": "Shivelyuch Socked In",
-   "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-   "site": "NASA",
-   "date": "2026-11-27T05:01:00.000Z",
-   "sum": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "9f2a4f1eae45",
-   "t": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-   "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-   "site": "NASASpaceflight",
-   "date": "2026-11-26T22:40:55.000Z",
-   "sum": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com.",
-   "desk": "policy",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "3fd0ea4b8f58",
-   "t": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
-   "url": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
-   "site": "SpaceNews",
-   "date": "2026-11-26T17:53:00.000Z",
-   "sum": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United […] The post The ‘bare-knuckled’ future of life in space with Tim Marshall appeared first on SpaceNews.",
-   "desk": "other",
    "who": []
   },
   {
@@ -787,48 +890,6 @@
    ]
   },
   {
-   "id": "3263af2535d3",
-   "t": "Thales Alenia Space to Establish Dedicated Company for Cargo Return Services",
-   "url": "https://europeanspaceflight.com/thales-alenia-space-to-establish-dedicated-company-for-cargo-return-services/",
-   "site": "European Spaceflight",
-   "date": "2026-11-26T13:13:32.000Z",
-   "sum": "Thales Alenia Space is planning to establish a dedicated company to support the development and commercialisation of its proposed space station cargo transportation service. In a joint statement published on 13 November, Italian trade unions FIM, FIOM and UILM detailed the outcome of a meeting with Thales Alenia Space’s executive management team. One of the […] The post Thales Alenia Space to Establish Dedicated…",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "cfea6ef40c3a",
-   "t": "Seeking Refuge on Resolution Island",
-   "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-   "site": "NASA",
-   "date": "2026-11-26T05:01:00.000Z",
-   "sum": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "d75d0e8ff81d",
-   "t": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
-   "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
-   "site": "Spaceflight Now",
-   "date": "2026-11-26T01:27:58.000Z",
-   "sum": "The authorization granted by the Federal Communications Commission requires SpaceX to deploy the first of these satellites by Nov. 25, 2033. The full constellation is required to be operational no later than Nov. 25, 2040.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "f1247c113587",
-   "t": "FCC Approves Elon Musk’s One Million Orbital Data Centers",
-   "url": "https://spacepolicyonline.com/news/fcc-approves-elon-musks-one-million-orbital-data-centers/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-11-26T00:42:50.000Z",
-   "sum": "FCC Chairman Brendan Carr announced today that the FCC has approved Elon Musk’s request to launch one million satellites to low Earth orbit to serve as data centers in space. […]",
-   "desk": "launch",
-   "who": []
-  },
-  {
    "id": "da4ef6dee9c0",
    "t": "Hera's Images of Smashed Asteroid Moon Dimorphos, Unveiled",
    "url": "https://skyandtelescope.org/astronomy-news/hera-images-dimorphos-unveiled/",
@@ -837,40 +898,6 @@
    "sum": "On November 25th, Hera revealed new images of Didymos and its moon Dimorphos. The post Hera's Images of Smashed Asteroid Moon Dimorphos, Unveiled appeared first on Sky & Telescope.",
    "desk": "missions",
    "who": []
-  },
-  {
-   "id": "ecb5d293ef4c",
-   "t": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-   "url": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-   "site": "NASA",
-   "date": "2026-11-25T19:06:56.000Z",
-   "sum": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Mentor-Protégé Agreement, this one signed between The Boeing Company and GRACE […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "744d1cca5201",
-   "t": "MaiaSpace Ships Maia Mechanical Models to Launch Site",
-   "url": "https://europeanspaceflight.com/maiaspace-ships-maia-mechanical-models-to-launch-site/",
-   "site": "European Spaceflight",
-   "date": "2026-11-25T18:51:13.000Z",
-   "sum": "ArianeGroup subsidiary MaiaSpace has shipped full-scale mechanical models of the first and second stages of its Maia rocket to French Guiana. The stages will be used for a series of combined tests at the Guiana Space Centre in the first half of 2027. MaiaSpace announced on 25 November that the two stages left the company’s […] The post MaiaSpace Ships Maia Mechanical Models to Launch Site appeared first on European…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "8540e8010e35",
-   "t": "The FCC has authorized SpaceX to deploy 1 million satellites",
-   "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
-   "site": "Arstechnica",
-   "date": "2026-11-25T18:22:38.000Z",
-   "sum": "This constellation would increase the number of satellites in orbit by roughly 50-fold.",
-   "desk": "policy",
-   "who": [
-    "SpaceX"
-   ]
   },
   {
    "id": "2ce157bbec38",
@@ -909,28 +936,6 @@
    "site": "NOIRLab",
    "date": "2026-11-23T16:00:00.000Z",
    "sum": "Wispy blue ribbons of stellar matter float deep in the cosmos, appearing like the waving tails of betta fish. This stunning snapshot features the best, most detailed view of supernova remnant SNR G295.5+09.7 to date. It was captured by the U.S. Department of Energy-fabricated Dark Energy Camera, mounted on the U.S. National Science Foundation Víctor M. Blanco 4-meter Telescope at Cerro Tololo Inter-American…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "4254262d52d5",
-   "t": "BepiColombo Arrives at Mercury After 8-Year Odyssey",
-   "url": "https://skyandtelescope.org/astronomy-news/bepicolombo-arrives-at-mercury-after-8-year-odyssey/",
-   "site": "Sky & Telescope",
-   "date": "2026-11-21T01:38:13.000Z",
-   "sum": "Europe's and Japan’s twin orbiters will reach the innermost planet on November 21st, set to explore its many mysteries. The post BepiColombo Arrives at Mercury After 8-Year Odyssey appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": [
-    "JAXA"
-   ]
-  },
-  {
-   "id": "4bb676381451",
-   "t": "Photo Release: NSF NOIRLab-operated Facilities Capture Brightening Nearby Supernova",
-   "url": "http://noirlab.edu/public/news/noirlab2628/",
-   "site": "NOIRLab",
-   "date": "2026-11-12T21:23:32.000Z",
-   "sum": "Newly discovered supernova SN 2026ahvu in the nearby spiral galaxy NGC 1433 bedazzles new images from the Dark Energy Camera and the International Gemini Observatory. Caught early and still approaching its expected maximum brightness, SN 2026ahvu gives astronomers a valuable opportunity to study a stellar explosion as it unfolds. NSF NOIRLab is coordinating observations across the facilities it operates, working…",
    "desk": "astronomy",
    "who": []
   }

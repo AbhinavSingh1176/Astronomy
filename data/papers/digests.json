@@ -2,6 +2,70 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-03354",
+   "arxiv": "2612.03354",
+   "t": "Earth's Detectability with the Gravitational Microlensing Technique Based on the Gaia DR3 Catalogue",
+   "by": "T. Chulikorn, S. Awiphan, N. A-thano and 3 others",
+   "date": "2026-12-02",
+   "added": "2026-12-04",
+   "cat": "astro-ph.EP",
+   "status": "Accepted by MNRAS",
+   "url": "https://arxiv.org/abs/2612.03354",
+   "one": "Our results show that including fainter stars significantly increases the Earth discovery rate, following an exponential dependence on the limiting magnitude.",
+   "q": "Gravitational microlensing expanded the limit of exoplanet discovery to planets orbiting distant stars, including low-mass planets and Earth-like planets. From an alternative perspective, the same technique could allow extraterrestrial civilizations to detect Earth through the gravitational lensing effect produced by the Earth-Sun system.",
+   "how": "In this work, we update the EMZ using the latest Gaia DR3 catalogue from the previous work.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The influence of magnitude limits is investigated by selecting Gaia sources with limiting magnitudes ranging from G <= 15.0 to G <= 20.0 in intervals of 0.5 magnitudes."
+    ],
+    [
+     "From the abstract (2)",
+     "The total Earth discovery rate increases from 0.0692 events per year for the G <= 15.0, to 11.3 events per year for the G <= 20.0."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "gravitational-lensing",
+    "magnitude"
+   ],
+   "links": [
+    "canon:mayor-queloz-1995"
+   ]
+  },
+  {
+   "id": "2612-04337",
+   "arxiv": "2612.04337",
+   "t": "Signatures of Nucleosynthesis from Type Ia Supernovae in the MeV Background",
+   "by": "Nikita S. Khatiya, Dhruv S. Bal, Dieter H. Hartmann and 4 others",
+   "date": "2026-12-02",
+   "added": "2026-12-04",
+   "cat": "astro-ph.HE",
+   "status": "15 pages, 7 figures (Figure 2: Interactive plot), Accepted for publication in the Astrophysical Journal",
+   "url": "https://arxiv.org/abs/2612.04337",
+   "one": "For a power-law DTD model that captures a wide range of delays, we find that edge-like features retain higher spectral contrast and sharpness in populations dominated by longer delays than in those dominated by shorter delays, due to reduced low-redshift…",
+   "q": "Although Type Ia Supernova (SN Ia) are widely used as standard candles, the nature of their progenitors remains unclear. The progenitor channel guides the delay-time distribution (DTD), a key probe into these systems.",
+   "how": "We present a complementary approach to SN Ia rate measurement methods, based on nucleosynthesis signatures in the MeV background to constrain the nature of DTD. Further, we perform comprehensive modeling of key input parameters and demonstrate their impact on the background spectrum.",
+   "found": [
+    [
+     "From the abstract",
+     "These signatures result from escaping γ-ray line emission produced in the decay of ⁵⁶Ni during the explosion."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "redshift",
+    "spectrum",
+    "standard-candle",
+    "supernova"
+   ],
+   "links": []
+  },
+  {
    "id": "2612-04351",
    "arxiv": "2612.04351",
    "t": "Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy",
@@ -22,6 +86,37 @@
    "links": [
     "obj:jupiter",
     "obj:milky-way"
+   ]
+  },
+  {
+   "id": "2612-02603",
+   "arxiv": "2612.02603",
+   "t": "Revisiting broad line region size and black hole mass measurements in AGN samples",
+   "by": "Hagai Netzer",
+   "date": "2026-12-01",
+   "added": "2026-12-04",
+   "cat": "astro-ph.GA",
+   "status": "9 pages, 9 figures, Accepted for publication in MNRAS",
+   "url": "https://arxiv.org/abs/2612.02603",
+   "one": "I applied the two-term method to several large AGN samples and found that for the adopted thin-disk models with spin parameters of 0.7 or less, the new method yields black hole masses that are systematically smaller than conventional single-term estimates…",
+   "q": "Thin accretion disks around supermassive black holes (BHs) are thought to be the powerhouse of most active galactic nuclei (AGN). In this paper, I discuss the limitations of the scaling relations used for decades to estimate the central BH mass and show that a BLR size based only on (λL_λ) ^β leads, in many cases, to erroneous results.",
+   "how": "Given the disk luminosity and the spectral energy distribution (SED), one can derive the characteristic properties of AGN using scaling relationships between the disk luminosity at a certain wavelength, the size of the broad line region (BLR), and the width of the emission lines emitted by the gas surrounding the BH.",
+   "found": [
+    [
+     "From the abstract",
+     "This is because the number of ionizing photons emitted by the disk, which underpins such scaling relations, depends on both BH mass and accretion rate and cannot be uniquely determined from monochromatic luminosities like L₅₁₀₀ and L₃₀₀₀."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "accretion-disc",
+    "active-galactic-nucleus",
+    "black-hole"
+   ],
+   "links": [
+    "canon:shakura-sunyaev-1973"
    ]
   },
   {

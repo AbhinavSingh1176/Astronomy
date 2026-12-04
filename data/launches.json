@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03T07:38:17.300Z",
+ "fetched": "2026-12-04T07:59:29.013Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -53,14 +53,14 @@
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-06T15:44:00.000Z",
+   "net": "2026-12-06T15:54:00.000Z",
    "win": [
-    "2026-12-06T15:44:00.000Z",
-    "2026-12-06T16:48:00.000Z"
+    "2026-12-06T15:54:00.000Z",
+    "2026-12-06T15:54:00.000Z"
    ],
    "prec": "Minute",
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "provider": "SpaceX",
    "ptype": "Commercial",
    "country": "US",
@@ -101,14 +101,14 @@
   {
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "name": "Falcon 9 Block 5 | NROL-53",
-   "net": "2026-12-10T13:50:00.000Z",
+   "net": "2026-12-10T14:01:00.000Z",
    "win": [
-    "2026-12-10T13:50:00.000Z",
-    "2026-12-10T15:53:00.000Z"
+    "2026-12-10T14:01:00.000Z",
+    "2026-12-10T15:21:00.000Z"
    ],
    "prec": "Minute",
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "provider": "SpaceX",
    "ptype": "Commercial",
    "country": "US",
@@ -263,6 +263,30 @@
    "desc": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "name": "Starship V3 | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-31T00:00:00.000Z",
+   "win": [
+    "2026-12-31T00:00:00.000Z",
+    "2026-12-31T00:00:00.000Z"
+   ],
+   "prec": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Starship V3",
+   "mission": "Starlink Group 31-3 (Starship Flight 16)",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
+   "pad": "Orbital Launch Pad 2",
+   "loc": "SpaceX Starbase, TX, USA",
    "fail": null,
    "url": null
   },
@@ -937,44 +961,20 @@
    "loc": "Spaceport Kii, Japan",
    "fail": null,
    "url": null
-  },
-  {
-   "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
-   "name": "Electron | Aspera",
-   "net": "2027-01-29T00:00:00.000Z",
-   "win": [
-    "2027-01-29T00:00:00.000Z",
-    "2027-01-29T00:00:00.000Z"
-   ],
-   "prec": "Day",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "NZ",
-   "rocket": "Electron",
-   "mission": "Aspera",
-   "mtype": "Astrophysics",
-   "orbit": "Low Earth Orbit",
-   "desc": "Aspera houses an ultraviolet telescope and will examine hot gas in the intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
-   "pad": "Unknown Pad",
-   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "fail": null,
-   "url": null
   }
  ],
  "recent": [
   {
    "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
    "name": "Soyuz 2.1b | 16 x Rassvet-3",
-   "net": "2026-12-02T21:00:00.000Z",
+   "net": "2026-12-03T03:30:00.000Z",
    "win": [
-    "2026-12-02T21:00:00.000Z",
-    "2026-12-02T21:00:00.000Z"
+    "2026-12-03T03:30:00.000Z",
+    "2026-12-03T03:30:00.000Z"
    ],
-   "prec": "Day",
-   "status": "TBD",
-   "statusName": "To Be Determined",
+   "prec": "Hour",
+   "status": "Success",
+   "statusName": "Launch Successful",
    "provider": "Russian Federal Space Agency (ROSCOSMOS)",
    "ptype": "Government",
    "country": "RU",
