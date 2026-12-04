@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04T07:59:29.218Z",
+ "fetched": "2026-12-04T20:56:17.154Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,73 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "25eda718e260",
+   "t": "Artemis III Crew Inspects Orion",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+   "site": "NASA",
+   "date": "2026-12-04T17:19:39.000Z",
+   "sum": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+   "desk": "missions",
+   "who": [
+    "NASA",
+    "ESA"
+   ]
+  },
+  {
+   "id": "1b8262de767e",
+   "t": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
+   "url": "https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine",
+   "site": "Universe Today",
+   "date": "2026-12-04T16:20:58.000Z",
+   "sum": "Summarizing Gaia's mission is challenging because its discoveries are so numerous. It's a foundational mission that's measured billions of objects. The greatest compliment it can recieve is that its vast precision dataset will benefit scientific discovery for a long time into the future.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "ef122db100d7",
+   "t": "NASA, Italy to Provide Update on Moon Base Plans",
+   "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+   "site": "NASA",
+   "date": "2026-12-04T15:22:27.000Z",
+   "sum": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+   "desk": "policy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "67a8c79b5636",
+   "t": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
+   "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
+   "site": "European Spaceflight",
+   "date": "2026-12-04T15:04:15.000Z",
+   "sum": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framework agreement secured to Hisdesat in early October. The agreement […] The post Spain Awards Hisdesat €2.48 Million…",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "a1bde53921bd",
+   "t": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+   "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+   "site": "NASA",
+   "date": "2026-12-04T15:01:22.000Z",
+   "sum": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "cad9a4abeacc",
+   "t": "This Week's Sky at a Glance, December 4 – 13",
+   "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-4-13/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-04T10:06:00.000Z",
+   "sum": "Geminid meteors are already showing up. They'll peak on the night of December 13th. Jupiter, Mars and Regulus climb the east through the witching hours. \"Morning Star\" Venus is about as bright as it ever gets. The post This Week's Sky at a Glance, December 4 – 13 appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": []
+  },
   {
    "id": "b672e0bf11e7",
    "t": "Major Storm Soaks Southern California",
@@ -688,16 +755,6 @@
    "who": []
   },
   {
-   "id": "56845783f016",
-   "t": "This Year's Antarctic Ozone Hole Was One of the Largest in Almost 50 Years",
-   "url": "https://www.universetoday.com/articles/this-years-antarctic-ozone-hole-was-one-of-the-largest-in-almost-50-years",
-   "site": "Universe Today",
-   "date": "2026-11-30T17:23:08.000Z",
-   "sum": "Antarctic ozone holes are seasonal and one forms every year. The 2025 seasonal ozone hole was pretty small, but this year’s ozone hole was one of the largest in 48 years. A particularly strong polar vortex was the cause, and the hole is now closing as warmer, ozone-rich air from mid-latitudes penetrates Antarctica.",
-   "desk": "other",
-   "who": []
-  },
-  {
    "id": "131208538a85",
    "t": "Hubble Studies Galaxy Similar to Milky Way",
    "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
@@ -835,38 +892,6 @@
    ]
   },
   {
-   "id": "3faa9475649e",
-   "t": "HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System",
-   "url": "https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/",
-   "site": "European Spaceflight",
-   "date": "2026-11-28T06:00:22.000Z",
-   "sum": "German rocket builder HyImpulse has completed the first hot-fire test of its HyPLOX-90 hybrid rocket motor equipped with a thrust vector control system, marking a milestone in the development of its SL1 orbital launch vehicle. HyImpulse announced the successful test in a 27 November update. Speaking to European Spaceflight, the company confirmed that the test […] The post HyImpulse Completes First Hot-Fire Test with…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "4d1316fc7582",
-   "t": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-   "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
-   "site": "SpaceNews",
-   "date": "2026-11-27T15:35:22.000Z",
-   "sum": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting […] The post Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates appeared first on SpaceNews.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "b19d92564b49",
-   "t": "Artemis III Astronaut Andre Douglas Visits VAB",
-   "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-   "site": "NASA",
-   "date": "2026-11-27T15:01:00.000Z",
-   "sum": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion […]",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "244344bf90cf",
    "t": "This Week's Sky at a Glance, November 27 – December 6",
    "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-november-27-december-6/",
@@ -916,16 +941,6 @@
    "site": "Sky & Telescope",
    "date": "2026-11-24T21:03:51.000Z",
    "sum": "A stable cloud of sodium around Jupiter's moon Europa likely has its source in Europa's subsurface ocean. The post Sodium Vapor Around Europa Hints at Its Ocean appeared first on Sky & Telescope.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "b4d5f8a1635a",
-   "t": "Record-Breaking Black Hole Beacon Shines from the Early Universe",
-   "url": "https://skyandtelescope.org/astronomy-news/record-breaking-black-hole-beacon-shines-from-the-early-universe/",
-   "site": "Sky & Telescope",
-   "date": "2026-11-24T17:53:00.000Z",
-   "sum": "There’s a new record-holder for the most distant quasar — a gas-grazing supermassive black hole in a galaxy when the universe was just a few hundred million years old. The post Record-Breaking Black Hole Beacon Shines from the Early Universe appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
   },

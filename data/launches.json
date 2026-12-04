@@ -1,38 +1,14 @@
 {
- "fetched": "2026-12-04T07:59:29.013Z",
+ "fetched": "2026-12-04T20:56:18.924Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
-   "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-   "name": "Falcon 9 Block 5 | CHORUS",
-   "net": "2026-12-04T12:55:00.000Z",
-   "win": [
-    "2026-12-04T12:55:00.000Z",
-    "2026-12-04T13:24:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "CHORUS",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation…",
-   "pad": "Space Launch Complex 40",
-   "loc": "Cape Canaveral SFS, FL, USA",
-   "fail": null,
-   "url": null
-  },
-  {
    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
    "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-04T20:02:00.000Z",
+   "net": "2026-12-05T19:48:00.000Z",
    "win": [
-    "2026-12-04T20:02:00.000Z",
-    "2026-12-04T23:02:00.000Z"
+    "2026-12-05T19:48:00.000Z",
+    "2026-12-05T22:48:00.000Z"
    ],
    "prec": "Minute",
    "status": "Go",
@@ -53,10 +29,10 @@
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-06T15:54:00.000Z",
+   "net": "2026-12-07T15:50:00.000Z",
    "win": [
-    "2026-12-06T15:54:00.000Z",
-    "2026-12-06T15:54:00.000Z"
+    "2026-12-07T15:50:00.000Z",
+    "2026-12-07T15:50:00.000Z"
    ],
    "prec": "Minute",
    "status": "Go",
@@ -71,6 +47,30 @@
    "desc": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+   "name": "Long March 4B | Undisclosed payload",
+   "net": "2026-12-09T23:25:00.000Z",
+   "win": [
+    "2026-12-09T23:19:00.000Z",
+    "2026-12-09T23:41:00.000Z"
+   ],
+   "prec": "Hour",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "ptype": "Government",
+   "country": "CN",
+   "rocket": "Long March 4B",
+   "mission": "Undisclosed payload",
+   "mtype": "Unknown",
+   "orbit": "Unknown",
+   "desc": "Details TBD.",
+   "pad": "Launch Area 94 (SLS-2 / 603)",
+   "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
    "fail": null,
    "url": null
   },
@@ -965,6 +965,30 @@
  ],
  "recent": [
   {
+   "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
+   "name": "Falcon 9 Block 5 | CHORUS",
+   "net": "2026-12-04T12:55:00.000Z",
+   "win": [
+    "2026-12-04T12:55:00.000Z",
+    "2026-12-04T13:24:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Success",
+   "statusName": "Launch Successful",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "CHORUS",
+   "mtype": "Earth Science",
+   "orbit": "Low Earth Orbit",
+   "desc": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation…",
+   "pad": "Space Launch Complex 40",
+   "loc": "Cape Canaveral SFS, FL, USA",
+   "fail": null,
+   "url": null
+  },
+  {
    "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
    "name": "Soyuz 2.1b | 16 x Rassvet-3",
    "net": "2026-12-03T03:30:00.000Z",
@@ -1417,30 +1441,6 @@
    "desc": "Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS.",
    "pad": "Rocket Lab Launch Complex 1A",
    "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "bff2fc91-eddd-4dfc-af26-ac0674cfab4d",
-   "name": "Soyuz 2.1b Fregat-M | MKA Kinosputnik, KOEN and others",
-   "net": "2026-11-14T01:16:00.000Z",
-   "win": [
-    "2026-11-14T00:50:00.000Z",
-    "2026-11-14T01:50:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-   "ptype": "Government",
-   "country": "RU",
-   "rocket": "Soyuz 2.1b Fregat-M",
-   "mission": "MKA Kinosputnik, KOEN and others",
-   "mtype": "Technology",
-   "orbit": "Sun-Synchronous Orbit",
-   "desc": "Share-ride of multiple satellites, including dual-use optical Earth observation satellites and drone-guiding satellites: * MKA Kinosputnik * KOEN, KA MT-LAB * NPO Kaisant 6U cubesat with a Germes modem * NPO Kaisant 16U cubesat with Gonets modems",
-   "pad": "Cosmodrome Site 1S",
-   "loc": "Vostochny Cosmodrome, Siberia, Russian Federation",
    "fail": null,
    "url": null
   }
