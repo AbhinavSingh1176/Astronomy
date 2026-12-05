@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05T07:56:34.560Z",
+ "fetched": "2026-12-05T20:37:09.655Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,28 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "b762fe73760f",
+   "t": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+   "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-05T18:44:12.000Z",
+   "sum": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "6546367451f8",
+   "t": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
+   "url": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
+   "site": "Universe Today",
+   "date": "2026-12-05T16:33:29.000Z",
+   "sum": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet they've been found orbiting really old stars. New research can explain many of them, and the Milky Way's gravitational tides are responsible.",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "61f450da2bb7",
    "t": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
@@ -815,16 +837,6 @@
    ]
   },
   {
-   "id": "192c94e061fc",
-   "t": "Searching for Trapped Dark Matter in the Sun, Earth, Jupiter and White Dwarfs",
-   "url": "https://www.universetoday.com/articles/searching-for-trapped-dark-matter-in-the-sun-earth-jupiter-and-white-dwarfs",
-   "site": "Universe Today",
-   "date": "2026-11-30T20:45:30.000Z",
-   "sum": "Physicists are searching everywhere for dark matter. If dark matter is weakly interacting massive particles (WIMPS), then it's theoretically possible they can become trapped in the Sun, Earth, Jupiter, even white dwarfs, and then be forced to self-annihilate. Physicists can't search for WIMPS directly, but they can observe these bodies for the results of DM self-annihilation.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "131208538a85",
    "t": "Hubble Studies Galaxy Similar to Milky Way",
    "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
@@ -876,18 +888,6 @@
    "sum": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
    "desk": "other",
    "who": []
-  },
-  {
-   "id": "5940d85ee1d3",
-   "t": "Pakistan’s First Astronaut Returns to Earth on Shenzhou-23",
-   "url": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-11-30T01:49:25.000Z",
-   "sum": "Pakistan’s first astronaut returned to Earth today after 5 days on China’s Tiangong space station. Muhammad Zeeshan Ali launched on Tuesday (EST) on Shenzhou-24 with two Chinese taikonauts and came […]",
-   "desk": "launch",
-   "who": [
-    "CNSA"
-   ]
   },
   {
    "id": "244344bf90cf",
