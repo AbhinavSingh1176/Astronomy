@@ -1,7 +1,19 @@
 {
- "fetched": "2026-12-04T07:59:28.291Z",
+ "fetched": "2026-12-05T07:56:34.037Z",
  "source": "NASA Astronomy Picture of the Day (science.nasa.gov/apod)",
  "days": [
+  {
+   "date": "2026-12-05",
+   "title": "MESSENGER's First Day",
+   "text": "One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet. The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude meridian. After more than 4 years in Mercury orbit, the MESSENGER spacecraft was targeted to impact the surface on April 30, 2015. That marked the end of the first Mercury orbiter's pioneering exploration of the rocky terrestrial world. Tomorrow's picture: Sunday's Childe",
+   "media": "image",
+   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg",
+   "thumb": null,
+   "credit": null,
+   "by": "NASA / JHU APL / CIW",
+   "page": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"
+  },
   {
    "date": "2026-12-04",
    "title": "Northern Mercury from BepiColombo",

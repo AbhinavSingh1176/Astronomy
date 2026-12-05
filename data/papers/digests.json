@@ -2,6 +2,95 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-04947",
+   "arxiv": "2612.04947",
+   "t": "Diagnosing dark energy in the post-DESI era: From effective dynamics to multi-probe consistency tests",
+   "by": "Xin Zhang",
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "cat": "astro-ph.CO",
+   "status": "33 pages, 4 figures; Invited Review for Science China-Physics, Mechanics & Astronomy. Published in Sci. China-Phys. Mech. Astron. 69, 120401 (2026)",
+   "url": "https://arxiv.org/abs/2612.04947",
+   "one": "We argue that the post-DESI era is shifting dark-energy research from parameter fitting toward multi-sector physical diagnosis.",
+   "q": "The recent baryon acoustic oscillation (BAO) measurements from the Dark Energy Spectroscopic Instrument (DESI) have sharpened one of the central questions in modern cosmology: whether cosmic acceleration is driven by a true cosmological constant or by new physics in the dark sector, gravity, or the early Universe. Although DESI BAO data alone remain broadly consistent with flat ΛCDM model, their combination with cosmic microwave background (CMB) and supernova observations shows a moderate preference for an evolving dark-energy equation of state, often associated with effective phantom-crossing behavior.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract",
+     "We discuss dynamical dark energy as an effective description of the expansion history, compare it with interacting dark-energy and modified-gravity interpretations, and examine how the Hubble tension, the S₈ tension and cosmological neutrino-mass constraints act as joint consistency tests of the underlying framework."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "cosmic-microwave-background",
+    "dark-energy",
+    "spectrum",
+    "supernova"
+   ],
+   "links": [
+    "obj:cmb",
+    "canon:penzias-wilson-1965"
+   ]
+  },
+  {
+   "id": "2612-04534",
+   "arxiv": "2612.04534",
+   "t": "Tracing methanol survival through collapse to planet-forming regions",
+   "by": "Julia C. Santos, Katerina Slavicinska, Karin I. Oberg and 3 others",
+   "date": "2026-12-02",
+   "added": "2026-12-05",
+   "cat": "astro-ph.EP",
+   "status": "Accepted for publication in ApJL. 10 pages, 4 figures, 1 table + appendix",
+   "url": "https://arxiv.org/abs/2612.04534",
+   "one": "These results indicate that methanol abundances are largely preserved throughout transport across the protostellar envelope until reaching the material feeding planet-forming disks.",
+   "q": "The inheritance of organic material from molecular clouds to planet-forming regions sets the initial chemical conditions for the formation of potentially habitable worlds, yet it remains unclear how much of the rich organic inventory observed in protostellar environments is ultimately incorporated into planet-forming disks. This issue is particularly important for methanol, a major constituent of interstellar ices and a key precursor to more complex prebiotic molecules.",
+   "how": "Here, we combine ALMA and JWST observations of water and methanol toward five solar-type protostars to perform the first direct comparison of CH3OH abundances in cold envelope ices with those in the warm inner-envelope gas feeding the disk. We obtain self-consistent measurements across phases and find that the ice and gas ratios agree within uncertainties in four of the five sources.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [],
+   "links": []
+  },
+  {
+   "id": "2612-04749",
+   "arxiv": "2612.04749",
+   "t": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
+   "by": "Rachid Ouyed",
+   "date": "2026-12-02",
+   "added": "2026-12-05",
+   "cat": "astro-ph.HE",
+   "status": "54 pages: 19 of main text, 32 in five appendices, 3 of references; 15 figures (8 in the main text), 14 tables (5 in the main text). Comments welcome",
+   "url": "https://arxiv.org/abs/2612.04749",
+   "one": "We predict bursts without bright X-rays, spin periods of 0.4-2 s in ordinary repeaters, and windows that open first at high frequency.",
+   "q": "The most active repeating fast radio bursts (FRBs) show no spin period, burst energies rarely exceed 10^42 erg, and some sources lie far from star formation. We trace all three to a QCD magnetar: the hybrid star left when a massive neutron star's core converts to quark matter, up to tens of millions of years after birth.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "That core has a ~10^17 G field and holds ~10^49 erg, shed as magnetic bubbles."
+    ],
+    [
+     "From the abstract (2)",
+     "These surface in the polar cap with radii near 15 cm, and a group ringing together yields the FRB."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "fast-radio-burst",
+    "magnetar",
+    "neutron-star"
+   ],
+   "links": [
+    "obj:sgr-1935",
+    "canon:hewish-1968"
+   ]
+  },
+  {
    "id": "2612-03354",
    "arxiv": "2612.03354",
    "t": "Earth's Detectability with the Gravitational Microlensing Technique Based on the Gaia DR3 Catalogue",
