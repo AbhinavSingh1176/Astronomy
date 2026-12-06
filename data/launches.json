@@ -1,31 +1,7 @@
 {
- "fetched": "2026-12-05T20:37:09.686Z",
+ "fetched": "2026-12-06T07:42:39.857Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-05T21:00:00.000Z",
-   "win": [
-    "2026-12-05T19:48:00.000Z",
-    "2026-12-05T23:48:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "NROL-132",
-   "mtype": "Government/Top Secret",
-   "orbit": "Low Earth Orbit",
-   "desc": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-   "pad": "Space Launch Complex 4E",
-   "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -961,9 +937,57 @@
    "loc": "Spaceport Kii, Japan",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
+   "name": "Electron | Aspera",
+   "net": "2027-01-29T00:00:00.000Z",
+   "win": [
+    "2027-01-29T00:00:00.000Z",
+    "2027-01-29T00:00:00.000Z"
+   ],
+   "prec": "Day",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "Rocket Lab",
+   "ptype": "Commercial",
+   "country": "NZ",
+   "rocket": "Electron",
+   "mission": "Aspera",
+   "mtype": "Astrophysics",
+   "orbit": "Low Earth Orbit",
+   "desc": "Aspera houses an ultraviolet telescope and will examine hot gas in the intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
+   "pad": "Unknown Pad",
+   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
+  {
+   "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+   "name": "Falcon 9 Block 5 | NROL-132",
+   "net": "2026-12-05T21:00:00.000Z",
+   "win": [
+    "2026-12-05T19:48:00.000Z",
+    "2026-12-05T23:48:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Success",
+   "statusName": "Launch Successful",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "NROL-132",
+   "mtype": "Government/Top Secret",
+   "orbit": "Low Earth Orbit",
+   "desc": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "pad": "Space Launch Complex 4E",
+   "loc": "Vandenberg SFB, CA, USA",
+   "fail": null,
+   "url": null
+  },
   {
    "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
    "name": "Falcon 9 Block 5 | CHORUS",
@@ -1417,30 +1441,6 @@
    "desc": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit that will offer broadband internet access, this constellation will be managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km…",
    "pad": "Space Launch Complex 41",
    "loc": "Cape Canaveral SFS, FL, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "db3500ac-965b-4ad8-b417-cb8d8d005586",
-   "name": "Electron | The Mountain God Rises (iQPS Launch 10)",
-   "net": "2026-11-14T05:30:00.000Z",
-   "win": [
-    "2026-11-14T05:30:00.000Z",
-    "2026-11-14T05:30:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "NZ",
-   "rocket": "Electron",
-   "mission": "The Mountain God Rises (iQPS Launch 10)",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS.",
-   "pad": "Rocket Lab Launch Complex 1A",
-   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null
   }

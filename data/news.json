@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05T20:37:09.655Z",
+ "fetched": "2026-12-06T07:42:40.017Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,28 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "c9448b76b5b1",
+   "t": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
+   "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
+   "site": "European Spaceflight",
+   "date": "2026-12-06T06:00:31.000Z",
+   "sum": "As the German aerospace agency DLR conducts a final round of testing of its Reusability Flight Experiment (ReFEx), it has announced that it is targeting May 2027 for the demonstrator’s launch. The flight had previously been expected to take place before the end of 2026. In a 3 December update, DLR revealed that ReFEx is […] The post Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027 appeared first…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "91d146ed6eb6",
+   "t": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
+   "url": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars",
+   "site": "Universe Today",
+   "date": "2026-12-05T21:54:24.000Z",
+   "sum": "An international team of scientists has developed a method that can find pulsars in publicly available NASA data about a million times faster than before. This opens the door to discovering many more of these rapidly spinning objects, including pulsars in binary systems.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "b762fe73760f",
    "t": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
@@ -814,16 +836,6 @@
    "who": []
   },
   {
-   "id": "8fcb9fee46dd",
-   "t": "Faraway Object Beckons From The Very Infant Universe",
-   "url": "https://www.universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe",
-   "site": "Universe Today",
-   "date": "2026-11-30T21:38:36.000Z",
-   "sum": "It took a little doing, but an international group of astronomers has measured the most distant Little Red Dot (LRD) known. It's actually a supermassive black hole existing in an infant galaxy at a time when the Universe was at most only 500 million years old. That's awfully early for such a massive monster to have formed in such a short time.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "7c8bcb238783",
    "t": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
    "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
@@ -877,16 +889,6 @@
    "date": "2026-11-30T11:54:30.000Z",
    "sum": "German rocket builder Isar Aerospace has unveiled plans to develop a partially reusable super heavy-lift launch vehicle capable of delivering payloads of up to 50 tonnes to low Earth orbit. The company plans to launch the rocket for the first time in 2031. Announced on 30 November during the inauguration of the company’s new headquarters […] The post Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket…",
    "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "ab6a375bb974",
-   "t": "Alpenglow Bathes Himalayas in Gold",
-   "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-   "site": "NASA",
-   "date": "2026-11-30T05:01:00.000Z",
-   "sum": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-   "desk": "other",
    "who": []
   },
   {

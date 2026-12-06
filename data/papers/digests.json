@@ -2,6 +2,66 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-05433",
+   "arxiv": "2612.05433",
+   "t": "Toward an Efficient Separation of Individual Signals and Stochastic Backgrounds in Future Pulsar Timing Arrays",
+   "by": "Kazuya Furusawa, Sachiko Kuroyanagi and Kiyotomo Ichiki",
+   "date": "2026-12-03",
+   "added": "2026-12-06",
+   "cat": "astro-ph.CO",
+   "status": "11 pages, 5 figures",
+   "url": "https://arxiv.org/abs/2612.05433",
+   "one": "Our results highlight that, although pulsar terms must be treated carefully in the simultaneous search, the Fe-statistic remains a computationally efficient and effective tool for future PTA analyses.",
+   "q": "Gravitational wave background (GWB) from supermassive black hole binaries (SMBHBs) is one of the most promising signals for detection with upcoming pulsar timing array (PTA) observations. In future PTA datasets from the Square Kilometre Array (SKA), multiple continuous gravitational waves (CGWs) from individually loud SMBHBs may coexist with the stochastic GWB.",
+   "how": "In this paper, we propose a reduced-likelihood formulation for the simultaneous search based on the Fe-statistic, which models CGWs with only Earth term and the GWB, and enables efficient Bayesian inference.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-wave",
+    "pulsar",
+    "pulsar-timing-array"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-05655",
+   "arxiv": "2612.05655",
+   "t": "Composition and physical properties of 289P/Blanpain from 2024 Phoenicid meteor shower observations",
+   "by": "Shinsuke Abe, Peter Jenniskens, Daiki Nobe and 9 others",
+   "date": "2026-12-03",
+   "added": "2026-12-06",
+   "cat": "astro-ph.EP",
+   "status": "12 pages, 10 figures, 3 tables. Accepted for publication in A&A",
+   "url": "https://arxiv.org/abs/2612.05655",
+   "one": "The results are consistent with 289P/Blanpain preserving primitive material, but meteor spectra at these low speeds cannot by themselves distinguish cometary from asteroidal material.",
+   "q": "The Jupiter-family comet 289P/Blanpain, parent body of the episodic Phoenicid meteor shower, is a candidate target of Japan's next-generation small-body sample return mission. The comet is nearly dormant, so Phoenicid meteors are currently the only direct probe of the material it shed.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "We characterize the activity, radiants, and orbits of the 2024 return of the shower and present the first spectra of Phoenicid meteors."
+    ],
+    [
+     "From the abstract (2)",
+     "Slitless video spectrographs were operated at two sites in Japan, and 92 Phoenicid orbits triangulated by the SonotaCo, CAMS, and Global Meteor Network were analyzed."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "spectrum"
+   ],
+   "links": [
+    "obj:jupiter"
+   ]
+  },
+  {
    "id": "2612-04947",
    "arxiv": "2612.04947",
    "t": "Diagnosing dark energy in the post-DESI era: From effective dynamics to multi-probe consistency tests",
@@ -32,6 +92,37 @@
    "links": [
     "obj:cmb",
     "canon:penzias-wilson-1965"
+   ]
+  },
+  {
+   "id": "2612-04510",
+   "arxiv": "2612.04510",
+   "t": "Could all long-period radio transients be white dwarf binaries?",
+   "by": "Ingrid Pelisoli and Natasha Hurley-Walker",
+   "date": "2026-12-02",
+   "added": "2026-12-06",
+   "cat": "astro-ph.SR",
+   "status": "12 pages, 9 figures. Main results summarised in Table 2 and Figure 8. Accepted for publication in MNRAS",
+   "url": "https://arxiv.org/abs/2612.04510",
+   "one": "We find that the observed periods of LPTs are generally compatible with near Roche lobe filling companions to white dwarfs, and in particular all systems where the companion is detected are consistent with a filling factor > 70%.",
+   "q": "Long-period radio transients (LPTs) are a phenomenon characterised by radio pulses displaying periods in the range of minutes to hours or even days, too long to be explained as rotationally-powered neutron stars. Their nature is an ongoing dilemma, with slow spinning magnetars and binary white dwarf stars emerging as the leading scenarios.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract",
+     "We propose a white dwarf binary framework that can explain all 19 published LPTs except ASKAP J075024-205945, assuming its tentative 14.5 day period is real and orbital."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "magnetar",
+    "neutron-star",
+    "white-dwarf"
+   ],
+   "links": [
+    "canon:hewish-1968"
    ]
   },
   {
