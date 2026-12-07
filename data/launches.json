@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06T07:42:39.857Z",
+ "fetched": "2026-12-07T08:25:34.987Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -95,6 +95,30 @@
    "desc": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+   "name": "Long March 4B | Undisclosed payload",
+   "net": "2026-12-11T03:10:00.000Z",
+   "win": [
+    "2026-12-11T03:03:00.000Z",
+    "2026-12-11T03:31:00.000Z"
+   ],
+   "prec": "Hour",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "ptype": "Government",
+   "country": "CN",
+   "rocket": "Long March 4B",
+   "mission": "Undisclosed payload",
+   "mtype": "Unknown",
+   "orbit": "Unknown",
+   "desc": "Details TBD.",
+   "pad": "Launch Complex 9",
+   "loc": "Taiyuan Satellite Launch Center, People's Republic of China",
    "fail": null,
    "url": null
   },
@@ -819,54 +843,6 @@
    "url": null
   },
   {
-   "id": "ed2bf159-ee2d-4b60-bb8e-e964c005c8d9",
-   "name": "Zéphyr | Maiden Flight",
-   "net": "2026-12-31T00:00:00.000Z",
-   "win": [
-    "2026-12-31T00:00:00.000Z",
-    "2026-12-31T00:00:00.000Z"
-   ],
-   "prec": "Year",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "Latitude",
-   "ptype": "Commercial",
-   "country": "OM",
-   "rocket": "Zéphyr",
-   "mission": "Maiden Flight",
-   "mtype": "Test Flight",
-   "orbit": "Low Earth Orbit",
-   "desc": "Maiden flight of the Zéphyr small launch vehicle.",
-   "pad": "Launch Complex 3",
-   "loc": "Etlaq Spaceport",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "name": "Falcon Heavy | Griffin Mission One",
-   "net": "2027-01-06T00:00:00.000Z",
-   "win": [
-    "2027-01-06T00:00:00.000Z",
-    "2027-01-06T00:00:00.000Z"
-   ],
-   "prec": "Day",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon Heavy",
-   "mission": "Griffin Mission One",
-   "mtype": "Lunar Exploration",
-   "orbit": "Lunar Orbit",
-   "desc": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-   "pad": "Launch Complex 39A",
-   "loc": "Kennedy Space Center, FL, USA",
-   "fail": null,
-   "url": null
-  },
-  {
    "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
    "name": "H3-30 | IGS Optical Diversification 1",
    "net": "2027-01-10T23:00:00.000Z",
@@ -959,6 +935,30 @@
    "desc": "Aspera houses an ultraviolet telescope and will examine hot gas in the intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
    "pad": "Unknown Pad",
    "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "net": "2027-01-31T00:00:00.000Z",
+   "win": [
+    "2027-01-31T00:00:00.000Z",
+    "2027-01-31T00:00:00.000Z"
+   ],
+   "prec": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "Amazon Leo (LF-05)",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "pad": "Unknown Pad",
+   "loc": "Cape Canaveral SFS, FL, USA",
    "fail": null,
    "url": null
   }

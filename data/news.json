@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06T07:42:40.017Z",
+ "fetched": "2026-12-07T08:25:33.692Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,36 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "096c6fe9768b",
+   "t": "A Greener Anatahan",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+   "site": "NASA",
+   "date": "2026-12-07T05:00:00.000Z",
+   "sum": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "ab70ccaa9640",
+   "t": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
+   "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions",
+   "site": "Universe Today",
+   "date": "2026-12-06T23:52:44.000Z",
+   "sum": "In its latest newsletter, the Astrosociology Research Institute (ARI) shares stories that show how analog astronaut missions could have broader societal benefits. The missions not only prepare potential astronauts for space exploration but could also lead to a brighter future here on Earth.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "fd48c2867a32",
+   "t": "What’s Happening in Space Policy December 6-12, 2026",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-06T22:40:40.000Z",
+   "sum": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 6-12, 2026 and any insight we can offer about them. The House and Senate are in session […]",
+   "desk": "policy",
+   "who": []
+  },
   {
    "id": "c9448b76b5b1",
    "t": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
@@ -826,16 +856,6 @@
    ]
   },
   {
-   "id": "e8f3dafcbc24",
-   "t": "Water Vapor Reveals Black Hole Characteristics",
-   "url": "https://www.universetoday.com/articles/water-vapor-reveals-black-hole-characteristics",
-   "site": "Universe Today",
-   "date": "2026-11-30T23:21:29.000Z",
-   "sum": "Black holes aren't the easiest things to spot in the Universe. They suck in everything that gets too close, including light. However, astronomers have other ways of detecting these objects. For one, the material that spirals into a black hole gets superheated, and that gives off radiation, often in the form of X-rays and radio emissions. It's not the black hole itself, but the surrounding region that reveals clues…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "7c8bcb238783",
    "t": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
    "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
@@ -860,36 +880,6 @@
     "NASA",
     "ESA"
    ]
-  },
-  {
-   "id": "a676dbd585c3",
-   "t": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
-   "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-   "site": "SpaceNews",
-   "date": "2026-11-30T14:00:00.000Z",
-   "sum": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […] The post OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight. appeared first on SpaceNews.",
-   "desk": "policy",
-   "who": []
-  },
-  {
-   "id": "cf1cfee2b6bf",
-   "t": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-   "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-   "site": "NASASpaceflight",
-   "date": "2026-11-30T13:04:28.000Z",
-   "sum": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "cd8114d1497c",
-   "t": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
-   "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
-   "site": "European Spaceflight",
-   "date": "2026-11-30T11:54:30.000Z",
-   "sum": "German rocket builder Isar Aerospace has unveiled plans to develop a partially reusable super heavy-lift launch vehicle capable of delivering payloads of up to 50 tonnes to low Earth orbit. The company plans to launch the rocket for the first time in 2031. Announced on 30 November during the inauguration of the company’s new headquarters […] The post Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket…",
-   "desk": "launch",
-   "who": []
   },
   {
    "id": "244344bf90cf",

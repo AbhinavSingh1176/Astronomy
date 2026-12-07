@@ -2,6 +2,100 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-07878",
+   "arxiv": "2612.07878",
+   "t": "Solivagant Planets with Moons as Interstellar Vessels of Life",
+   "by": "Valeri V. Makarov",
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "cat": "astro-ph.EP",
+   "status": "Published in this form in Geosciences, 2026, 16(12), 511. Published in Geosciences, 2026, 16(12), 511",
+   "url": "https://arxiv.org/abs/2612.07878",
+   "one": "If later captured into a young star-forming region, it could contaminate protoplanetary disks and nascent planets with these rogue ecosystems, offering a planet-scale route to interstellar panspermia.",
+   "q": "Theory and observations suggest that a large number of solivagant (free-floating) planets roam the Galaxy without being gravitationally attached to any host star. Planets detached through stellar mass loss or ejected by more massive peers can retain gravitationally bound moons.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract",
+     "In contrast to previous models of exomoons around free-floating planets, this habitat requires no thick CO₂- or hydrogen-dominated atmosphere, because the water is confined to a subsurface ocean, closely resembling the icy moons of the outer Solar System."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "protoplanetary-disc"
+   ],
+   "links": [
+    "obj:europa",
+    "obj:enceladus",
+    "canon:waite-2017"
+   ]
+  },
+  {
+   "id": "2612-07462",
+   "arxiv": "2612.07462",
+   "t": "Quantifying the local bulk flow anomaly with ΛCDM predictions",
+   "by": "C. Duangchan, A. Valade and N. I. Libeskind",
+   "date": "2026-12-04",
+   "added": "2026-12-07",
+   "cat": "astro-ph.CO",
+   "status": "accepted in A&A; 13 pages, 8 figures",
+   "url": "https://arxiv.org/abs/2612.07462",
+   "one": "Yet, the signal might be an artifact of the sparsity and anisotropy of the velocity data, and the next generation of peculiar velocity surveys will be decisive on this matter.",
+   "q": "Recent measurements of the bulk motion of the local Universe show a tension with the Lambda-Cold Dark Matter (ΛCDM) model, concentrated near 120-160 Mpc/h. It remains unclear whether this tension reflects a genuine cosmological anomaly or catalog-specific effects.",
+   "how": "We quantify the goodness of fit of the observed bulk flow under ΛCDM using three determinations, which are not statistically independent, and identify the cosmographic origin of the anomaly by relating the bulk flow to the surrounding gravitational influence. We analyze 10⁵ Milky Way-like observers in the HugeMultiDark N-body simulation, ranked by χ² agreement with each bulk flow measurement, and measure the alignment between the bulk flow and the gravitational dipole of the surrounding shells.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The profiles share a common dip-and-rise shape peaking around 140 Mpc/h."
+    ],
+    [
+     "From the abstract (2)",
+     "Mock observers reproducing this shape show a misalignment between the bulk flow at 60-80 Mpc/h and the gravitational pull of the shell between roughly 80 and 160 Mpc/h, followed by a strong realignment beyond."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "dark-matter",
+    "lambda-cdm",
+    "parsec",
+    "peculiar-velocity"
+   ],
+   "links": [
+    "obj:milky-way",
+    "obj:great-attractor",
+    "canon:rubin-ford-1970"
+   ]
+  },
+  {
+   "id": "2612-06577",
+   "arxiv": "2612.06577",
+   "t": "Exorcising ghosts with gravitational waves",
+   "by": "Gaetano Lambiase, Shinji Mukohyama, Tanmay Kumar Poddar and Anna Chiara Rescigno",
+   "date": "2026-12-03",
+   "added": "2026-12-07",
+   "cat": "gr-qc",
+   "status": "6 pages, 4 figures, matched with the published version. Published in Physical Review Letters 137, 231501 (2026)",
+   "url": "https://arxiv.org/abs/2612.06577",
+   "one": "Our results serve the first GW test of fourth-order gravity and can be extended to alternative gravity theories.",
+   "q": "Gravitational wave (GW) observations place stringent constraints on fourth-order gravity. In the vanishing mode-mass limit, cancellations among the massless graviton and extra massive spin-2 ghost and scalar modes prevent recovery of the general relativity quadrupole formula, in direct conflict with precision binary measurements.",
+   "how": "Using pulsar binaries and GW170817, we derive a lower bound m> 4.6×10⁻¹²~eV on the massive modes in ghostful theory and also obtain mass-dependent coupling constraints on ghost-free fourth-order gravity.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "gravitational-wave",
+    "pulsar"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
    "id": "2612-05433",
    "arxiv": "2612.05433",
    "t": "Toward an Efficient Separation of Individual Signals and Stochastic Backgrounds in Future Pulsar Timing Arrays",
