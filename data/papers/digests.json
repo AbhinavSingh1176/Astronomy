@@ -2,6 +2,103 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-08590",
+   "arxiv": "2612.08590",
+   "t": "Measuring the diffuse baryon fraction with a 3×2-point analysis of fast radio bursts, galaxies, and cosmic microwave background lensing",
+   "by": "Dao-Hong Zhai, F. Y. Wang and Z. G. Dai",
+   "date": "2026-12-05",
+   "added": "2026-12-08",
+   "cat": "astro-ph.CO",
+   "status": "18 pages, 9 figures, accepted for publication in ApJ",
+   "url": "https://arxiv.org/abs/2612.08590",
+   "one": "In this paper, we measure the angular cross-power spectrum between CHIME FRB DMs and DESI Legacy Imaging Surveys luminous red galaxies (LRGs) in three tomographic redshift bins.",
+   "q": "Fast radio bursts (FRBs) provide a direct probe of the ionized baryons along cosmological sightlines through their dispersion measures (DMs). Cross-correlation between FRBs and tracers of large-scale structure offers an independent way to constrain f_diffuse, an effective fraction of cosmic baryons in the diffuse intergalactic and halo-associated gas.",
+   "how": "We combine the DM-galaxy cross-spectrum with the galaxy auto-spectrum and the cross-spectrum between galaxies and CMB lensing in a 3×2-point analysis, which calibrates the halo occupation distribution and the matter clustering amplitude. We introduce baryon acoustic oscillation (BAO) data and the Big Bang nucleosynthesis (BBN) prior to reduce degeneracies with cosmological parameters.",
+   "found": [
+    [
+     "From the abstract",
+     "A joint eleven-parameter Markov chain Monte Carlo (MCMC) analysis over 70 ≤ ℓ< 731 yields f_diffuse = 0.614^+0.423_-0.420."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "cosmic-microwave-background",
+    "fast-radio-burst",
+    "gravitational-lensing",
+    "redshift"
+   ],
+   "links": [
+    "obj:milky-way",
+    "obj:cmb",
+    "canon:penzias-wilson-1965"
+   ]
+  },
+  {
+   "id": "2612-08514",
+   "arxiv": "2612.08514",
+   "t": "Gravitational wave detection of ultra-compact binary sources using the IDA and USGS seismic arrays",
+   "by": "Ray Abma",
+   "date": "2026-12-05",
+   "added": "2026-12-08",
+   "cat": "astro-ph.IM",
+   "status": "11 pages, 12 figures",
+   "url": "https://arxiv.org/abs/2612.08514",
+   "one": "This method might be used to detect other short period binary star systems and may be useful in increasing the sensitivity of proposed gravitational wave detectors such as LISA for targets with approximately constant signal frequencies and long time extents.",
+   "q": "Three of these sources, J0806.3+1527, J153932.16+502738.8, and ZTF J2243+5242, are ultra-compact binary white dwarf star systems. Another source is M31 UCXB-1, a recently discovered white dwarf star orbiting a black hole in the bulge of M31, the Andromeda galaxy.",
+   "how": "Four sources of gravitational waves have been detected using low frequency seismic arrays. These sources have been detected using seismic data from the IDA (International Deployment of Accelerometers) and a similar seismic array maintained by the USGS (United States Geological Survey).",
+   "found": [
+    [
+     "From the abstract",
+     "The orbital periods of these sources accurately match those of X-ray and optical telescopes, except for those of J0806.3+1527, which are off by almost a perfect factor of two, as might be expected for the difference between the signal period and the orbital period."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-wave",
+    "white-dwarf"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-07876",
+   "arxiv": "2612.07876",
+   "t": "Global JWST Observations of Europa's CO₂ Reveal Widespread Association with Chaos Terrain and a Trailing Hemisphere Depletion",
+   "by": "Charles E. Goldberg, Samantha K. Trumbo, M. Ryleigh Davis and 2 others",
+   "date": "2026-12-04",
+   "added": "2026-12-08",
+   "cat": "astro-ph.EP",
+   "status": "Accepted to the Planetary Science Journal",
+   "url": "https://arxiv.org/abs/2612.07876",
+   "one": "In support of an endogenic interpretation for Europa's CO₂, we find a spatial association between the strength of the ¹²CO₂ absorption and low-latitude disrupted chaos terrain across most of the surface.",
+   "q": "For over two decades Europa has been known to host trapped CO₂ on its surface, yet the origin and physical state of this CO₂ have remained elusive. Recent JWST observations of Europa's leading hemisphere showed that its CO₂ is associated with the Tara Regio chaos region, potentially reflecting an internal carbon source, and that the ¹²CO₂ ν₃ asymmetric stretch band exhibits a complex double-peaked structure.",
+   "how": "Here, we present the first full-surface observations of Europa's CO₂ from JWST NIRSpec.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "However, the trailing side displays weaker CO₂ bands and no chaos association, implying a different governing process for CO₂."
+    ],
+    [
+     "From the abstract (2)",
+     "We suggest that the preferential magnetospheric bombardment of the trailing hemisphere may result in CO₂ loss via physical or chemical processes."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [],
+   "links": [
+    "obj:europa",
+    "canon:kivelson-2000"
+   ]
+  },
+  {
    "id": "2612-07878",
    "arxiv": "2612.07878",
    "t": "Solivagant Planets with Moons as Interstellar Vessels of Life",

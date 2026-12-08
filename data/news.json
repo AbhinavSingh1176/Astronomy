@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T08:25:33.692Z",
+ "fetched": "2026-12-08T02:12:39.247Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,262 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "7810113be0d9",
+   "t": "NASA Rejoices in First Images from Roman Space Telescope",
+   "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-07T23:27:11.000Z",
+   "sum": "NASA revealed the first images from the Nancy Grace Roman Space Telescope today, rejoicing not only in what they’ve seen so far, but what lies ahead. Roman just arrived at […]",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "fe97bc12234f",
+   "t": "NASA’s Roman Space Telescope First Images Revealed",
+   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+   "site": "NASA",
+   "date": "2026-12-07T23:12:16.000Z",
+   "sum": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "46d455652900",
+   "t": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+   "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-07T22:45:02.000Z",
+   "sum": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the sky roughly 1,000 times faster, according to NASA.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "e279b12aaf6f",
+   "t": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
+   "url": "https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere",
+   "site": "Universe Today",
+   "date": "2026-12-07T22:19:27.000Z",
+   "sum": "Stop doom-scrolling and lift your conciousness into the heavens with the first images from NASA's Nancy Grace Roman Space Telescope. These images of the Orion Nebula, the Milky Way's core, the Carina Nebula, and others, set a new standard for space telescope images.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "7b60cdeb124f",
+   "t": "NASA Unveils Roman Space Telescope's First-Light Images",
+   "url": "https://skyandtelescope.org/astronomy-news/nasa-unveils-roman-space-telescopes-first-images/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-07T22:05:13.000Z",
+   "sum": "The team behind the Nancy Grace Roman Space Telescope has released a set of stunning images that are mere morsels compared to what this mission will ultimately serve up. The post NASA Unveils Roman Space Telescope's First-Light Images appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "db9b358c5144",
+   "t": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "site": "NASA",
+   "date": "2026-12-07T20:37:09.000Z",
+   "sum": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "d0da4563dcab",
+   "t": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+   "site": "NASA",
+   "date": "2026-12-07T20:36:30.000Z",
+   "sum": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "cfb36465f7e3",
+   "t": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "site": "NASA",
+   "date": "2026-12-07T20:36:13.000Z",
+   "sum": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "d95b39488b37",
+   "t": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+   "site": "NASA",
+   "date": "2026-12-07T20:34:40.000Z",
+   "sum": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "59066b94a3f7",
+   "t": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+   "site": "NASA",
+   "date": "2026-12-07T20:32:40.000Z",
+   "sum": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "fc3ed583d378",
+   "t": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+   "site": "NASA",
+   "date": "2026-12-07T20:31:28.000Z",
+   "sum": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "3a153cbea980",
+   "t": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+   "site": "NASA",
+   "date": "2026-12-07T20:31:11.000Z",
+   "sum": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "81041bdbea54",
+   "t": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+   "site": "NASA",
+   "date": "2026-12-07T20:30:27.000Z",
+   "sum": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "f59273d07406",
+   "t": "Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts",
+   "url": "https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts",
+   "site": "Universe Today",
+   "date": "2026-12-07T20:13:28.000Z",
+   "sum": "Hot Jupiter's are puzzling exoplanets, and astronomers are approaching that puzzle from different angles. Researchers looked at 7 Hot Jupiters in orbits aligned with their stars' rotations and in misaligned orbit. They also examined their metallicity, looking for a correlation between orbital tilt and composition that could explain how they migrated so close to their stars.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "fd0a5949d702",
+   "t": "Satellites in the Thermosphere",
+   "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+   "site": "NASA",
+   "date": "2026-12-07T17:00:00.000Z",
+   "sum": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "e8e883b7f73b",
+   "t": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
+   "url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
+   "site": "NASA",
+   "date": "2026-12-07T17:00:00.000Z",
+   "sum": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "c98915367e5d",
+   "t": "Taming the Chaos in Low-Earth Orbit With Better Data",
+   "url": "https://www.universetoday.com/articles/taming-the-chaos-in-low-earth-orbit-with-better-data",
+   "site": "Universe Today",
+   "date": "2026-12-07T16:50:20.000Z",
+   "sum": "Researchers working with data from the ESA's Swarm satellites reveal how three different types of geomagnetic storm affect Earth’s upper atmosphere. Each type injects heat into the atmosphere, creating drag for satellites. Each type has different characteristics, and understanding them helps protect the satellite fleet.",
+   "desk": "other",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "311f5d02a278",
+   "t": "NASA Heliophysics Prize",
+   "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+   "site": "NASA",
+   "date": "2026-12-07T15:19:57.000Z",
+   "sum": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes Preregistration Open Date: December 7, 2026 Submission Open Date: January 19, 2027 Submission Deadline: March 5, 2027 For more information […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "630a5a8c9a35",
+   "t": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+   "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-07T15:08:07.000Z",
+   "sum": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "c87eef000fe3",
+   "t": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
+   "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
+   "site": "European Spaceflight",
+   "date": "2026-12-07T14:52:28.000Z",
+   "sum": "French Minister of the Armed Forces Catherine Vautrin has awarded European Space Agency (ESA) astronaut Sophie Adenot the Gold Medal for National Defence in recognition of her record-breaking Epsilon mission aboard the International Space Station (ISS). In a 7 December social media post, Vautrin announced that she had presented Adenot with the decoration during a […] The post ESA Astronaut Sophie Adenot Awarded…",
+   "desk": "missions",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "145c700a3bb3",
+   "t": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+   "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+   "site": "Arstechnica",
+   "date": "2026-12-07T13:20:40.000Z",
+   "sum": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+   "desk": "other",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "38d6327b2708",
+   "t": "Explore the Shadows of Jupiter’s Moons",
+   "url": "https://skyandtelescope.org/astronomy-news/explore-the-shadows-of-jupiters-moons/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-07T13:00:00.000Z",
+   "sum": "December marks “shadow season” for Jupiter, as we can watch the four Galilean moons cast their shadows on the giant planet. The post Explore the Shadows of Jupiter’s Moons appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "096c6fe9768b",
    "t": "A Greener Anatahan",
@@ -595,66 +851,12 @@
    ]
   },
   {
-   "id": "be5ae79851ed",
-   "t": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
-   "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
-   "site": "European Spaceflight",
-   "date": "2026-12-02T15:39:52.000Z",
-   "sum": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. The plans have drawn opposition from the company developing a commercial spaceport on the island, which has warned that it could be forced to abandon the project if […] The post Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria appeared first on…",
-   "desk": "launch",
-   "who": []
-  },
-  {
    "id": "0714c0c52546",
    "t": "Hidden Black Holes, Giant Planets, and a Sky in Motion — Gaia Presents Its Newest Data",
    "url": "https://skyandtelescope.org/astronomy-news/hidden-black-holes-giant-planets-and-a-sky-in-motion-gaia-presents-its-newest-data/",
    "site": "Sky & Telescope",
    "date": "2026-12-02T14:59:14.000Z",
    "sum": "In its “first principal data release,” the Gaia mission delivers what scientists have been waiting for more than three decades. The data will keep astronomers busy for years. The post Hidden Black Holes, Giant Planets, and a Sky in Motion — Gaia Presents Its Newest Data appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "5db62151035f",
-   "t": "Basalt Space: Why we’re here.",
-   "url": "https://spacenews.com/basalt-space-why-were-here/",
-   "site": "SpaceNews",
-   "date": "2026-12-02T14:00:00.000Z",
-   "sum": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "78719f85e5b8",
-   "t": "BepiColumbo Orbits Mercury Despite Curtailed Insertion Burn",
-   "url": "https://www.spacescout.info/2026/12/bepicolumbo-orbits-mercury-despite-curtailed-insertion-burn/",
-   "site": "Space Scout",
-   "date": "2026-12-02T13:47:29.000Z",
-   "sum": "BepiColumbo is now the second ever spacecraft to enter orbit of Mercury after NASA's MESSENGER mission in 2011.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "175ece8ca31f",
-   "t": "Shades of Autumn and Winter in Japan",
-   "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-   "site": "NASA",
-   "date": "2026-12-02T05:01:00.000Z",
-   "sum": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-   "desk": "other",
-   "who": [
-    "JAXA"
-   ]
-  },
-  {
-   "id": "16223fa81447",
-   "t": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-   "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-   "site": "SpaceNews",
-   "date": "2026-12-02T04:08:48.000Z",
-   "sum": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit appeared first on SpaceNews.",
    "desk": "missions",
    "who": []
   },
@@ -667,18 +869,6 @@
    "sum": "The night sky holds far more than our eyes can see. Stars emerge inside clouds of dust, stellar explosions leave behind extraordinary remnants, and colliding galaxies trigger new generations of stars. Using previously unreleased images from NSF NOIRLab, funded by the U.S. National Science Foundation, Exploring the Hidden Universe invites students, educators, and curious explorers to discover these cosmic stories…",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "bf2ab80619ba",
-   "t": "NASA Launches Foundation Model to Support Medical Research",
-   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-   "site": "NASA",
-   "date": "2026-12-01T20:00:48.000Z",
-   "sum": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "0353ce1cccfa",
@@ -713,72 +903,6 @@
    "who": []
   },
   {
-   "id": "fa3a24daeba3",
-   "t": "What’s Up: December 2026 Skywatching Tips from NASA",
-   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-   "site": "NASA",
-   "date": "2026-12-01T17:00:05.000Z",
-   "sum": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "e538e338de57",
-   "t": "Hubble Spots Sea of Stars",
-   "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-   "site": "NASA",
-   "date": "2026-12-01T16:13:32.000Z",
-   "sum": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "e343b8da1df8",
-   "t": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-   "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-01T15:47:48.000Z",
-   "sum": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "19134b5f3ada",
-   "t": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-   "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-   "site": "SpaceNews",
-   "date": "2026-12-01T15:45:53.000Z",
-   "sum": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on SpaceNews.",
-   "desk": "policy",
-   "who": []
-  },
-  {
-   "id": "5f72cfc80d5e",
-   "t": "Starship V3 build and test timelines point toward rapid cadence",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-01T15:44:49.000Z",
-   "sum": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "e1e049416b9a",
-   "t": "Swedish MPs Want to Send Astronaut to the Moon by 2036",
-   "url": "https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/",
-   "site": "European Spaceflight",
-   "date": "2026-12-01T13:22:30.000Z",
-   "sum": "Six members of Sweden’s Liberal Party have submitted a motion to the country’s parliament calling for the adoption of a national objective to send a Swedish astronaut to the Moon by 2036. The motion, submitted on 27 November, is part of a broader proposal that includes six motions aimed at strengthening Sweden’s position in the […] The post Swedish MPs Want to Send Astronaut to the Moon by 2036 appeared first on…",
-   "desk": "missions",
-   "who": []
-  },
-  {
    "id": "a9836e9d1ba8",
    "t": "ESA’s Hera Spies an Unusual ‘Asteroid Eclipse’",
    "url": "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse",
@@ -792,38 +916,6 @@
    ]
   },
   {
-   "id": "f9bb980a41ec",
-   "t": "Chandra Uncovers Dust-Shrouded Details in a High-Mass X-ray Binary",
-   "url": "https://www.universetoday.com/articles/chandra-uncovers-dust-shrouded-details-in-a-high-mass-x-ray-binary",
-   "site": "Universe Today",
-   "date": "2026-12-01T12:14:33.000Z",
-   "sum": "Astronomers used NASA's Chandra X-ray Observatory to examine a particularly dusty High-Mass X-ray Binary (HMXB). These systems feature a supergiant star and a compact companion, either a black hole or a neutron star. Their interactions create a dusty cocoon that shrouds both. Chandra can see through that dust, but can it help them determine the nature of the companion?",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "9362b1eb9097",
-   "t": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-   "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
-   "site": "SpaceNews",
-   "date": "2026-12-01T11:00:00.000Z",
-   "sum": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering appeared first on SpaceNews.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "33e6ca635bfe",
-   "t": "Exoplanet Hazes May Fuel Prebiotic Chemistry",
-   "url": "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry",
-   "site": "Universe Today",
-   "date": "2026-12-01T06:58:39.000Z",
-   "sum": "Insights into exoplanet habitability has grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was habitable exoplanets are Earth-sized and orbit in the habitable zone of their stars like Earth, planets and moons in our solar system combined with the thousands of confirmed exoplanets, have challenged that notion. This includes an exoplanet’s atmosphere, as observational…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "9e6293342826",
    "t": "December Podcast: Orion Arising",
    "url": "https://skyandtelescope.org/stargazing-and-observing/astronomy-podcasts/sky-tour-podcast-december-2026/",
@@ -832,54 +924,6 @@
    "sum": "This episode takes you on a guided audio tour of the stars and planets that you’ll see overhead during December. Get ready for what’s usually the year’s best meteor shower, be amazed by five bright planets, and welcome the arrival of Orion’s bright stars. So grab your curiosity, bundle up, and come along on this month’s Sky Tour. The post December Podcast: Orion Arising appeared first on Sky & Telescope.",
    "desk": "missions",
    "who": []
-  },
-  {
-   "id": "a0c2b34bd64d",
-   "t": "Nor’easter Churns Atlantic Waters",
-   "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-   "site": "NASA",
-   "date": "2026-12-01T05:00:00.000Z",
-   "sum": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "46d64df3d072",
-   "t": "Enceladus' Icy Plumes Reveal Secrets Beneath Its Surface",
-   "url": "https://www.universetoday.com/articles/enceladus-icy-plumes-reveal-secrets-beneath-its-surface",
-   "site": "Universe Today",
-   "date": "2026-12-01T04:11:36.000Z",
-   "sum": "The plumes of Saturn’s moon, Enceladus, are one of the most incredible spectacles in our solar system, as they have been observed shooting massive amounts of water, water ice, and other substances from Enceladus’ subsurface ocean. Discovered and studied by NASA’s now-retired Cassini spacecraft, Enceladus’ plumes represent significant evidence that geological, and potentially astrobiological, activity is brewing deep…",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "7c8bcb238783",
-   "t": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-   "site": "NASASpaceflight",
-   "date": "2026-11-30T21:17:30.000Z",
-   "sum": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "CNSA",
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "131208538a85",
-   "t": "Hubble Studies Galaxy Similar to Milky Way",
-   "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-   "site": "NASA",
-   "date": "2026-11-30T16:16:57.000Z",
-   "sum": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
-   "desk": "astronomy",
-   "who": [
-    "NASA",
-    "ESA"
-   ]
   },
   {
    "id": "244344bf90cf",
@@ -912,26 +956,6 @@
    "date": "2026-11-25T21:54:31.000Z",
    "sum": "On November 25th, Hera revealed new images of Didymos and its moon Dimorphos. The post Hera's Images of Smashed Asteroid Moon Dimorphos, Unveiled appeared first on Sky & Telescope.",
    "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "2ce157bbec38",
-   "t": "Uranus Joins the Thanksgiving Feast",
-   "url": "https://skyandtelescope.org/astronomy-news/uranus-joins-the-thanksgiving-feast/",
-   "site": "Sky & Telescope",
-   "date": "2026-11-25T17:03:52.000Z",
-   "sum": "Uranus joins Venus, Mercury, Mars, Jupiter, Saturn, and Neptune in an all-night feast of planets this Thanksgiving. The post Uranus Joins the Thanksgiving Feast appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "e936e9f7f985",
-   "t": "Sodium Vapor Around Europa Hints at Its Ocean",
-   "url": "https://skyandtelescope.org/astronomy-news/sodium-vapor-around-europa-hints-at-its-ocean/",
-   "site": "Sky & Telescope",
-   "date": "2026-11-24T21:03:51.000Z",
-   "sum": "A stable cloud of sodium around Jupiter's moon Europa likely has its source in Europa's subsurface ocean. The post Sodium Vapor Around Europa Hints at Its Ocean appeared first on Sky & Telescope.",
-   "desk": "astronomy",
    "who": []
   },
   {

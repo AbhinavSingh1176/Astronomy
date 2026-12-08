@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T08:25:33.430Z",
+ "fetched": "2026-12-08T02:11:59.637Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -16,287 +16,14 @@
     },
     {
      "name": "DSS23",
-     "az": 83,
-     "el": 6,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "M01O",
-       "name": "Mars Odyssey",
-       "km": 168000000,
-       "rtlt": 1120
-      },
-      {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": 168000000,
-       "rtlt": 1120
-      }
-     ]
-    },
-    {
-     "name": "DSS26",
-     "az": 90,
-     "el": 22,
-     "up": [],
-     "down": [
-      {
-       "sc": "Mars Odyssey",
-       "rate": 14220,
-       "band": "X",
-       "power": -130
-      }
-     ],
-     "targets": [
-      {
-       "code": "M01O",
-       "name": "Mars Odyssey",
-       "km": 168000000,
-       "rtlt": 1120
-      }
-     ]
-    },
-    {
-     "name": "DSS25",
-     "az": 91,
-     "el": 22,
-     "up": [
-      {
-       "sc": "Trace Gas Orbiter",
-       "rate": 0,
-       "band": "X",
-       "power": 10
-      }
-     ],
-     "down": [
-      {
-       "sc": "Trace Gas Orbiter",
-       "rate": 1000000,
-       "band": "X",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "TGO",
-       "name": "Trace Gas Orbiter",
-       "km": 168000000,
-       "rtlt": 1120
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mdscc",
-   "name": "Madrid, Spain",
-   "dishes": [
-    {
-     "name": "DSS55",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS53",
-     "az": 177,
-     "el": 41,
-     "up": [
-      {
-       "sc": "STEREO A",
-       "rate": 0,
-       "band": "S",
-       "power": 10
-      }
-     ],
-     "down": [
-      {
-       "sc": "STEREO A",
-       "rate": 480000,
-       "band": "X",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "STA",
-       "name": "STEREO A",
-       "km": 173000000,
-       "rtlt": 1150
-      }
-     ]
-    },
-    {
-     "name": "DSS56",
-     "az": 244,
-     "el": 44,
-     "up": [
-      {
-       "sc": "Mars 2020 (Perseverance)",
-       "rate": 0,
-       "band": "S",
-       "power": 18
-      }
-     ],
-     "down": [],
-     "targets": [
-      {
-       "code": "M20",
-       "name": "Mars 2020 (Perseverance)",
-       "km": 168000000,
-       "rtlt": 1120
-      }
-     ]
-    },
-    {
-     "name": "DSS63",
-     "az": 100,
+     "az": 218,
      "el": 30,
-     "up": [],
-     "down": [
-      {
-       "sc": "Voyager 1",
-       "rate": 40,
-       "band": "X",
-       "power": -160
-      }
-     ],
-     "targets": [
-      {
-       "code": "VGR1",
-       "name": "Voyager 1",
-       "km": 25900000000,
-       "rtlt": 173000
-      }
-     ]
-    },
-    {
-     "name": "DSS65",
-     "az": 147,
-     "el": 17,
-     "up": [
-      {
-       "sc": "Korea Pathfinder Lunar Orbiter",
-       "rate": 0,
-       "band": "S",
-       "power": 0.2
-      }
-     ],
-     "down": [
-      {
-       "sc": "Korea Pathfinder Lunar Orbiter",
-       "rate": 8192,
-       "band": "S",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "KPLO",
-       "name": "Korea Pathfinder Lunar Orbiter",
-       "km": 400000,
-       "rtlt": 2.67
-      }
-     ]
-    },
-    {
-     "name": "DSS54",
-     "az": 147,
-     "el": 17,
-     "up": [
-      {
-       "sc": "Lunar Reconnaissance Orbiter",
-       "rate": 0,
-       "band": "S",
-       "power": 0.3
-      }
-     ],
-     "down": [
-      {
-       "sc": "Lunar Reconnaissance Orbiter",
-       "rate": 28590000,
-       "band": "K",
-       "power": -88
-      },
-      {
-       "sc": "Lunar Reconnaissance Orbiter",
-       "rate": 146400,
-       "band": "S",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "LRO",
-       "name": "Lunar Reconnaissance Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cdscc",
-   "name": "Canberra, Australia",
-   "dishes": [
-    {
-     "name": "DSS35",
-     "az": 259,
-     "el": 21,
-     "up": [
-      {
-       "sc": "SOHO",
-       "rate": 0,
-       "band": "X",
-       "power": 0.1
-      }
-     ],
-     "down": [
-      {
-       "sc": "SOHO",
-       "rate": 245800,
-       "band": "S",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "SOHO",
-       "name": "SOHO",
-       "km": 1320000,
-       "rtlt": 8.79
-      }
-     ]
-    },
-    {
-     "name": "DSS36",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "WIND",
-       "name": "WIND",
-       "km": 1650000,
-       "rtlt": 11
-      }
-     ]
-    },
-    {
-     "name": "DSS34",
-     "az": 296,
-     "el": 55,
      "up": [
       {
        "sc": "OSIRIS-REx",
        "rate": 0,
-       "band": "X",
-       "power": 18
+       "band": "S",
+       "power": 19
       }
      ],
      "down": [
@@ -311,30 +38,270 @@
       {
        "code": "ORX",
        "name": "OSIRIS-REx",
-       "km": 73800000,
-       "rtlt": 492
+       "km": 73200000,
+       "rtlt": 489
       }
      ]
     },
     {
-     "name": "DSS43",
-     "az": 217,
-     "el": 51,
-     "up": [],
+     "name": "DSS25",
+     "az": 210,
+     "el": 37,
+     "up": [
+      {
+       "sc": "BioSentinel",
+       "rate": 0,
+       "band": "X",
+       "power": 19
+      }
+     ],
      "down": [
       {
-       "sc": "Voyager 2",
-       "rate": 160,
+       "sc": "BioSentinel",
+       "rate": 3999,
+       "band": "X",
+       "power": -150
+      }
+     ],
+     "targets": [
+      {
+       "code": "BIOS",
+       "name": "BioSentinel",
+       "km": 105000000,
+       "rtlt": 703
+      }
+     ]
+    },
+    {
+     "name": "DSS26",
+     "az": 180,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "CHDR",
+       "name": "Chandra",
+       "km": 126000,
+       "rtlt": 0.84
+      }
+     ]
+    },
+    {
+     "name": "DSS24",
+     "az": 196,
+     "el": 19,
+     "up": [
+      {
+       "sc": "MMS 1",
+       "rate": 0,
+       "band": "S",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "MMS 1",
+       "rate": 2500000,
+       "band": "S",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "MMS1",
+       "name": "MMS 1",
+       "km": 126000,
+       "rtlt": 0.84
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mdscc",
+   "name": "Madrid, Spain",
+   "dishes": [
+    {
+     "name": "DSS56",
+     "az": 224,
+     "el": 53,
+     "up": [
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 0,
+       "band": "X",
+       "power": 0.1
+      }
+     ],
+     "down": [
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 40000,
+       "band": "S",
+       "power": -120
+      },
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 28000000,
+       "band": "K",
+       "power": -91
+      }
+     ],
+     "targets": [
+      {
+       "code": "JWST",
+       "name": "James Webb Space Telescope",
+       "km": 1690000,
+       "rtlt": 11.3
+      }
+     ]
+    },
+    {
+     "name": "DSS53",
+     "az": 90,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "ESCB",
+       "name": "ESCAPADE Blue",
+       "km": 8390000,
+       "rtlt": 56
+      }
+     ]
+    },
+    {
+     "name": "DSS63",
+     "az": 90,
+     "el": 88,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "JNO",
+       "name": "Juno",
+       "km": 735000000,
+       "rtlt": 4900
+      }
+     ]
+    },
+    {
+     "name": "DSS65",
+     "az": 107,
+     "el": 37,
+     "up": [
+      {
+       "sc": "Mars Reconnaissance Orbiter",
+       "rate": 0,
+       "band": "X",
+       "power": 5.2
+      }
+     ],
+     "down": [],
+     "targets": [
+      {
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": 167000000,
+       "rtlt": 1110
+      }
+     ]
+    },
+    {
+     "name": "DSS55",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS54",
+     "az": 107,
+     "el": 37,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "M01O",
+       "name": "Mars Odyssey",
+       "km": 167000000,
+       "rtlt": 1110
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdscc",
+   "name": "Canberra, Australia",
+   "dishes": [
+    {
+     "name": "DSS43",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS35",
+     "az": 16,
+     "el": 78,
+     "up": [
+      {
+       "sc": "Parker Solar Probe",
+       "rate": 0,
+       "band": "X",
+       "power": 18
+      }
+     ],
+     "down": [
+      {
+       "sc": "Parker Solar Probe",
+       "rate": 160.2,
        "band": "X",
        "power": -160
       }
      ],
      "targets": [
       {
-       "code": "VGR2",
-       "name": "Voyager 2",
-       "km": 21700000000,
-       "rtlt": 145000
+       "code": "SPP",
+       "name": "Parker Solar Probe",
+       "km": 185000000,
+       "rtlt": 1240
+      }
+     ]
+    },
+    {
+     "name": "DSS34",
+     "az": 300,
+     "el": 73,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "LRO",
+       "name": "Lunar Reconnaissance Orbiter",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS36",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "SWFO",
+       "name": "Space Weather Follow On-Lagrange 1",
+       "km": 1410000,
+       "rtlt": 9.4
       }
      ]
     }
