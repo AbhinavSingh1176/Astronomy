@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08T18:39:43.111Z",
+ "fetched": "2026-12-09T11:35:15.845Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -12,6 +12,175 @@
  },
  "items": [
   {
+   "id": "a76202b31d46",
+   "t": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
+   "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
+   "site": "European Spaceflight",
+   "date": "2026-12-09T07:16:54.000Z",
+   "sum": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE confirmed that its Italian subsidiary, Iris 2, had submitted its offer document to the Italian Companies and Exchange Commission (CONSOB). The submission came on […] The post ICEYE Moves Forward with…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "594b60ff63c2",
+   "t": "Hunting for Hidden Fires in the Amazon",
+   "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+   "site": "NASA",
+   "date": "2026-12-09T05:01:00.000Z",
+   "sum": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "1e680d9cde03",
+   "t": "House and Senate Committees Release New NASA Authorization Bill",
+   "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-09T04:31:48.000Z",
+   "sum": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the Artemis program to […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "195fd5ffa549",
+   "t": "HASC Releases Final FY2027 NDAA",
+   "url": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-09T02:42:43.000Z",
+   "sum": "The House Armed Services Committee released the final version of the FY2027 National Defense Authorization Act (NDAA) today. The 4,110 page bill includes other legislation, but in terms of funding […]",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "809c20e3f6ea",
+   "t": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+   "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+   "site": "NASA",
+   "date": "2026-12-09T02:03:37.000Z",
+   "sum": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "27e5c82674d6",
+   "t": "House Appropriators Introduce CR Through March 19, 2027",
+   "url": "https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-08T23:12:05.000Z",
+   "sum": "The bipartisan leadership of the House Appropriations Committee introduced a Continuing Resolution today to keep the government funded through March 19, 2027. The existing CR expires on Friday at midnight. […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "052502723a2b",
+   "t": "Shenzhou-23 Crew Returns Safely to Earth",
+   "url": "https://www.universetoday.com/articles/shenzhou-23-crew-returns-safely-to-earth",
+   "site": "Universe Today",
+   "date": "2026-12-08T22:47:57.000Z",
+   "sum": "The Shenzhou-23 return capsule, carrying Chinese astronauts Zhang Zhiyuan and Li Jiaying and Pakistani astronaut Muhammad Zeeshan Ali, reentered Earth's atmosphere on Nov. 30th, 2026. Medical personnel confirmed that the three astronauts were in good physical condition.",
+   "desk": "missions",
+   "who": [
+    "CNSA"
+   ]
+  },
+  {
+   "id": "60e717f1e4a6",
+   "t": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+   "url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-08T22:30:22.000Z",
+   "sum": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "4d1623d07404",
+   "t": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "site": "NASA",
+   "date": "2026-12-08T22:09:10.000Z",
+   "sum": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "370416f07cf0",
+   "t": "December 2026 Satellite Puzzler",
+   "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+   "site": "NASA",
+   "date": "2026-12-08T22:08:54.000Z",
+   "sum": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "2809c9587568",
+   "t": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
+   "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
+   "site": "Universe Today",
+   "date": "2026-12-08T21:24:49.000Z",
+   "sum": "A team of Chinese researchers has developed a mathematical model to estimate the age and degradation rate of lunar impact craters, providing scientists with a new tool for studying the Moon's evolution.",
+   "desk": "other",
+   "who": [
+    "CNSA"
+   ]
+  },
+  {
+   "id": "f5573b1cbbae",
+   "t": "Massive Galaxy Groups Stifle the Flow of Star-forming Gas to Their Nearby, Isolated Neighbours",
+   "url": "https://www.universetoday.com/articles/massive-galaxy-groups-stifle-the-flow-of-star-forming-gas-to-their-nearby-isolated-neighbours",
+   "site": "Universe Today",
+   "date": "2026-12-08T21:13:35.000Z",
+   "sum": "New research shows that isolated galaxies are in a tough spot and doomed to stifled star formation. The flow of cold, star-forming gas is siphoned away from them by galaxies in the center of nearby groups. These groups have massive dark matter halos, and the much smaller halos around the isolated galaxies simply can't compete with their gravitational pull.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "b3544c88f6f3",
+   "t": "NASA Selects First Vendors for Space Weather Constellation",
+   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+   "site": "NASA",
+   "date": "2026-12-08T21:00:31.000Z",
+   "sum": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
+   "desk": "launch",
+   "who": [
+    "NASA",
+    "Rocket Lab"
+   ]
+  },
+  {
+   "id": "90dad5cae3ef",
+   "t": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-08T19:55:38.000Z",
+   "sum": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "750dfeed36a4",
+   "t": "How Chemistry Learns, Competes, and Passes Ideas On",
+   "url": "https://www.universetoday.com/articles/how-chemistry-learns-competes-and-passes-ideas-on",
+   "site": "Universe Today",
+   "date": "2026-12-08T18:47:51.000Z",
+   "sum": "Even before cells evolved, early chemical systems on Earth had a basic test to pass – keeping a beneficial chemical reaction going from one “generation” to the next without losing out to the chaos happening around them or being hijacked by other molecules. That simple question forms the foundation of a new framework about life and intelligence from Slava Turyshev, a scientist at NASA’s Jet Propulsion Laboratory. Dr.…",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
    "id": "49136cdf34e9",
    "t": "China’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa",
    "url": "https://skyandtelescope.org/astronomy-news/chinas-tianwen-2-delivers-insights-into-craggy-near-earth-rock-kamooalewa/",
@@ -21,6 +190,126 @@
    "desk": "missions",
    "who": [
     "CNSA"
+   ]
+  },
+  {
+   "id": "9e5253bccfa8",
+   "t": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+   "site": "NASA",
+   "date": "2026-12-08T18:04:11.000Z",
+   "sum": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "6df8c2adbdca",
+   "t": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+   "site": "NASA",
+   "date": "2026-12-08T18:00:51.000Z",
+   "sum": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "6da5f385dba8",
+   "t": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+   "site": "NASA",
+   "date": "2026-12-08T17:50:34.000Z",
+   "sum": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "e2006abbf6b4",
+   "t": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+   "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+   "site": "NASA",
+   "date": "2026-12-08T17:49:50.000Z",
+   "sum": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "cdc49a861a52",
+   "t": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+   "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+   "site": "NASA",
+   "date": "2026-12-08T17:49:08.000Z",
+   "sum": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "fa2897244d29",
+   "t": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+   "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+   "site": "NASA",
+   "date": "2026-12-08T17:48:26.000Z",
+   "sum": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "aa23acf359ab",
+   "t": "Perseverance Captures a Record-Breaking Drive",
+   "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+   "site": "NASA",
+   "date": "2026-12-08T17:47:41.000Z",
+   "sum": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "9652222ce8a4",
+   "t": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+   "site": "NASA",
+   "date": "2026-12-08T17:46:49.000Z",
+   "sum": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission. The rock surface includes crystal forms about the size of rolled oats […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "6ca90901a4ce",
+   "t": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
+   "site": "NASA",
+   "date": "2026-12-08T17:46:07.000Z",
+   "sum": "Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees in a cave on Earth. About the size of rolled oats or […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "8dd3b13003b1",
+   "t": "Curiosity’s Panorama of ‘Mishe Mokwa’ Butte",
+   "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/",
+   "site": "NASA",
+   "date": "2026-12-08T17:45:19.000Z",
+   "sum": "Description NASA’s Curiosity Mars rover captured this view of a butte nicknamed “Mishe Mokwa” on May 29, 2025, the 4,554th Martian day, or sol, of the mission. The butte is estimated to be 650 feet (200 meters) tall. On the far right-hand side of the panorama is a separate butte nicknamed “Cordillera” separated by the […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
    ]
   },
   {
@@ -163,7 +452,7 @@
    "t": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
    "url": "https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere",
    "site": "Universe Today",
-   "date": "2026-12-07T22:19:27.000Z",
+   "date": "2026-12-07T22:19:00.000Z",
    "sum": "Stop doom-scrolling and lift your conciousness into the heavens with the first images from NASA's Nancy Grace Roman Space Telescope. These images of the Orion Nebula, the Milky Way's core, the Carina Nebula, and others, set a new standard for space telescope images.",
    "desk": "astronomy",
    "who": [
@@ -523,19 +812,6 @@
    ]
   },
   {
-   "id": "25eda718e260",
-   "t": "Artemis III Crew Inspects Orion",
-   "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-   "site": "NASA",
-   "date": "2026-12-04T17:19:39.000Z",
-   "sum": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
-   "desk": "missions",
-   "who": [
-    "NASA",
-    "ESA"
-   ]
-  },
-  {
    "id": "1b8262de767e",
    "t": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
    "url": "https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine",
@@ -546,40 +822,6 @@
    "who": []
   },
   {
-   "id": "ef122db100d7",
-   "t": "NASA, Italy to Provide Update on Moon Base Plans",
-   "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-   "site": "NASA",
-   "date": "2026-12-04T15:22:27.000Z",
-   "sum": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
-   "desk": "policy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "67a8c79b5636",
-   "t": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
-   "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
-   "site": "European Spaceflight",
-   "date": "2026-12-04T15:04:15.000Z",
-   "sum": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framework agreement secured to Hisdesat in early October. The agreement […] The post Spain Awards Hisdesat €2.48 Million…",
-   "desk": "policy",
-   "who": []
-  },
-  {
-   "id": "a1bde53921bd",
-   "t": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-   "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-   "site": "NASA",
-   "date": "2026-12-04T15:01:22.000Z",
-   "sum": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "cad9a4abeacc",
    "t": "This Week's Sky at a Glance, December 4 – 13",
    "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-4-13/",
@@ -588,28 +830,6 @@
    "sum": "Geminid meteors are already showing up. They'll peak on the night of December 13th. Jupiter, Mars and Regulus climb the east through the witching hours. \"Morning Star\" Venus is about as bright as it ever gets. The post This Week's Sky at a Glance, December 4 – 13 appeared first on Sky & Telescope.",
    "desk": "missions",
    "who": []
-  },
-  {
-   "id": "b672e0bf11e7",
-   "t": "Major Storm Soaks Southern California",
-   "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-   "site": "NASA",
-   "date": "2026-12-04T05:01:00.000Z",
-   "sum": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "51703bcdc1a8",
-   "t": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-   "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-04T01:38:38.000Z",
-   "sum": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
   },
   {
    "id": "caa8baa02782",
@@ -632,42 +852,6 @@
    "who": []
   },
   {
-   "id": "e6eb0a62d650",
-   "t": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
-   "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-03T23:34:08.000Z",
-   "sum": "NASA announced this afternoon that Lori Glaze will retire at the end of the month. Glaze heads the Human Spaceflight Mission Directorate that oversees the Artemis lunar program, the International […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "4654a5f3d71b",
-   "t": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-   "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-   "site": "NASA",
-   "date": "2026-12-03T21:14:28.000Z",
-   "sum": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "9eb1ceadf4c1",
-   "t": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-   "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-03T21:01:59.000Z",
-   "sum": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "8ec08f40052e",
    "t": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
    "url": "https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury",
@@ -679,26 +863,6 @@
     "ESA",
     "JAXA"
    ]
-  },
-  {
-   "id": "b8f7d1b14c83",
-   "t": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-   "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-   "site": "NASA",
-   "date": "2026-12-03T19:27:00.000Z",
-   "sum": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "6e81a0c0344a",
-   "t": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-   "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-   "site": "SpaceNews",
-   "date": "2026-12-03T18:19:00.000Z",
-   "sum": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews.",
-   "desk": "astronomy",
-   "who": []
   },
   {
    "id": "eddbd192e67b",
@@ -719,64 +883,6 @@
    "sum": "The Sun's magnetic fields drive its sunspots, flares, and coronal mass ejections. But how it all fits together has been difficult to understand in detail. New simulations based on real observations of one of the Sun's active periods show how colliding sunspots and the energy they concentrate are at the heart of the Sun's most powerful X-flares.",
    "desk": "other",
    "who": []
-  },
-  {
-   "id": "a8b7409fcd59",
-   "t": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-   "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-   "site": "NASA",
-   "date": "2026-12-03T18:00:00.000Z",
-   "sum": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "c07f41861398",
-   "t": "I Am Artemis: Patricia Ortiz",
-   "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-   "site": "NASA",
-   "date": "2026-12-03T17:00:00.000Z",
-   "sum": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "55937553ede9",
-   "t": "The threats to space and the space industry in 2027",
-   "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
-   "site": "SpaceNews",
-   "date": "2026-12-03T16:44:38.000Z",
-   "sum": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the space industry in 2027 appeared first on SpaceNews.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "020c00ccc471",
-   "t": "Astronaut Installs IROSA",
-   "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-   "site": "NASA",
-   "date": "2026-12-03T15:40:36.000Z",
-   "sum": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "3670c09d5f2f",
-   "t": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
-   "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
-   "site": "European Spaceflight",
-   "date": "2026-12-03T14:01:21.000Z",
-   "sum": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability could cost €9 billion. The proposed crew transportation capability will […] The post European Crew Launch Capability Could…",
-   "desk": "launch",
-   "who": [
-    "ESA"
-   ]
   },
   {
    "id": "6016062781d8",
@@ -801,56 +907,6 @@
    "who": []
   },
   {
-   "id": "7f2a2cb29f30",
-   "t": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-   "site": "NASA",
-   "date": "2026-12-03T07:56:43.000Z",
-   "sum": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "60cb0b1f5ee1",
-   "t": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-   "site": "NASA",
-   "date": "2026-12-03T07:12:31.000Z",
-   "sum": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "9581608352ba",
-   "t": "America’s First Homestead Claim",
-   "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-   "site": "NASA",
-   "date": "2026-12-03T05:01:00.000Z",
-   "sum": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "380c3dd80e20",
-   "t": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-   "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
-   "site": "SpaceNews",
-   "date": "2026-12-03T02:00:00.000Z",
-   "sum": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy appeared first on SpaceNews.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "599f4e8eb10a",
-   "t": "A Supernova's First Flash Lights Up Its Complex Surroundings",
-   "url": "https://www.universetoday.com/articles/a-supernovas-first-flash-lights-up-its-complex-surroundings",
-   "site": "Universe Today",
-   "date": "2026-12-02T20:00:37.000Z",
-   "sum": "A supernova's first light is called its shock breakout. It's extremely hard to observe, so astrophysicists ran some detailed simulations of supernova explosions. The simulations were the most detailed yet, and they showed how the SBO is altered by its surroundings, resulting in a new understanding of supernovae's electromagnetic fingerprints.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "0c5237d89b1a",
    "t": "Crucial Life Ingredient Found in Samples Returned from Asteroid Bennu",
    "url": "https://skyandtelescope.org/astronomy-news/crucial-life-ingredient-found-in-samples-returned-from-asteroid-bennu/",
@@ -859,41 +915,6 @@
    "sum": "Astronomers have discovered another building block of life — known as phosphoesters — in the rubble grabbed from the asteroid Bennu. The post Crucial Life Ingredient Found in Samples Returned from Asteroid Bennu appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "1e67d4e7d26d",
-   "t": "How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway",
-   "url": "https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway",
-   "site": "Universe Today",
-   "date": "2026-12-02T18:05:41.000Z",
-   "sum": "On February 28th, 2021, a massive fireball streaked across the skies of Gloucestershire in the UK. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and thousands of doorbell videos, before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co-authors uses a new…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "a28cf768b0d8",
-   "t": "NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos",
-   "url": "https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos",
-   "site": "Universe Today",
-   "date": "2026-12-02T17:56:17.000Z",
-   "sum": "After NASA launched its DART mission to slam into the asteroid Dimorphos, the ESA launched its complementary Hera mission. Hera has now reached Dimorphos and its larger binary partner Didymos, and has returned its first images. The images show that DART flatttened one side of Dimorphos, left a stadium-sized crater, and may have launched hundreds of boulders into orbit.",
-   "desk": "launch",
-   "who": [
-    "NASA",
-    "ESA"
-   ]
-  },
-  {
-   "id": "9c5c05e74139",
-   "t": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
-   "url": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
-   "site": "Universe Today",
-   "date": "2026-12-02T17:55:33.000Z",
-   "sum": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great instrumentation, and its main instrument, known as the High Resolution Imager (HRI), was recently…",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "0714c0c52546",

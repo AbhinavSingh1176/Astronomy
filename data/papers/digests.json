@@ -2,6 +2,107 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-13648",
+   "arxiv": "2612.13648",
+   "t": "On the prospect of identifying primordial black hole mergers in cosmic voids",
+   "by": "Titouan Lazeyras and Philippa S. Cole",
+   "date": "2026-12-08",
+   "added": "2026-12-09",
+   "cat": "astro-ph.CO",
+   "status": "24 pages, 10 figures",
+   "url": "https://arxiv.org/abs/2612.13648",
+   "one": "Focusing on mass ranges where it is difficult to unambiguously distinguish between populations at low redshift, we show that any detection of a gravitational wave event that can be associated to a cosmic void would be disfavoured by astrophysical channels.",
+   "q": "Next-generation ground-based gravitational wave detectors will be able to localise merger events to volumes small enough that they can be associated to cosmic voids in low-redshift galaxy catalogues. Since voids are underdense regions where galaxies are scarce, astrophysical black hole binary and neutron star binary merger rates are expected to be suppressed.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract",
+     "Meanwhile, up to a few primordial black hole mergers per 10 years can be consistent with current observational constraints on their abundance."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-wave",
+    "neutron-star",
+    "redshift"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-11936",
+   "arxiv": "2612.11936",
+   "t": "RIOJA. A clumpy, dust-rich merger at z=7.13: JWST and ALMA characterization of A1689-zD1",
+   "by": "C. Blanco-Prieto, J. Álvarez-Márquez, T. Hashimoto and 18 others",
+   "date": "2026-12-07",
+   "added": "2026-12-09",
+   "cat": "astro-ph.GA",
+   "status": "25 pages, 14 figures, 4 tables. Accepted for publication in A&A",
+   "url": "https://arxiv.org/abs/2612.11936",
+   "one": "We find low electron densities (nₑ ≲ 260 cm⁻³) and temperatures (Tₑ ≈ (8-10)×10³ K), and sub-solar metallicities (Z~0.2 Z☉).",
+   "q": "The Epoch of Reionization (EoR; z ≳ 6) marks a key phase in galaxy evolution, when the first massive systems assembled and rapidly enriched their interstellar medium (ISM). The lensed galaxy A1689-zD1 at z=7.133 (μ=4.14), with its large dust reservoir and complex morphology, provides a unique opportunity to study early massive galaxy formation.",
+   "how": "We combine JWST/NIRCam rest-frame UV imaging, JWST/NIRSpec spectroscopy of the [OII]λλ3727,3730, Hβ, and [OIII]λλ4960,5008 emission lines, and ALMA observations of [CII] 158 μm, [OIII] 88 μm, and FIR continuum at 90 and 163 μm.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The ISM clumps are co-spatial but decoupled from most stellar clumps, and show chaotic kinematics, with velocity offsets of up to ~390 km s⁻¹."
+    ],
+    [
+     "From the abstract (2)",
+     "The total FUV+FIR star-formation (SF) rate is 85±23 M☉ yr⁻¹, with ~90% obscured by dust."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "forbidden-line",
+    "gravitational-lensing",
+    "reionisation",
+    "spectrum"
+   ],
+   "links": []
+  },
+  {
+   "id": "2612-09616",
+   "arxiv": "2612.09616",
+   "t": "Can the low-mass companion of PSR J1856-0039 be a thermonuclear electron-capture supernova remnant?",
+   "by": "Haifan zhu, Mariano Méndez, Wei Wang and Pengfu Tian",
+   "date": "2026-12-06",
+   "added": "2026-12-09",
+   "cat": "astro-ph.HE",
+   "status": "4 pages, 3 figures. Accepted for publication in A&A Letters",
+   "url": "https://arxiv.org/abs/2612.09616",
+   "one": "Whether the binary-evolution progenitor actually undergoes such a deflagration and produces the required remnant mass, mass loss, and recoil remains to be determined.",
+   "q": "PSR~J1856-0039 is a 2.36-hr binary whose unseen companion has a mass of 1.185±0.022 M☉. The system has been interpreted as a double neutron star.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "We reconstruct the post-explosion orbit by evolving the observed binary backward under gravitational-wave emission over assumed formation ages of 0--1~Gyr."
+    ],
+    [
+     "From the abstract (2)",
+     "The pre-explosion mass and period of a published binary-evolution model (1.39 M☉ and 2.71~hr) admit an orbital solution with a minimum kick of 23 km s⁻¹ at the upper geometric age limit of about 173~Myr."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "neutron-star",
+    "supernova",
+    "supernova-remnant"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
    "id": "2612-08590",
    "arxiv": "2612.08590",
    "t": "Measuring the diffuse baryon fraction with a 3×2-point analysis of fast radio bursts, galaxies, and cosmic microwave background lensing",
