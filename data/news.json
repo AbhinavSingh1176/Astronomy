@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09T11:35:15.845Z",
+ "fetched": "2026-12-10T03:14:16.400Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,280 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "72279897fa7d",
+   "t": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-10T02:03:43.000Z",
+   "sum": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "8429b1cca6cb",
+   "t": "Nearby Galaxies Present New Challenges for Dark Matter",
+   "url": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter",
+   "site": "Universe Today",
+   "date": "2026-12-09T23:28:47.000Z",
+   "sum": "Galaxies appear to hold a surprise beneath their visible stars: their inner regions contain less dark matter than some of our most advanced simulations predict. A study of 136 nearby galaxies, involving the Instituto de Astrofísica de Canarias (IAC), reveals a discrepancy that grows more pronounced in more massive systems, offering new clues about how galaxies form and evolve.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "1deff04533ae",
+   "t": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+   "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+   "site": "NASA",
+   "date": "2026-12-09T23:16:19.000Z",
+   "sum": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "a675b57d0398",
+   "t": "NASA’s IMAP Takes Its Turn in the Spotlight, Reveals New Structures in the Heliosphere",
+   "url": "https://www.universetoday.com/articles/nasas-imap-takes-its-turn-in-the-spotlight-reveals-new-structures-in-the-heliosphere",
+   "site": "Universe Today",
+   "date": "2026-12-09T22:37:40.000Z",
+   "sum": "NASA launched the Interstellar Mapping and Acceleration Probe (IMAP) to study the Sun's heliosphere in greater detail than ever. It's predecessor the Interstellar Boundary Explorer (IBEX) accomplished a lot, but IMAP provides more detailed observations across a greater energy range. It's already shown us that long-predicted structures actually do exist, and has given us a more accurate picture of our location in…",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "92b5534ef01c",
+   "t": "NASA Awards Moon Base Transportation Engineering Support Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+   "site": "NASA",
+   "date": "2026-12-09T21:58:09.000Z",
+   "sum": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "699faa8cef91",
+   "t": "NASA and Italian Space Agency Partner to Build and Launch Lunar Base Habitat",
+   "url": "https://www.universetoday.com/articles/nasa-and-italian-space-agency-partner-to-build-and-launch-lunar-base-habitat",
+   "site": "Universe Today",
+   "date": "2026-12-09T20:55:21.000Z",
+   "sum": "NASA Administrator Jared Isaacman and Italian Space Agency (ASI) Special Commissioner/Ambassador Mario Cospito have signed an agreement on Dec. 8th, 2026, to build and launch the Multi-Purpose Habitation module to the lunar surface.",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "6e3051d6050f",
+   "t": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+   "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+   "site": "NASA",
+   "date": "2026-12-09T20:41:16.000Z",
+   "sum": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "88202fa1624e",
+   "t": "Geminid Joy — Terrific Timing for Year's Richest Meteor Shower",
+   "url": "https://skyandtelescope.org/astronomy-news/geminid-joy-terrific-timing-for-years-richest-meteor-shower/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-09T20:25:11.000Z",
+   "sum": "With the Moon out of view, the Geminids take center stage this weekend. The post Geminid Joy — Terrific Timing for Year's Richest Meteor Shower appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "0f9ae8d75f58",
+   "t": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+   "site": "Arstechnica",
+   "date": "2026-12-09T19:50:20.000Z",
+   "sum": "Has the sleeping giant of the US space industry finally awoken?",
+   "desk": "launch",
+   "who": [
+    "Blue Origin"
+   ]
+  },
+  {
+   "id": "6a96c7cbb248",
+   "t": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+   "site": "NASA",
+   "date": "2026-12-09T19:47:42.000Z",
+   "sum": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "472a7ef3b214",
+   "t": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "site": "NASA",
+   "date": "2026-12-09T19:46:11.000Z",
+   "sum": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "fdfd4874720e",
+   "t": "Texas A&M University Opens Space Institute Near NASA Johnson",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+   "site": "NASA",
+   "date": "2026-12-09T19:26:45.000Z",
+   "sum": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "1f4ff75c4ea5",
+   "t": "Senate Releases CR, NDAA, as Deadline Looms",
+   "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-09T19:24:12.000Z",
+   "sum": "Last night the Senate Appropriations Committee released its version of a Continuing Resolution (CR) to keep the government operating after the current CR expires on Friday. Later in the evening, […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "cd02d9a0d5dd",
+   "t": "A Colorful View from the International Space Station",
+   "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+   "site": "NASA",
+   "date": "2026-12-09T18:50:48.000Z",
+   "sum": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "27ea6dd945b7",
+   "t": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+   "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+   "site": "NASA",
+   "date": "2026-12-09T18:14:54.000Z",
+   "sum": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "4ef173e03d2d",
+   "t": "Finding the gaps in space situational awareness",
+   "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+   "site": "SpaceNews",
+   "date": "2026-12-09T18:01:26.000Z",
+   "sum": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "233b6ec02d40",
+   "t": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+   "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+   "site": "NASA",
+   "date": "2026-12-09T17:33:54.000Z",
+   "sum": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "ec800b4aa9a0",
+   "t": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+   "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+   "site": "NASA",
+   "date": "2026-12-09T17:30:08.000Z",
+   "sum": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "2c61191ffc64",
+   "t": "NASA’s Europa Clipper Captures Crescent Earth",
+   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
+   "site": "NASA",
+   "date": "2026-12-09T17:29:13.000Z",
+   "sum": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Earth’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system, where it […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "fbd96c7f810b",
+   "t": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
+   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+   "site": "NASA",
+   "date": "2026-12-09T17:28:00.000Z",
+   "sum": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system. This picture is composed of dozens of individual frames recorded by E-THEMIS […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "68a544435ee8",
+   "t": "Rogue Moons: The Next Frontier of Habitability?",
+   "url": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
+   "site": "Universe Today",
+   "date": "2026-12-09T16:18:29.000Z",
+   "sum": "The Milky Way could host billions of free-floating or rogue planets. They're ejected by planet-planet scattering early in a solar system's life. Researchers have shown that some of them can hold onto their moons when ejected. New research shows how some of these moons could have liquid oceans under ice, like some of our Solar System's ocean moons. These oceans could persist and remain heated for billions of years.…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "3a82ddd708ce",
+   "t": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+   "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+   "site": "NASA",
+   "date": "2026-12-09T15:37:07.000Z",
+   "sum": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "7d32a00063ac",
+   "t": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+   "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-09T14:03:21.000Z",
+   "sum": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "e9e9ac978e72",
+   "t": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+   "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+   "site": "SpaceNews",
+   "date": "2026-12-09T14:00:00.000Z",
+   "sum": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale appeared first on SpaceNews.",
+   "desk": "launch",
+   "who": []
+  },
   {
    "id": "a76202b31d46",
    "t": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
@@ -95,18 +369,6 @@
    "date": "2026-12-08T22:30:22.000Z",
    "sum": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com.",
    "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "4d1623d07404",
-   "t": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-   "site": "NASA",
-   "date": "2026-12-08T22:09:10.000Z",
-   "sum": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
-   "desk": "launch",
    "who": [
     "NASA"
    ]
@@ -578,26 +840,6 @@
    "who": []
   },
   {
-   "id": "fd0a5949d702",
-   "t": "Satellites in the Thermosphere",
-   "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-   "site": "NASA",
-   "date": "2026-12-07T17:00:00.000Z",
-   "sum": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "e8e883b7f73b",
-   "t": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
-   "url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
-   "site": "NASA",
-   "date": "2026-12-07T17:00:00.000Z",
-   "sum": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
-   "desk": "other",
-   "who": []
-  },
-  {
    "id": "c98915367e5d",
    "t": "Taming the Chaos in Low-Earth Orbit With Better Data",
    "url": "https://www.universetoday.com/articles/taming-the-chaos-in-low-earth-orbit-with-better-data",
@@ -607,54 +849,6 @@
    "desk": "other",
    "who": [
     "ESA"
-   ]
-  },
-  {
-   "id": "311f5d02a278",
-   "t": "NASA Heliophysics Prize",
-   "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
-   "site": "NASA",
-   "date": "2026-12-07T15:19:57.000Z",
-   "sum": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes Preregistration Open Date: December 7, 2026 Submission Open Date: January 19, 2027 Submission Deadline: March 5, 2027 For more information […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "630a5a8c9a35",
-   "t": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-   "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-07T15:08:07.000Z",
-   "sum": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "c87eef000fe3",
-   "t": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
-   "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
-   "site": "European Spaceflight",
-   "date": "2026-12-07T14:52:28.000Z",
-   "sum": "French Minister of the Armed Forces Catherine Vautrin has awarded European Space Agency (ESA) astronaut Sophie Adenot the Gold Medal for National Defence in recognition of her record-breaking Epsilon mission aboard the International Space Station (ISS). In a 7 December social media post, Vautrin announced that she had presented Adenot with the decoration during a […] The post ESA Astronaut Sophie Adenot Awarded…",
-   "desk": "missions",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "145c700a3bb3",
-   "t": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-   "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-   "site": "Arstechnica",
-   "date": "2026-12-07T13:20:40.000Z",
-   "sum": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
-   "desk": "other",
-   "who": [
-    "SpaceX"
    ]
   },
   {
@@ -668,16 +862,6 @@
    "who": []
   },
   {
-   "id": "096c6fe9768b",
-   "t": "A Greener Anatahan",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-   "site": "NASA",
-   "date": "2026-12-07T05:00:00.000Z",
-   "sum": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-   "desk": "other",
-   "who": []
-  },
-  {
    "id": "ab70ccaa9640",
    "t": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
    "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions",
@@ -685,26 +869,6 @@
    "date": "2026-12-06T23:52:44.000Z",
    "sum": "In its latest newsletter, the Astrosociology Research Institute (ARI) shares stories that show how analog astronaut missions could have broader societal benefits. The missions not only prepare potential astronauts for space exploration but could also lead to a brighter future here on Earth.",
    "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "fd48c2867a32",
-   "t": "What’s Happening in Space Policy December 6-12, 2026",
-   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-06T22:40:40.000Z",
-   "sum": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 6-12, 2026 and any insight we can offer about them. The House and Senate are in session […]",
-   "desk": "policy",
-   "who": []
-  },
-  {
-   "id": "c9448b76b5b1",
-   "t": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
-   "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
-   "site": "European Spaceflight",
-   "date": "2026-12-06T06:00:31.000Z",
-   "sum": "As the German aerospace agency DLR conducts a final round of testing of its Reusability Flight Experiment (ReFEx), it has announced that it is targeting May 2027 for the demonstrator’s launch. The flight had previously been expected to take place before the end of 2026. In a 3 December update, DLR revealed that ReFEx is […] The post Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027 appeared first…",
-   "desk": "launch",
    "who": []
   },
   {
@@ -720,18 +884,6 @@
    ]
   },
   {
-   "id": "b762fe73760f",
-   "t": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
-   "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-05T18:44:12.000Z",
-   "sum": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
    "id": "6546367451f8",
    "t": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
    "url": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
@@ -740,76 +892,6 @@
    "sum": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet they've been found orbiting really old stars. New research can explain many of them, and the Milky Way's gravitational tides are responsible.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "61f450da2bb7",
-   "t": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
-   "url": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
-   "site": "European Spaceflight",
-   "date": "2026-12-05T06:00:50.000Z",
-   "sum": "The European Space Agency (ESA) will ask its member states to approve the redirection of €260 million in existing funding to support a new set of exploration priorities. The funding will be drawn from three existing exploration programmes in which resources have been freed up as a result of decisions taken by the United States. […] The post ESA to Redirect €260M From Existing Programmes to Fund New Exploration…",
-   "desk": "policy",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "f4254dbbdee1",
-   "t": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-   "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-05T04:50:41.000Z",
-   "sum": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "Blue Origin"
-   ]
-  },
-  {
-   "id": "126c99dd783a",
-   "t": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
-   "url": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-05T03:05:15.000Z",
-   "sum": "A new report from the National Academies of Sciences, Engineering, and Medicine calls on NASA’s Goddard Space Flight Center to focus on restoring trust after the past two years of […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "3ccd39102b17",
-   "t": "Sols 5091-5096: The Little Camera That Could",
-   "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-   "site": "NASA",
-   "date": "2026-12-05T00:20:06.000Z",
-   "sum": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "f68767a29d21",
-   "t": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-   "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-04T21:48:47.000Z",
-   "sum": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC), before tilting into a northeasterly trajectory and accelerating to more than 20 times the speed of sound, powering its payloads to their destination orbits. Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites and deployed all five craft over the…",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "6102c59b6287",
-   "t": "Ship 43 set for static fire as Booster 24 preps for KSC",
-   "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-04T21:08:03.000Z",
-   "sum": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
   },
   {
    "id": "1b8262de767e",
@@ -852,39 +934,6 @@
    "who": []
   },
   {
-   "id": "8ec08f40052e",
-   "t": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
-   "url": "https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury",
-   "site": "Universe Today",
-   "date": "2026-12-03T20:57:35.000Z",
-   "sum": "Bepi-Colombo is finally in orbit around Mercury. The combined ESA/JAXA mission features a unique two-orbiter design. Among the many question it hopes to answer is the mystery of Mercury's shrinkage.",
-   "desk": "missions",
-   "who": [
-    "ESA",
-    "JAXA"
-   ]
-  },
-  {
-   "id": "eddbd192e67b",
-   "t": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
-   "url": "https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing",
-   "site": "Universe Today",
-   "date": "2026-12-03T18:18:22.000Z",
-   "sum": "Oxygen doesn’t usually seem like it’s heavy. But when you have to haul literal tons of it up to the Moon for astronauts to breathe and power their rockets, it quickly becomes apparent that it’d be better not to. Enter the idea of in-situ resource utilization (ISRU), where scientists and engineers make use of the resources available in space – and in this particular case, the massive amount of oxygen held in the…",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "7b1bccb767e7",
-   "t": "Colliding Sunspots Generate Powerful Flares",
-   "url": "https://www.universetoday.com/articles/colliding-sunspots-generate-powerful-flares",
-   "site": "Universe Today",
-   "date": "2026-12-03T18:04:41.000Z",
-   "sum": "The Sun's magnetic fields drive its sunspots, flares, and coronal mass ejections. But how it all fits together has been difficult to understand in detail. New simulations based on real observations of one of the Sun's active periods show how colliding sunspots and the energy they concentrate are at the heart of the Sun's most powerful X-flares.",
-   "desk": "other",
-   "who": []
-  },
-  {
    "id": "6016062781d8",
    "t": "NASA's Europa Clipper Flies Past Earth On Way to Jupiter",
    "url": "https://skyandtelescope.org/astronomy-news/nasas-europa-clipper-flies-past-earth-on-way-to-jupiter/",
@@ -895,16 +944,6 @@
    "who": [
     "NASA"
    ]
-  },
-  {
-   "id": "19b90d287a57",
-   "t": "A Dim, Long-Lasting Supernova That Defies Expectations",
-   "url": "https://www.universetoday.com/articles/a-dim-long-lasting-supernova-that-defies-expectations",
-   "site": "Universe Today",
-   "date": "2026-12-03T13:52:45.000Z",
-   "sum": "When white dwarfs explode, they're called Type Ia supernovae. Astronomers use them as standard candles in the cosmic distance ladder because they know they're all the same brightness. But they've found one extraordinarily dim, long-lasting one. Is it time to rethink their utility as standard candles?",
-   "desk": "astronomy",
-   "who": []
   },
   {
    "id": "0c5237d89b1a",
@@ -955,16 +994,6 @@
    "site": "Sky & Telescope",
    "date": "2026-12-01T06:00:00.000Z",
    "sum": "This episode takes you on a guided audio tour of the stars and planets that you’ll see overhead during December. Get ready for what’s usually the year’s best meteor shower, be amazed by five bright planets, and welcome the arrival of Orion’s bright stars. So grab your curiosity, bundle up, and come along on this month’s Sky Tour. The post December Podcast: Orion Arising appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "244344bf90cf",
-   "t": "This Week's Sky at a Glance, November 27 – December 6",
-   "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-november-27-december-6/",
-   "site": "Sky & Telescope",
-   "date": "2026-11-27T09:56:00.000Z",
-   "sum": "Orion rises in the east after dinnertime. On the opposite side of the sky the Northern Cross will later plant itself, then sink. The late-night waning Moon invites your telescope for unusual perspectives on the lunar landscape. The Moon moves on to collude with Jupiter, Mars, and Regulus. (What are they up to?) The post This Week's Sky at a Glance, November 27 – December 6 appeared first on Sky & Telescope.",
    "desk": "missions",
    "who": []
   },

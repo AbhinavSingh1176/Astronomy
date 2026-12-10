@@ -2,6 +2,95 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-13885",
+   "arxiv": "2612.13885",
+   "t": "Dusty filamentary structures and the millimeter excess emission at the crab nebula",
+   "by": "Alejandro García-Pérez, Abraham Luna, Sergio Martínez-González and 7 others",
+   "date": "2026-12-08",
+   "added": "2026-12-10",
+   "cat": "astro-ph.HE",
+   "status": "21 pages, 22 figures. Accepted in Monthly Notices of Royal Astronomical Society",
+   "url": "https://arxiv.org/abs/2612.13885",
+   "one": "The millimeter excess emission and its polarization extension support the hypothesis of two synchrotron emission components, and the spatial distribution of the dust is consistent with the PWN exerting pressure.",
+   "q": "We analyzed the observational data, estimated the synchrotron emission and subtracted it from the observational maps, and analyzed the polarization related to the dust and the millimeter excess at 2.0 mm. The polarimetric results at near-infrared wavelengths reveal the hourglass-like structure of the PWN and the synchrotron bay structure.",
+   "how": "We present a multi-wavelength polarimetric analysis of the Crab Nebula, focusing on the central dusty filamentary structures, the millimeter excess emission, and the Pulsar Wind Nebula (PWN), using polarimetric observational data from near-infrared to millimeter wavelengths, from the Guillermo Haro Astrophysical Observatory (OAGH) at 1.633 μm, the Stratospheric Observatory for Infrared Astronomy (SOFIA) at 89 and 154 μm, and the IRAM 30-meter radiotelescope at 2.0 mm. The James Webb Space Telescope (JWST) data at 1.62 and 4.8 μm were useful for performing an analysis of the PWN, and we used the Chandra X-ray maps to compare the X-ray and the millimeter excess.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The dust analysis shows that the carbon-based grain mass is ~mathrm0.0094~M☉."
+    ],
+    [
+     "From the abstract (2)",
+     "The silica-based grain mass is ~mathrm0.0036~M☉, and the dust temperatures rise from ~37.08 to ~120 K, with a total dust mass of mathrm0.0130~M☉."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "pulsar"
+   ],
+   "links": [
+    "obj:jwst",
+    "canon:hewish-1968"
+   ]
+  },
+  {
+   "id": "2612-13833",
+   "arxiv": "2612.13833",
+   "t": "Dusty and Over-Pressured: High Radiation Pressures in Young, Massive Star Clusters in NGC 3256",
+   "by": "Debosmita Pathak, Lee Armus, Sean T. Linden and 25 others",
+   "date": "2026-12-08",
+   "added": "2026-12-10",
+   "cat": "astro-ph.GA",
+   "status": "13 pages, 4 figures, 1 table, accepted for publication in ApJL",
+   "url": "https://arxiv.org/abs/2612.13833",
+   "one": "Using a combination of VLT/MUSE, HST, JWST/NIRCam, JWST/MIRI, and ALMA data, we measure the strength of stellar feedback (ultraviolet, infrared, ionizing radiation pressures, ionized gas pressure, stellar wind pressure) across NGC 3256, and compare to feedback measurements in normal star…",
+   "q": "Stellar feedback (e.g., radiation, stellar winds, photo-ionization, supernovae) sets star formation efficiencies, drives cloud dispersal, shapes cluster evolution, and is highly dependent on the local environment. While ionized gas pressure is the dominant feedback mechanism in normal galaxies, radiation pressure dominates over ionized gas pressure in NGC 3256 (accounting for ≳ 50% of the total pre-supernova feedback budget).",
+   "how": "We present the first cluster-scale measurements of all major modes of pre-supernova stellar feedback in ~1300 young, massive star clusters in NGC 3256, the closest merging luminous infrared galaxy (LIRG).",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Despite ~100× higher local interstellar medium (ISM) pressures in NGC 3256 compared to PHANGS, most star clusters in NGC 3256 still appear over-pressured by about a factor of three relative to the confining ISM pressures, suggesting that pre-supernova feedback is critical for driving HII region expansion even in dense starburst environments."
+    ],
+    [
+     "From the abstract (2)",
+     "Only clusters in the densest regions (within ~1 kpc of either nucleus and along the overlap region, Σ_Mol ≳ 500 M☉pc⁻²) appear confined by the dense ISM."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "supernova"
+   ],
+   "links": []
+  },
+  {
+   "id": "2612-13562",
+   "arxiv": "2612.13562",
+   "t": "Excluding not-quite-primordial black holes as seeds of Little Red Dots",
+   "by": "Antonio J. Iovino, Gabriele Perna and Juan Urrutia",
+   "date": "2026-12-08",
+   "added": "2026-12-10",
+   "cat": "astro-ph.CO",
+   "status": "5 pages, 2 figures, extended appendices. All authors contributed equally to the manuscript",
+   "url": "https://arxiv.org/abs/2612.13562",
+   "one": "Going beyond some simplifying assumptions of the original proposal, we show that placing a black hole in most LRD hosts requires an enhancement that exceeds the bounds from early reionisation and ultrafaint-dwarf heating.",
+   "q": "It has recently been proposed that the Little Red Dots (LRDs) seen by JWST could originate from not-quite-primordial black holes (NQPBHs) formed at z ≳ 200 in the halos of an enhanced small-scale curvature spectrum. Only a very narrow log-normal peak is close to the bounds, while the broader broken power laws typical of enhanced spectra are firmly excluded.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "reionisation",
+    "spectrum"
+   ],
+   "links": []
+  },
+  {
    "id": "2612-13648",
    "arxiv": "2612.13648",
    "t": "On the prospect of identifying primordial black hole mergers in cosmic voids",
