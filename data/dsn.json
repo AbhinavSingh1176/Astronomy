@@ -1,19 +1,11 @@
 {
- "fetched": "2026-12-10T03:14:15.721Z",
+ "fetched": "2026-12-10T22:56:46.488Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
    "id": "gdscc",
    "name": "Goldstone, California",
    "dishes": [
-    {
-     "name": "DSS26",
-     "az": 79,
-     "el": 40,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
     {
      "name": "DSS14",
      "az": 0,
@@ -23,251 +15,17 @@
      "targets": []
     },
     {
-     "name": "DSS25",
-     "az": 232,
-     "el": 21,
-     "up": [
-      {
-       "sc": "OSIRIS-REx",
-       "rate": 0,
-       "band": "X",
-       "power": 19
-      }
-     ],
-     "down": [
-      {
-       "sc": "OSIRIS-REx",
-       "rate": 200,
-       "band": "X",
-       "power": -150
-      }
-     ],
-     "targets": [
-      {
-       "code": "ORX",
-       "name": "OSIRIS-REx",
-       "km": 71800000,
-       "rtlt": 479
-      }
-     ]
-    },
-    {
      "name": "DSS24",
-     "az": 92,
-     "el": 22,
-     "up": [
-      {
-       "sc": "James Webb Space Telescope",
-       "rate": 0,
-       "band": "S",
-       "power": 5
-      }
-     ],
-     "down": [
-      {
-       "sc": "James Webb Space Telescope",
-       "rate": 28000000,
-       "band": "K",
-       "power": -91
-      },
-      {
-       "sc": "James Webb Space Telescope",
-       "rate": 40000,
-       "band": "S",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "JWST",
-       "name": "James Webb Space Telescope",
-       "km": 1700000,
-       "rtlt": 11.3
-      }
-     ]
+     "az": 180,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
     },
     {
      "name": "DSS23",
-     "az": 222,
-     "el": 59,
-     "up": [
-      {
-       "sc": "MMS 2",
-       "rate": 0,
-       "band": "S",
-       "power": 0.2
-      }
-     ],
-     "down": [
-      {
-       "sc": "MMS 2",
-       "rate": 2500000,
-       "band": "S",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "MMS2",
-       "name": "MMS 2",
-       "km": 132000,
-       "rtlt": 0.88
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mdscc",
-   "name": "Madrid, Spain",
-   "dishes": [
-    {
-     "name": "DSS54",
-     "az": 132,
-     "el": 54,
-     "up": [
-      {
-       "sc": "Juno",
-       "rate": 0,
-       "band": "X",
-       "power": 18
-      }
-     ],
-     "down": [
-      {
-       "sc": "Juno",
-       "rate": 40000,
-       "band": "X",
-       "power": -130
-      }
-     ],
-     "targets": [
-      {
-       "code": "JNO",
-       "name": "Juno",
-       "km": 731000000,
-       "rtlt": 4870
-      }
-     ]
-    },
-    {
-     "name": "DSS63",
-     "az": 123,
-     "el": 48,
-     "up": [
-      {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 0,
-       "band": "X",
-       "power": 1
-      }
-     ],
-     "down": [
-      {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 6000000,
-       "band": "X",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": 164000000,
-       "rtlt": 1100
-      }
-     ]
-    },
-    {
-     "name": "DSS55",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    }
-   ]
-  },
-  {
-   "id": "cdscc",
-   "name": "Canberra, Australia",
-   "dishes": [
-    {
-     "name": "DSS36",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS34",
-     "az": 288,
-     "el": 58,
-     "up": [],
-     "down": [
-      {
-       "sc": "BepiColombo",
-       "rate": 3277,
-       "band": "X",
-       "power": -140
-      },
-      {
-       "sc": "BepiColombo",
-       "rate": 3277,
-       "band": "X",
-       "power": -140
-      }
-     ],
-     "targets": [
-      {
-       "code": "BEPI",
-       "name": "BepiColombo",
-       "km": 202000000,
-       "rtlt": 1350
-      }
-     ]
-    },
-    {
-     "name": "DSS43",
-     "az": 41,
-     "el": 71,
-     "up": [
-      {
-       "sc": "New Horizons",
-       "rate": 0,
-       "band": "X",
-       "power": 17
-      }
-     ],
-     "down": [
-      {
-       "sc": "New Horizons",
-       "rate": 793.6,
-       "band": "X",
-       "power": -150
-      },
-      {
-       "sc": "New Horizons",
-       "rate": 562.2,
-       "band": "X",
-       "power": -160
-      }
-     ],
-     "targets": [
-      {
-       "code": "NHPC",
-       "name": "New Horizons",
-       "km": 10000000000,
-       "rtlt": 67000
-      }
-     ]
-    },
-    {
-     "name": "DSS35",
-     "az": 7,
-     "el": 75,
+     "az": 209,
+     "el": 28,
      "up": [
       {
        "sc": "SOHO",
@@ -288,10 +46,193 @@
       {
        "code": "SOHO",
        "name": "SOHO",
-       "km": 1340000,
-       "rtlt": 8.92
+       "km": 1350000,
+       "rtlt": 8.99
       }
      ]
+    },
+    {
+     "name": "DSS25",
+     "az": 209,
+     "el": 19,
+     "up": [
+      {
+       "sc": "CAPSTONE",
+       "rate": 0,
+       "band": "X",
+       "power": 2
+      }
+     ],
+     "down": [
+      {
+       "sc": "CAPSTONE",
+       "rate": 256000,
+       "band": "X",
+       "power": -120
+      }
+     ],
+     "targets": [
+      {
+       "code": "CAPS",
+       "name": "CAPSTONE",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS26",
+     "az": 205,
+     "el": 23,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "KPLO",
+       "name": "Korea Pathfinder Lunar Orbiter",
+       "km": 405000,
+       "rtlt": 2.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mdscc",
+   "name": "Madrid, Spain",
+   "dishes": [
+    {
+     "name": "DSS55",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS54",
+     "az": 110,
+     "el": 70,
+     "up": [
+      {
+       "sc": "Roman Space Telescope",
+       "rate": 0,
+       "band": "S",
+       "power": 0.4
+      }
+     ],
+     "down": [
+      {
+       "sc": "Roman Space Telescope",
+       "rate": 354500,
+       "band": "S",
+       "power": -100
+      }
+     ],
+     "targets": [
+      {
+       "code": "RST",
+       "name": "Roman Space Telescope",
+       "km": 1180000,
+       "rtlt": 7.85
+      }
+     ]
+    },
+    {
+     "name": "DSS53",
+     "az": 90,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS56",
+     "az": 141,
+     "el": 55,
+     "up": [
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 0,
+       "band": "X",
+       "power": 0.1
+      }
+     ],
+     "down": [
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 28000000,
+       "band": "K",
+       "power": -91
+      },
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 40000,
+       "band": "S",
+       "power": -120
+      }
+     ],
+     "targets": [
+      {
+       "code": "JWST",
+       "name": "James Webb Space Telescope",
+       "km": 1690000,
+       "rtlt": 11.3
+      }
+     ]
+    },
+    {
+     "name": "DSS63",
+     "az": 80,
+     "el": 9,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "JNO",
+       "name": "Juno",
+       "km": 729000000,
+       "rtlt": 4860
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdscc",
+   "name": "Canberra, Australia",
+   "dishes": [
+    {
+     "name": "DSS34",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS43",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS36",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS35",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
     }
    ]
   }

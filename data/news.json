@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-10T03:14:16.400Z",
+ "fetched": "2026-12-10T22:56:46.810Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
-  "ESA": "failed",
+  "ESA": 15,
   "ESO": 10,
   "NASA": 10,
   "NOIRLab": 10,
@@ -11,6 +11,208 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "4977f4b1ff91",
+   "t": "The Asteroids That Brought Water to Earth Created Their Own Carbon, Says Yale Study",
+   "url": "https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study",
+   "site": "Universe Today",
+   "date": "2026-12-10T22:28:16.000Z",
+   "sum": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon (elements crucial to the emergence of life) changed over time inside the asteroids that may have brought them to Earth.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "7584fbb9ce29",
+   "t": "Mars Has A Lot To Teach Us About Exoplanet Habitability",
+   "url": "https://www.universetoday.com/articles/mars-has-a-lot-to-teach-us-about-exoplanet-habitability",
+   "site": "Universe Today",
+   "date": "2026-12-10T19:25:03.000Z",
+   "sum": "When it comes finding habitable exoplanets, we're far more likely to come across marginally habitable worlds than we are worlds like Earth. Our planet has sustained habitable conditions for billions of years, and recovered from habitability-threatening conditions multiple times. Planets like Mars, that's experience marginal episodic habitability, must exist in greater numbers, and we can learn a lot from it.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "e4c73083e9e1",
+   "t": "Why Smart Machines Still Can't Rebuild Their Own Factories",
+   "url": "https://www.universetoday.com/articles/why-smart-machines-still-cant-rebuild-their-own-factories",
+   "site": "Universe Today",
+   "date": "2026-12-10T19:21:35.000Z",
+   "sum": "I still remember the first time I ever encountered the concept of a von Neumann probe. It was in a fiction book, though I don’t want to ruin the plot of one of my favorite sci-fi novels ever (which won a Hugo award back in the 2000s). But today, the reality of machines being able to reproduce themselves seems as far-fetched as when I was originally reading about them 20 years ago. That impression is backed up by a…",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "79b319c300a9",
+   "t": "Watch for Lunar Impact Flashes during the Geminid Meteor Shower",
+   "url": "https://skyandtelescope.org/astronomy-news/watch-for-lunar-impact-flashes-during-the-geminid-meteor-shower/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-10T18:50:05.000Z",
+   "sum": "Observers have a chance to make an unusual observation during the 2026 Geminids — look to the Earthshine-lit Moon and see if you can spot a lunar impact flash! The post Watch for Lunar Impact Flashes during the Geminid Meteor Shower appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "1773269e06d3",
+   "t": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
+   "url": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data",
+   "site": "Universe Today",
+   "date": "2026-12-10T18:26:00.000Z",
+   "sum": "Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "c78f6fa23b05",
+   "t": "Firing Harpoons Into a Moon Crater Could Build Humanity’s Biggest Radio Telescope",
+   "url": "https://www.universetoday.com/articles/firing-harpoons-into-a-moon-crater-could-build-humanitys-biggest-radio-telescope",
+   "site": "Universe Today",
+   "date": "2026-12-10T16:45:42.000Z",
+   "sum": "A radio telescope on the far side of the Moon has been a favorite concept here at UT for a number of years now. There are so many advantages to such a system that it seems almost criminal not to consider one, and especially before we start sending too many other radio sources to the one pristinely radio-quiet place in the solar system. And one of the leading candidates for such as mission, known as the Lunar Crater…",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "6009f4d4aef6",
+   "t": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+   "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+   "site": "NASA",
+   "date": "2026-12-10T16:30:00.000Z",
+   "sum": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "59e56bfade1e",
+   "t": "Replica Spacesuit at Embassy of Italy",
+   "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+   "site": "NASA",
+   "date": "2026-12-10T16:12:40.000Z",
+   "sum": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]",
+   "desk": "policy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "40f12e44019a",
+   "t": "Space Force targets budget and procurement rules in next phase of reforms",
+   "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+   "site": "SpaceNews",
+   "date": "2026-12-10T15:36:06.000Z",
+   "sum": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews.",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "04c936f62767",
+   "t": "This Autonomous Hovering Robot Could Explore Lunar Lava Tubes",
+   "url": "https://www.universetoday.com/articles/this-autonomous-hovering-robot-could-explore-lunar-lava-tubes",
+   "site": "Universe Today",
+   "date": "2026-12-10T15:33:37.000Z",
+   "sum": "Lunar lava tubes are two things: pristine environments that are desirable scientific targets, and potential safe spaces for lunar astronauts. But they need to be explored first, and we need very capable robots to do it. The Lunar Underground eXplorer (LUX) could be the one.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "252e0b2f548a",
+   "t": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
+   "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
+   "site": "European Spaceflight",
+   "date": "2026-12-10T15:25:45.000Z",
+   "sum": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the company’s three competitors. In a 10 December update to its original 27 August announcement, ESA confirmed that it had signed the contract with […] The post ESA Awards MaiaSpace Launcher Challenge…",
+   "desk": "policy",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "d033a644b84b",
+   "t": "A new test for Space Force acquisition",
+   "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+   "site": "SpaceNews",
+   "date": "2026-12-10T15:03:03.000Z",
+   "sum": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "dd260b05cd9a",
+   "t": "Two years after a near-death experience, Relativity Space is roaring back to life",
+   "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+   "site": "Arstechnica",
+   "date": "2026-12-10T15:00:00.000Z",
+   "sum": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "6ec42781c35d",
+   "t": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+   "site": "NASA",
+   "date": "2026-12-10T14:40:16.000Z",
+   "sum": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "776e1f2f5246",
+   "t": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+   "site": "ESA",
+   "date": "2026-12-10T09:40:00.000Z",
+   "sum": "From the ESA Blogs.",
+   "desk": "missions",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "f103cdc5cd02",
+   "t": "Enigmatic Planetary Nebulae Remain Key To Milky Way’s Chemical Enrichment",
+   "url": "https://www.universetoday.com/articles/enigmatic-planetary-nebulae-remain-key-to-milky-ways-chemical-enrichment",
+   "site": "Universe Today",
+   "date": "2026-12-10T09:08:00.000Z",
+   "sum": "Ubiquitous in all cosmic directions, quirky planetary nebulae are likely key to the chemical evolution of the universe.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "10738703c49c",
+   "t": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+   "url": "https://www.eso.org/public/news/eso2615/",
+   "site": "ESO",
+   "date": "2026-12-10T08:00:00.000Z",
+   "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "36e160fea776",
+   "t": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
+   "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/",
+   "site": "European Spaceflight",
+   "date": "2026-12-10T06:00:28.000Z",
+   "sum": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed drop test. The test resulted in the loss of a full-scale model of the reusable spacecraft in October. On 9 December, ESA published a summary of the preliminary […] The post ESA to Redesign Space Rider Recovery System Following Failed Drop Test appeared…",
+   "desk": "missions",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "cdd52ea9b09a",
+   "t": "A Wet Turnaround for the Four Corners",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+   "site": "NASA",
+   "date": "2026-12-10T05:01:00.000Z",
+   "sum": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+   "desk": "other",
+   "who": []
+  },
   {
    "id": "72279897fa7d",
    "t": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
@@ -95,11 +297,11 @@
   },
   {
    "id": "88202fa1624e",
-   "t": "Geminid Joy — Terrific Timing for Year's Richest Meteor Shower",
+   "t": "Geminid Meteor Shower — Terrific Timing for the Year's Richest Display",
    "url": "https://skyandtelescope.org/astronomy-news/geminid-joy-terrific-timing-for-years-richest-meteor-shower/",
    "site": "Sky & Telescope",
    "date": "2026-12-09T20:25:11.000Z",
-   "sum": "With the Moon out of view, the Geminids take center stage this weekend. The post Geminid Joy — Terrific Timing for Year's Richest Meteor Shower appeared first on Sky & Telescope.",
+   "sum": "With the Moon out of view, the Geminids take center stage this weekend. The post Geminid Meteor Shower — Terrific Timing for the Year's Richest Display appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
   },
@@ -208,9 +410,9 @@
    ]
   },
   {
-   "id": "ec800b4aa9a0",
+   "id": "521a2769466c",
    "t": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-   "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+   "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
    "site": "NASA",
    "date": "2026-12-09T17:30:08.000Z",
    "sum": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
@@ -241,6 +443,18 @@
    "desk": "missions",
    "who": [
     "NASA"
+   ]
+  },
+  {
+   "id": "3ca53c14e317",
+   "t": "Latest updates: BepiColombo's arrival at Mercury",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "site": "ESA",
+   "date": "2026-12-09T17:00:00.000Z",
+   "sum": "From the ESA Blogs.",
+   "desk": "missions",
+   "who": [
+    "ESA"
    ]
   },
   {
@@ -652,61 +866,15 @@
    ]
   },
   {
-   "id": "abda9394a0a5",
-   "t": "Flooding Along the Saint Johns River",
-   "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
-   "site": "NASA",
-   "date": "2026-12-08T05:00:00.000Z",
-   "sum": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "2e04355190c5",
-   "t": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
-   "url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-08T02:45:00.000Z",
-   "sum": "On Aug. 31, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com.",
+   "id": "e7cbc4cc7459",
+   "t": "First images from Roman space telescope unveiled",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+   "site": "ESA",
+   "date": "2026-12-08T08:00:00.000Z",
+   "sum": "From the ESA Blogs.",
    "desk": "astronomy",
    "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "7810113be0d9",
-   "t": "NASA Rejoices in First Images from Roman Space Telescope",
-   "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-07T23:27:11.000Z",
-   "sum": "NASA revealed the first images from the Nancy Grace Roman Space Telescope today, rejoicing not only in what they’ve seen so far, but what lies ahead. Roman just arrived at […]",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "fe97bc12234f",
-   "t": "NASA’s Roman Space Telescope First Images Revealed",
-   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-   "site": "NASA",
-   "date": "2026-12-07T23:12:16.000Z",
-   "sum": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "46d455652900",
-   "t": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
-   "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-07T22:45:02.000Z",
-   "sum": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the sky roughly 1,000 times faster, according to NASA.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
+    "ESA"
    ]
   },
   {
@@ -734,102 +902,6 @@
    ]
   },
   {
-   "id": "db9b358c5144",
-   "t": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-   "site": "NASA",
-   "date": "2026-12-07T20:37:09.000Z",
-   "sum": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "d0da4563dcab",
-   "t": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-   "site": "NASA",
-   "date": "2026-12-07T20:36:30.000Z",
-   "sum": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "cfb36465f7e3",
-   "t": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-   "site": "NASA",
-   "date": "2026-12-07T20:36:13.000Z",
-   "sum": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "d95b39488b37",
-   "t": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-   "site": "NASA",
-   "date": "2026-12-07T20:34:40.000Z",
-   "sum": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "59066b94a3f7",
-   "t": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-   "site": "NASA",
-   "date": "2026-12-07T20:32:40.000Z",
-   "sum": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "fc3ed583d378",
-   "t": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-   "site": "NASA",
-   "date": "2026-12-07T20:31:28.000Z",
-   "sum": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "3a153cbea980",
-   "t": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-   "site": "NASA",
-   "date": "2026-12-07T20:31:11.000Z",
-   "sum": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "81041bdbea54",
-   "t": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-   "site": "NASA",
-   "date": "2026-12-07T20:30:27.000Z",
-   "sum": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "f59273d07406",
    "t": "Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts",
    "url": "https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts",
@@ -840,18 +912,6 @@
    "who": []
   },
   {
-   "id": "c98915367e5d",
-   "t": "Taming the Chaos in Low-Earth Orbit With Better Data",
-   "url": "https://www.universetoday.com/articles/taming-the-chaos-in-low-earth-orbit-with-better-data",
-   "site": "Universe Today",
-   "date": "2026-12-07T16:50:20.000Z",
-   "sum": "Researchers working with data from the ESA's Swarm satellites reveal how three different types of geomagnetic storm affect Earth’s upper atmosphere. Each type injects heat into the atmosphere, creating drag for satellites. Each type has different characteristics, and understanding them helps protect the satellite fleet.",
-   "desk": "other",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
    "id": "38d6327b2708",
    "t": "Explore the Shadows of Jupiter’s Moons",
    "url": "https://skyandtelescope.org/astronomy-news/explore-the-shadows-of-jupiters-moons/",
@@ -859,48 +919,6 @@
    "date": "2026-12-07T13:00:00.000Z",
    "sum": "December marks “shadow season” for Jupiter, as we can watch the four Galilean moons cast their shadows on the giant planet. The post Explore the Shadows of Jupiter’s Moons appeared first on Sky & Telescope.",
    "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "ab70ccaa9640",
-   "t": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
-   "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions",
-   "site": "Universe Today",
-   "date": "2026-12-06T23:52:44.000Z",
-   "sum": "In its latest newsletter, the Astrosociology Research Institute (ARI) shares stories that show how analog astronaut missions could have broader societal benefits. The missions not only prepare potential astronauts for space exploration but could also lead to a brighter future here on Earth.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "91d146ed6eb6",
-   "t": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
-   "url": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars",
-   "site": "Universe Today",
-   "date": "2026-12-05T21:54:24.000Z",
-   "sum": "An international team of scientists has developed a method that can find pulsars in publicly available NASA data about a million times faster than before. This opens the door to discovering many more of these rapidly spinning objects, including pulsars in binary systems.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "6546367451f8",
-   "t": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
-   "url": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
-   "site": "Universe Today",
-   "date": "2026-12-05T16:33:29.000Z",
-   "sum": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet they've been found orbiting really old stars. New research can explain many of them, and the Milky Way's gravitational tides are responsible.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "1b8262de767e",
-   "t": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
-   "url": "https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine",
-   "site": "Universe Today",
-   "date": "2026-12-04T16:20:58.000Z",
-   "sum": "Summarizing Gaia's mission is challenging because its discoveries are so numerous. It's a foundational mission that's measured billions of objects. The greatest compliment it can recieve is that its vast precision dataset will benefit scientific discovery for a long time into the future.",
-   "desk": "missions",
    "who": []
   },
   {
@@ -914,24 +932,17 @@
    "who": []
   },
   {
-   "id": "caa8baa02782",
-   "t": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
-   "url": "https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe",
-   "site": "Universe Today",
-   "date": "2026-12-04T01:30:50.000Z",
-   "sum": "Dark matter may reveal itself through fingerprints left behind in galaxies and galaxy clusters. Physicists have now developed new tools to investigate what such signatures might look like, potentially bringing us a step closer to understanding the elusive nature of dark matter.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "e2437747def9",
-   "t": "Long Live the Water Bears, Maybe!",
-   "url": "https://www.universetoday.com/articles/long-live-the-water-bears-maybe",
-   "site": "Universe Today",
-   "date": "2026-12-04T00:59:24.000Z",
-   "sum": "The search for life in the Universe always faces a fundamental question: where are the safest habitats for life? The answer depends on what kind of life you're talking about and the habitats where it's already been found. For now, the safest one is still the only one we know about: Earth. And, at that, Earth has a bunch of different habitats where some of the hardiest forms of life thrive.",
-   "desk": "astronomy",
-   "who": []
+   "id": "29e8771219f5",
+   "t": "BepiColombo orbiters to separate on 9–10 December",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+   "site": "ESA",
+   "date": "2026-12-04T08:05:56.000Z",
+   "sum": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time.",
+   "desk": "missions",
+   "who": [
+    "ESA",
+    "JAXA"
+   ]
   },
   {
    "id": "6016062781d8",
@@ -966,6 +977,18 @@
    "who": []
   },
   {
+   "id": "a95398b28961",
+   "t": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "site": "ESA",
+   "date": "2026-12-02T09:00:00.000Z",
+   "sum": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
+   "desk": "missions",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
    "id": "c3022f3abc62",
    "t": "Organization Release: Exploring the Hidden Universe",
    "url": "http://noirlab.edu/public/news/noirlab2630/",
@@ -988,16 +1011,6 @@
    ]
   },
   {
-   "id": "9e6293342826",
-   "t": "December Podcast: Orion Arising",
-   "url": "https://skyandtelescope.org/stargazing-and-observing/astronomy-podcasts/sky-tour-podcast-december-2026/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-01T06:00:00.000Z",
-   "sum": "This episode takes you on a guided audio tour of the stars and planets that you’ll see overhead during December. Get ready for what’s usually the year’s best meteor shower, be amazed by five bright planets, and welcome the arrival of Orion’s bright stars. So grab your curiosity, bundle up, and come along on this month’s Sky Tour. The post December Podcast: Orion Arising appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": []
-  },
-  {
    "id": "96882d792a27",
    "t": "ESO statement on approval of launch of one million space data centres",
    "url": "https://www.eso.org/public/news/eso2614/",
@@ -1009,16 +1022,6 @@
     "SpaceX",
     "ESO"
    ]
-  },
-  {
-   "id": "27d18c82bf6d",
-   "t": "Photo Release: Dark Energy Camera Captures the Betta Fish Nebula Swimming Through Space",
-   "url": "http://noirlab.edu/public/news/noirlab2629/",
-   "site": "NOIRLab",
-   "date": "2026-11-23T16:00:00.000Z",
-   "sum": "Wispy blue ribbons of stellar matter float deep in the cosmos, appearing like the waving tails of betta fish. This stunning snapshot features the best, most detailed view of supernova remnant SNR G295.5+09.7 to date. It was captured by the U.S. Department of Energy-fabricated Dark Energy Camera, mounted on the U.S. National Science Foundation Víctor M. Blanco 4-meter Telescope at Cerro Tololo Inter-American…",
-   "desk": "astronomy",
-   "who": []
   }
  ]
 }
