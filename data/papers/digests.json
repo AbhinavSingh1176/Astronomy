@@ -2,6 +2,105 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-16048",
+   "arxiv": "2612.16048",
+   "t": "Characterization of the anisotropic dust activity of interstellar comet 3I/ATLAS",
+   "by": "Bin Liu, Xiaoping Zhang, Xiaodong Liu and Man-To Hui",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "cat": "astro-ph.EP",
+   "status": "9 pages, 6 figures. Published as a Letter in Astronomy & Astrophysics. Published in Astronomy & Astrophysics, 715, L4 (2026)",
+   "url": "https://arxiv.org/abs/2612.16048",
+   "one": "This provides a possible explanation for the pre-perihelion sunward jet and its subsequent weakening.",
+   "q": "We constrain the activity geometry of the interstellar comet 3I/ATLAS by combining high-resolution Hubble Space Telescope imaging with multi-epoch Zwicky Transient Facility observations and forward dust-dynamical modeling. The isotropic models explored here fail to reproduce the observed sunward structure, which is better matched by anisotropic emission from a rotating nucleus.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Under the adopted prograde interpretation, the preferred solution has a high-obliquity spin state, with \\(I\\simeq85^\\circ\\) and \\(Φ\\simeq15^\\circ\\), and an active source region concentrated at high southern latitudes, approximately from \\(-90^\\circ\\) to \\(-45^\\circ\\)."
+    ],
+    [
+     "From the abstract (2)",
+     "The position-angle modulation of the narrow sunward jet provides an additional sky-plane constraint and is consistent with a near-polar source at \\(λ_{\\rm jet}\\simeq-84^\\circ\\)."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "interstellar-object",
+    "relativistic-jet"
+   ],
+   "links": [
+    "canon:meech-2017"
+   ]
+  },
+  {
+   "id": "2612-15674",
+   "arxiv": "2612.15674",
+   "t": "Emulating Disk Ejecta from Black Hole - Neutron Star Mergers",
+   "by": "Joseph Bardwell and Rodrigo Fernández",
+   "date": "2026-12-09",
+   "added": "2026-12-11",
+   "cat": "astro-ph.HE",
+   "status": "Accepted by PRD. Emulators and training data available at https://github.com/jbardwel13/bhns-disk-emulator",
+   "url": "https://arxiv.org/abs/2612.15674",
+   "one": "Our results provide a scalable framework for future extensions into higher fidelity modeling of NS merger accretion disks, as well as for the more complex NS-NS merger parameter space.",
+   "q": "The accretion disk that forms in neutron star (NS) mergers is a major source of ejecta for the kilonova transient. Disk outflow production is complex, however, involving multiple physical processes and requiring numerical simulation for long timescales.",
+   "how": "Here we develop a machine learning emulation approach for disk ejecta, designed for rapid parameter inference from future multimessenger observations. As a first step, we focus on black hole (BH)-NS mergers, and train emulators using two sets of new axisymmetric, long-duration viscous hydrodynamic simulations of disks around BH remnants.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The first set consists of 30 simulations in terms of 3 input parameters, and the second set has 70 additional simulations for 7 input parameters, in each case covering the plausible range for NS tidal disruption."
+    ],
+    [
+     "From the abstract (2)",
+     "The neural network emulator trained on the combined dataset predicts key scalar output quantities (ejected disk fraction, average velocity, average composition) with mean out-of-fold interpolation errors of 3-8%, excluding potentially larger systematic uncertainties."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "accretion-disc",
+    "black-hole",
+    "neutron-star"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
+   "id": "2612-14858",
+   "arxiv": "2612.14858",
+   "t": "3D Model Spectra of White Dwarfs Accreting Planetary Debris",
+   "by": "Wenjun Chen, Pier-Emmanuel Tremblay, Detlev Koester and 4 others",
+   "date": "2026-12-09",
+   "added": "2026-12-11",
+   "cat": "astro-ph.SR",
+   "status": "8 pages, 7 figures, accepted for publication in MNRAS",
+   "url": "https://arxiv.org/abs/2612.14858",
+   "one": "We also consider non-local thermodynamic equilibrium effects on metal line formation in these white dwarfs, finding the effects to be small.",
+   "q": "Metal-polluted white dwarf atmospheres enable the inference of the bulk chemical composition of rocky exoplanetary debris. We model two hydrogen-atmosphere white dwarfs: G29-38 and GD 56, and one helium-atmosphere white dwarf: GD 424, all with convective atmospheres and effective temperatures ranging 11 500-16 500 K.",
+   "how": "However, current studies using one dimensional (1D) model atmospheres based on the mixing-length theory may not accurately reproduce the detailed line profiles of accreted metals, due to their simplified treatment of convection. In this work, we present the first investigation of metal line formation in these atmospheres using three dimensional (3D) radiation-hydrodynamics simulations with CO5BOLD.",
+   "found": [
+    [
+     "From the abstract",
+     "By comparing the mean 3D spectra from horizontally averaged 3D structures to 1D spectra, we quantify the impact of 3D atmospheric structure on measured metal abundances, demonstrating its moderate importance for accurate spectroscopic analyses."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "spectrum",
+    "white-dwarf"
+   ],
+   "links": [
+    "canon:mayor-queloz-1995"
+   ]
+  },
+  {
    "id": "2612-13885",
    "arxiv": "2612.13885",
    "t": "Dusty filamentary structures and the millimeter excess emission at the crab nebula",

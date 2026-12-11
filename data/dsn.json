@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T22:56:46.488Z",
+ "fetched": "2026-12-11T15:16:58.082Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -15,85 +15,82 @@
      "targets": []
     },
     {
-     "name": "DSS24",
-     "az": 180,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS23",
-     "az": 209,
-     "el": 28,
-     "up": [
-      {
-       "sc": "SOHO",
-       "rate": 0,
-       "band": "X",
-       "power": 0.1
-      }
-     ],
-     "down": [
-      {
-       "sc": "SOHO",
-       "rate": 245800,
-       "band": "S",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "SOHO",
-       "name": "SOHO",
-       "km": 1350000,
-       "rtlt": 8.99
-      }
-     ]
-    },
-    {
      "name": "DSS25",
-     "az": 209,
-     "el": 19,
+     "az": 242,
+     "el": 51,
      "up": [
       {
-       "sc": "CAPSTONE",
+       "sc": "Mars Reconnaissance Orbiter",
        "rate": 0,
        "band": "X",
-       "power": 2
+       "power": 5
       }
      ],
      "down": [
       {
-       "sc": "CAPSTONE",
-       "rate": 256000,
+       "sc": "Mars Reconnaissance Orbiter",
+       "rate": 3000000,
+       "band": "X",
+       "power": -120
+      },
+      {
+       "sc": "Trace Gas Orbiter",
+       "rate": 1000000,
        "band": "X",
        "power": -120
       }
      ],
      "targets": [
       {
-       "code": "CAPS",
-       "name": "CAPSTONE",
-       "km": null,
-       "rtlt": null
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": 162000000,
+       "rtlt": 1080
+      },
+      {
+       "code": "TGO",
+       "name": "Trace Gas Orbiter",
+       "km": 162000000,
+       "rtlt": 1080
       }
      ]
     },
     {
-     "name": "DSS26",
-     "az": 205,
-     "el": 23,
-     "up": [],
-     "down": [],
+     "name": "DSS24",
+     "az": 148,
+     "el": 36,
+     "up": [
+      {
+       "sc": "Transiting Exoplanet Survey Satellite",
+       "rate": 0,
+       "band": "S",
+       "power": 2
+      }
+     ],
+     "down": [
+      {
+       "sc": "Transiting Exoplanet Survey Satellite",
+       "rate": 16000,
+       "band": "S",
+       "power": -110
+      }
+     ],
      "targets": [
       {
-       "code": "KPLO",
-       "name": "Korea Pathfinder Lunar Orbiter",
-       "km": 405000,
-       "rtlt": 2.7
+       "code": "TESS",
+       "name": "Transiting Exoplanet Survey Satellite",
+       "km": 244000,
+       "rtlt": 1.63
       }
      ]
+    },
+    {
+     "name": "DSS23",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
     }
    ]
   },
@@ -110,15 +107,102 @@
      "targets": []
     },
     {
+     "name": "DSS56",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS65",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS63",
+     "az": 196,
+     "el": 28,
+     "up": [
+      {
+       "sc": "New Horizons",
+       "rate": 0,
+       "band": "X",
+       "power": 18
+      }
+     ],
+     "down": [
+      {
+       "sc": "New Horizons",
+       "rate": 0,
+       "band": "X",
+       "power": -170
+      },
+      {
+       "sc": "New Horizons",
+       "rate": 631.2,
+       "band": "X",
+       "power": -150
+      }
+     ],
+     "targets": [
+      {
+       "code": "NHPC",
+       "name": "New Horizons",
+       "km": 10000000000,
+       "rtlt": 67000
+      }
+     ]
+    },
+    {
      "name": "DSS54",
-     "az": 110,
-     "el": 70,
+     "az": 195,
+     "el": 22,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "LRO",
+       "name": "Lunar Reconnaissance Orbiter",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS53",
+     "az": 195,
+     "el": 23,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "KPLO",
+       "name": "Korea Pathfinder Lunar Orbiter",
+       "km": 405000,
+       "rtlt": 2.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdscc",
+   "name": "Canberra, Australia",
+   "dishes": [
+    {
+     "name": "DSS35",
+     "az": 346,
+     "el": 22,
      "up": [
       {
        "sc": "Roman Space Telescope",
        "rate": 0,
        "band": "S",
-       "power": 0.4
+       "power": 0.2
       }
      ],
      "down": [
@@ -134,28 +218,20 @@
        "code": "RST",
        "name": "Roman Space Telescope",
        "km": 1180000,
-       "rtlt": 7.85
+       "rtlt": 7.89
       }
      ]
     },
     {
-     "name": "DSS53",
-     "az": 90,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS56",
-     "az": 141,
-     "el": 55,
+     "name": "DSS34",
+     "az": 337,
+     "el": 41,
      "up": [
       {
        "sc": "James Webb Space Telescope",
        "rate": 0,
-       "band": "X",
-       "power": 0.1
+       "band": "S",
+       "power": 5
       }
      ],
      "down": [
@@ -182,57 +258,19 @@
      ]
     },
     {
-     "name": "DSS63",
-     "az": 80,
-     "el": 9,
+     "name": "DSS43",
+     "az": 54,
+     "el": 21,
      "up": [],
      "down": [],
      "targets": [
       {
-       "code": "JNO",
-       "name": "Juno",
-       "km": 729000000,
-       "rtlt": 4860
+       "code": "GBRA",
+       "name": "Ground Based Radio Astronomy",
+       "km": null,
+       "rtlt": null
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "cdscc",
-   "name": "Canberra, Australia",
-   "dishes": [
-    {
-     "name": "DSS34",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS43",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS36",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS35",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
     }
    ]
   }
