@@ -2,6 +2,90 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-16611",
+   "arxiv": "2612.16611",
+   "t": "Off by a mile? Identifying lensed gravitational waves from binary black holes in supermassive black hole disks by redshift mismatch",
+   "by": "Laura Uronen, Justin Janquart and Otto Hannuksela",
+   "date": "2026-12-10",
+   "added": "2026-12-12",
+   "cat": "astro-ph.HE",
+   "status": "2 figures, 5 pages",
+   "url": "https://arxiv.org/abs/2612.16611",
+   "one": "We show that for a gravitational wave event localised to the centre of their host galaxies, we can identify binaries formed in supermassive black hole disks using the relativistic and gravitational redshift caused by proximity to the central black hole.",
+   "q": "Localisation of lensed gravitational waves with multi-messenger lens reconstruction can identify binary black holes formed at the centres of their host galaxies. Thus for lensed binary black holes localised to galactic centres, the luminosity distance information of a gravitational-wave event can determine the formation channel of binaries formed in migration traps up to r ~O(100)R_S independently of population synthesis models.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-lensing",
+    "gravitational-wave",
+    "redshift"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-16390",
+   "arxiv": "2612.16390",
+   "t": "Gravitational-Wave Signatures of Cosmic Strings Falling into Black Holes",
+   "by": "Ishan Swamy and Deobrat Singh",
+   "date": "2026-12-10",
+   "added": "2026-12-12",
+   "cat": "hep-th",
+   "status": "",
+   "url": "https://arxiv.org/abs/2612.16390",
+   "one": "We demonstrate that strings falling into stellar mass black holes can produce signals within the sensitivity range of current detectors, with signal-to-noise ratio exceeding 8 for certain representative black holes.",
+   "q": "Cosmic strings --- hypothetical one-dimensional topological defects formed in the early universe --- are yet to be observed, with multiple detection methods such as particle radiation, gravitational waves and lensing being proposed. For motion confined to the equatorial plane, we find that the cross polarization vanishes, while the plus polarization carries a characteristic dependence on the string tension and the black hole mass and distance.",
+   "how": "Here we present a novel framework to search for cosmic strings by modelling them as perturbations within non-rotating black hole spacetime, focusing on their imprint on the resulting gravitational wave emission.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-lensing",
+    "gravitational-wave"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-16062",
+   "arxiv": "2612.16062",
+   "t": "PhD Thesis: Primordial black holes and stars in ultra-faint dwarf galaxies",
+   "by": "Nicolas Esser",
+   "date": "2026-12-10",
+   "added": "2026-12-12",
+   "cat": "astro-ph.GA",
+   "status": "PhD thesis, defended on June 19, 2026, at the Université libre de Bruxelles. This thesis reflects the state of the field at the time of writing; please consult more recent literature where appropriate",
+   "url": "https://arxiv.org/abs/2612.16062",
+   "one": "We find that, above ~10²¹ g, black holes either accrete their host star well within the age of the Universe or produce observable luminosity; lighter ones need a treatment of energy diffusion and convection, left for future work.",
+   "q": "The nature of dark matter (DM) remains a major open question. Primordial black holes (PBHs) are an intriguing candidate: although excluded as the entirety of the DM over most mass ranges, they could still account for all of it in the asteroid-mass window, from ~10¹⁷ to ~10²³ g.",
+   "how": "We develop a new approach to constrain PBHs in this window, based on their capture by main-sequence stars and the resulting stellar destruction.",
+   "found": [
+    [
+     "From the abstract",
+     "Comparing Hubble Space Telescope color-magnitude diagrams of three such galaxies with models including this effect, we find no such signature and exclude PBHs of ~10¹⁹ g from making up more than ~78% of the DM at 3σ."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "dark-matter",
+    "main-sequence"
+   ],
+   "links": [
+    "canon:rubin-ford-1970"
+   ]
+  },
+  {
    "id": "2612-16048",
    "arxiv": "2612.16048",
    "t": "Characterization of the anisotropic dust activity of interstellar comet 3I/ATLAS",
