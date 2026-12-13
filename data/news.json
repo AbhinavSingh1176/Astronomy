@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T04:35:03.399Z",
+ "fetched": "2026-12-13T21:49:10.680Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,62 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "0af38d83549e",
+   "t": "What’s Happening in Space Policy December 13-19, 2026",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-13T17:08:30.000Z",
+   "sum": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "4965e00c215b",
+   "t": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+   "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+   "site": "NASA",
+   "date": "2026-12-13T16:59:26.000Z",
+   "sum": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "e29e3585e70f",
+   "t": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-13T13:23:52.000Z",
+   "sum": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "949789f541de",
+   "t": "Could a Spacecraft Surf Its Own Gravitational Waves?",
+   "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
+   "site": "Universe Today",
+   "date": "2026-12-13T13:23:41.000Z",
+   "sum": "The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That’s the case for rocket fuel, xenon, or even light itself in the case of a “photon rocket” that pushes itself by shining a laser beam as its engine. But there’s another potential method a really advanced civilization could use to push a spacecraft forward that doesn’t require carrying any propellant or…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "f932f359ab0f",
+   "t": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+   "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-13T12:59:40.000Z",
+   "sum": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
   {
    "id": "4b197bc6803b",
    "t": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
@@ -210,146 +266,6 @@
    "site": "NASA",
    "date": "2026-12-11T17:03:11.000Z",
    "sum": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "7fa4b0340397",
-   "t": "Airplane Parts and Function",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-   "site": "NASA",
-   "date": "2026-12-11T17:02:03.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "0105148a60f0",
-   "t": "Fuselage",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-   "site": "NASA",
-   "date": "2026-12-11T17:01:46.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "4921b025a7c5",
-   "t": "Winglets",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-   "site": "NASA",
-   "date": "2026-12-11T17:01:11.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift. Induced drag […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "ba4b027195f9",
-   "t": "Ailerons",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/",
-   "site": "NASA",
-   "date": "2026-12-11T17:00:31.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Ailerons Ailerons can be used to generate a rolling motion for an aircraft. Ailerons are small hinged sections on the outboard portion of a wing. Ailerons usually work in opposition: as the right aileron is deflected upward, the left is deflected downward, and vice versa. This slide shows what happens when the pilot […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "7a440001b977",
-   "t": "What is Weight?",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-weight/",
-   "site": "NASA",
-   "date": "2026-12-11T16:59:22.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS What is Weight? Weight Weight is the force generated by the gravitational attraction of the earth on the airplane. We are more familiar with weight than with the other forces acting on an airplane, because each of us have our own weight which we can measure every morning on the bathroom scale. We know when one […]",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "f6ae0c65258a",
-   "t": "What is Lift?",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift/",
-   "site": "NASA",
-   "date": "2026-12-11T16:59:08.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS What is Lift? Lift is the force that directly opposes the weight of an airplane and holds the airplane in the air. Lift is generated by every part of the airplane, but most of the lift on a normal airliner is generated by the wings. Lift is a mechanical aerodynamic force produced by the motion of the airplane through […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "9c8076d5d33b",
-   "t": "What is Drag?",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-drag/",
-   "site": "NASA",
-   "date": "2026-12-11T16:58:52.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Drag Drag is the aerodynamic force that opposes an aircraft’s motion through the air. Drag is generated by every part of the airplane (even the engines!). How is drag generated? Drag is a mechanical force. It is generated by the interaction and contact of a solid body with a fluid (liquid or gas). It is not generated […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "f6d16334fa73",
-   "t": "What is Thrust",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-thrust/",
-   "site": "NASA",
-   "date": "2026-12-11T16:58:36.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Thrust Thrust is the force which moves an aircraft through the air. Thrust is used to overcome the drag of an airplane, and to overcome the weight of a rocket. Thrust is generated by the engines of the aircraft through some kind of propulsion system. Thrust is a mechanical force, so […]",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "ac599eecad67",
-   "t": "Lift to Drag Ratio",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-to-drag-ratio/",
-   "site": "NASA",
-   "date": "2026-12-11T16:58:19.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Lift to Drag Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. Forces are vector quantities having both a magnitude and a direction. The motion of the aircraft through the air depends on the relative magnitude and direction of the various forces. The weight of an airplane is determined […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "a1fb5b4f5ded",
-   "t": "Trimmed Aircraft",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/",
-   "site": "NASA",
-   "date": "2026-12-11T16:57:12.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Trimmed Aircraft Lift As described on the forces slide, the aircraft lift is the sum of the lift of all of the parts of the airplane and acts through the aircraft center of pressure. Each part of the aircraft has its own lift component and its own center of pressure. The major part of the lift comes from […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "e11064a8441e",
-   "t": "Momentum Effects",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/momentum-effects/",
-   "site": "NASA",
-   "date": "2026-12-11T16:56:57.000Z",
-   "sum": "Momentum Effects Lift Lift is created by deflecting a flow of air, and drag is generated on a body in a wide variety of ways. From Newton’s second law of motion, the aerodynamic force F on the body is directly related to the change in momentum of the fluid with time t. The fluid momentum is equal to the mass m times the velocity V of the fluid. \\[\\LARGE F […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "31768c689575",
-   "t": "Thrust Equation",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-equation/",
-   "site": "NASA",
-   "date": "2026-12-11T16:56:12.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Thrust Equation Thrust Thrust is the force which moves an aircraft through the air. Thrust is used to overcome the drag of an airplane, and to overcome the weight of a rocket. Thrust is generated by the engines of the aircraft through some kind of propulsion system. How is Thrust Generated? Thrust is a mechanical force which is generated through […]",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "aba639efbaed",
-   "t": "Determining Aircraft Weight",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/determining-aircraft-weight/",
-   "site": "NASA",
-   "date": "2026-12-11T16:55:56.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Determining Aircraft Weight Weight Weight is the force generated by the gravitational attraction of the earth on the airplane. Each part of the aircraft has a unique weight and mass, and for some problems it is important to know the distribution. But for total aircraft maneuvering, we only need to be concerned with the total weight […]",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "ee90ac3d9a7f",
-   "t": "Aircraft Center of Gravity",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-center-of-gravity/",
-   "site": "NASA",
-   "date": "2026-12-11T16:55:29.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Center of Gravity Aerodynamic Control Surfaces An airplane in flight can be maneuvered by the pilot using the aerodynamic control surfaces; the elevator, rudder, or ailerons. As the control surfaces change the amount of force that each surface generates, the aircraft rotates about a point called the center of gravity. The center of gravity is the average location of the…",
    "desk": "missions",
    "who": []
   },
@@ -684,6 +600,156 @@
    "who": []
   },
   {
+   "id": "fde40d751dcd",
+   "t": "Power Turbines",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/power-turbines/",
+   "site": "NASA",
+   "date": "2026-12-11T16:19:09.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Power Turbines Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All gas turbine engines have a power turbine located downstream of the burner […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "18e826122522",
+   "t": "Gas Turbine Schematic and Station Numbers",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gas-turbine-schematic/",
+   "site": "NASA",
+   "date": "2026-12-11T16:18:32.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Gas Turbine Schematic and Station Numbers Schematics Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. Jet engines come in a variety of shapes and sizes but all jet engines have certain parts in common. Jet engines are complicated pieces of machinery with many moving parts. To help […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "2523e02edacd",
+   "t": "Engine Thrust – Summary",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-thrust-summary/",
+   "site": "NASA",
+   "date": "2026-12-11T16:18:07.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Engine Thrust – Summary The specific thrust form of the general thrust equation is given by: \\[\\Large F_s = \\frac{F}{m_0} = (1 + f)v_e – v_0\\] where \\(F_s\\) is the specific thrust, \\(F\\) is the net thrust, \\(m_0\\) is the air flow rate through the engine, \\(f\\) is the fuel-air ratio, \\(v_e\\) is the nozzle exit velocity, and \\(v_0\\) is the free stream velocity. Meanwhile, the equation…",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "6fd2d89a82b1",
+   "t": "Pressure Variation – EPR",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/pressure-variation-epr/",
+   "site": "NASA",
+   "date": "2026-12-11T16:17:46.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Pressure Variation – EPR Overview Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and most simple type of gas turbine is the turbojet. On Figure 1, we show how the flow pressure varies through a typical turbojet engine. The pressure is color-coded with blue […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "33395df822f1",
+   "t": "Temperature Variation – ETR",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/temperature-variation-etr/",
+   "site": "NASA",
+   "date": "2026-12-11T16:17:30.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Temperature Variation – ETR Overview Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and most simple type of gas turbine is the turbojet. On Figure 1, we show how the flow temperature varies through a typical turbojet engine. The temperature is color-coded, with blue […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "8fe684387989",
+   "t": "Compressor-Turbine Matching",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/compressor-turbine-matching/",
+   "site": "NASA",
+   "date": "2026-12-11T16:16:53.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Compressor-Turbine Matching Overview Most modern passenger and military aircraft are powered by gas turbine engines, also called jet engines. The first and most simple type of gas turbine is the turbojet. In the turbojet engine, large amounts of the surrounding air are brought into the engine through the inlet. The air pressure and temperature are increased by the compressor, which […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "a3f591a54681",
+   "t": "Specific Thrust",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-thrust/",
+   "site": "NASA",
+   "date": "2026-12-11T16:16:36.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Specific Thrust Thrust is the force which moves an aircraft through the air. Thrust is generated by the engines of the airplane through the reaction of accelerating a mass of gas. The gas is accelerated to the the rear and the engine and aircraft are accelerated in the opposite direction. To […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "c7dcf8c184b4",
+   "t": "Range Games Interactive Simulator",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-games-interactive/",
+   "site": "NASA",
+   "date": "2026-12-11T16:07:42.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Range Games Interactive Simulator Screen The program screen is divided into four main parts: General Instructions OPTIONS: Aircraft Type, Problem Type, Answer Type, Program Mode, Units Intermediate Calculations For some problems, you may have to perform several intermediate calculations to get the final answer. Use a calculator if necessary. If the Easy problem […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "0483b0d56224",
+   "t": "Excess Thrust (Thrust – Drag)",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/excess-thrust/",
+   "site": "NASA",
+   "date": "2026-12-11T16:07:26.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Excess Thrust (Thrust-Drag) Propulsion System The propulsion system of an aircraft must perform two important roles: Vector Quantities Thrust T and drag D are forces and are vector quantities which have a magnitude and a direction associated with them. The thrust minus the drag of the aircraft is called the excess thrust and is also a vector quantity. Considering Newton’s second […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "250b7635a6c5",
+   "t": "Vectored Thrust",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust/",
+   "site": "NASA",
+   "date": "2026-12-11T16:07:07.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Vectored Thrust Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft. For an aircraft in cruise, the four forces are balanced, and the aircraft moves at a constant velocity […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "b063b35205fa",
+   "t": "Thrust-to-Weight Ratio",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio/",
+   "site": "NASA",
+   "date": "2026-12-11T16:06:53.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Thrust to Weight Ratio Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. Forces are vector quantities having both a magnitude and a direction. The motion of the aircraft through the air depends on the relative magnitude and direction of the various forces. The weight of an airplane is determined by the size and […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "6db5de433fbb",
+   "t": "Forces in a Climb",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/",
+   "site": "NASA",
+   "date": "2026-12-11T16:06:33.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Forces in a Climb Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft. For an aircraft in cruise, the four forces are balanced, and the aircraft moves at a […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "3b113b89fdd6",
+   "t": "Airplane Cruise – Balanced Forces",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise/",
+   "site": "NASA",
+   "date": "2026-12-11T16:06:17.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Cruise – Balanced Forces Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. A force is a vector quantity which means that it has both a magnitude (size) and a direction associated with it. If the size and direction of the forces acting on an […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "cff1f5e44d98",
+   "t": "Range-Constant Velocity",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity/",
+   "site": "NASA",
+   "date": "2026-12-11T16:05:45.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Range-Constant Velocity Speed As discussed on the airplane cruise slide, an airplane can maintain a constant speed and level flight, in which the lift is equal to the weight, and the thrust is equal to the drag. Since there is no net external force on the aircraft, the aircraft maintains a constant airspeed as described […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "cbc1012ac17b",
+   "t": "Maximum Flight Time",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time/",
+   "site": "NASA",
+   "date": "2026-12-11T16:05:27.000Z",
+   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Maximum Flight Time Aircraft Range An airplane can cruise at a constant speed and level flight in which the lift is equal to the weight, and the thrust is equal to the drag. Since there is no net external force on the aircraft, the aircraft maintains a constant airspeed, as described by Newton’s first law of […]",
+   "desk": "other",
+   "who": []
+  },
+  {
    "id": "acad16d4a3b0",
    "t": "Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet",
    "url": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet",
@@ -868,74 +934,6 @@
    "date": "2026-12-09T20:55:21.000Z",
    "sum": "NASA Administrator Jared Isaacman and Italian Space Agency (ASI) Special Commissioner/Ambassador Mario Cospito have signed an agreement on Dec. 8th, 2026, to build and launch the Multi-Purpose Habitation module to the lunar surface.",
    "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "68a544435ee8",
-   "t": "Rogue Moons: The Next Frontier of Habitability?",
-   "url": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
-   "site": "Universe Today",
-   "date": "2026-12-09T16:18:29.000Z",
-   "sum": "The Milky Way could host billions of free-floating or rogue planets. They're ejected by planet-planet scattering early in a solar system's life. Researchers have shown that some of them can hold onto their moons when ejected. New research shows how some of these moons could have liquid oceans under ice, like some of our Solar System's ocean moons. These oceans could persist and remain heated for billions of years.…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "052502723a2b",
-   "t": "Shenzhou-23 Crew Returns Safely to Earth",
-   "url": "https://www.universetoday.com/articles/shenzhou-23-crew-returns-safely-to-earth",
-   "site": "Universe Today",
-   "date": "2026-12-08T22:47:57.000Z",
-   "sum": "The Shenzhou-23 return capsule, carrying Chinese astronauts Zhang Zhiyuan and Li Jiaying and Pakistani astronaut Muhammad Zeeshan Ali, reentered Earth's atmosphere on Nov. 30th, 2026. Medical personnel confirmed that the three astronauts were in good physical condition.",
-   "desk": "missions",
-   "who": [
-    "CNSA"
-   ]
-  },
-  {
-   "id": "2809c9587568",
-   "t": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
-   "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
-   "site": "Universe Today",
-   "date": "2026-12-08T21:24:49.000Z",
-   "sum": "A team of Chinese researchers has developed a mathematical model to estimate the age and degradation rate of lunar impact craters, providing scientists with a new tool for studying the Moon's evolution.",
-   "desk": "other",
-   "who": [
-    "CNSA"
-   ]
-  },
-  {
-   "id": "49136cdf34e9",
-   "t": "China’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa",
-   "url": "https://skyandtelescope.org/astronomy-news/chinas-tianwen-2-delivers-insights-into-craggy-near-earth-rock-kamooalewa/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-08T18:05:38.000Z",
-   "sum": "Images and video after the spacecraft’s first sampling attempt have given us the first close-up view after decade of observing the tiny spinning rock from afar. The post China’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": [
-    "CNSA"
-   ]
-  },
-  {
-   "id": "e7cbc4cc7459",
-   "t": "First images from Roman space telescope unveiled",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
-   "site": "ESA",
-   "date": "2026-12-08T08:00:00.000Z",
-   "sum": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "7b60cdeb124f",
-   "t": "NASA Unveils Roman Space Telescope's First-Light Images",
-   "url": "https://skyandtelescope.org/astronomy-news/nasa-unveils-roman-space-telescopes-first-images/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-07T22:05:13.000Z",
-   "sum": "The team behind the Nancy Grace Roman Space Telescope has released a set of stunning images — and they are mere morsels compared to what this mission will ultimately serve up. The post NASA Unveils Roman Space Telescope's First-Light Images appeared first on Sky & Telescope.",
-   "desk": "missions",
    "who": [
     "NASA"
    ]

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T04:35:02.247Z",
+ "fetched": "2026-12-13T21:49:09.708Z",
  "source": "arXiv API (export.arxiv.org)",
  "papers": [
   {
@@ -2307,6 +2307,40 @@
    "doi": ""
   },
   {
+   "id": "2612.15664",
+   "t": "A cold gas pocket enriched by early massive stars in the outskirts of a massive halo",
+   "by": [
+    "Siwei Zou",
+    "Louise Welsh",
+    "Pasquier Noterdaeme",
+    "Dylan Nelson",
+    "Patrick Petitjean",
+    "Manuel Aravena",
+    "Zhi-Yu Zhang",
+    "Valentina D'Odorico",
+    "Naoki Yoshida",
+    "Françoise Combes",
+    "Xiaohui Fan",
+    "Zheng Cai",
+    "Roberto Assef",
+    "Cédric Ledoux",
+    "Sebastián López",
+    "Pierre Cox",
+    "Claude-André Faucher-Giguère",
+    "Rodrigo Herrera-Camus",
+    "Yunjing Wu",
+    "Linhua Jiang",
+    "Toru Misawa",
+    "Kseniia Telikova"
+   ],
+   "date": "2026-12-09",
+   "cat": "astro-ph.GA",
+   "abs": "Theory predicts that cold gas in galaxy outskirts can host metal-poor massive-star formation and preserve its chemical signatures, but direct observations remain scarce. We identify cold gas traced by neutral carbon at $z=1.5441$ toward quasar J1341+1852, when the Universe was about four billion years old. The absorber has $\\log N_{\\rm HI}=18.24\\pm0.06$ and the lowest measured neutral-hydrogen and metal column densities in a sample of 66 neutral-carbon systems. The sample was selected from 41,696 SDSS quasar spectra. ALMA detects a gas-rich galaxy with a stellar mass of approximately $2\\times10^{11}\\,M_\\odot$ at a projected separation of 156 kpc. Gas models favor dense gas below 100~K, predict molecular hydrogen, and require additional warmer ionized material to account for the higher ions. High-resolution Magellan/MIKE spectroscopy gives integrated silicon-to-oxygen and carbon-to-oxygen ratios approximately three and two times solar, respectively, at an oxygen abundance below one-quarter solar. The silicon enhancement persists in the central component and under the tested dust-depletion prescriptions. Solar relative abundances fail to reproduce the tested cold-phase silicon and aluminum diagnostics. Comparisons with stellar yields and stochastic enrichment models are consistent with enrichment by a few massive stars, potentially including core-collapse supernovae and hypernovae from metal-free progenitors. None of one million TNG50-1/SALSA mock sightlines reproduces the complete absorber. This system identifies very cold, potentially molecular halo gas as a candidate reservoir of massive-star enrichment signatures well after reionization and provides a benchmark for modelling small-scale circumgalactic structure.",
+   "comment": "17 pages, 6 figures, 1 table in the main text, submitted",
+   "jref": "",
+   "doi": ""
+  },
+  {
    "id": "2612.15663",
    "t": "The MOND research program: A white paper on status and prospects",
    "by": [
@@ -2375,40 +2409,6 @@
    "cat": "astro-ph.IM",
    "abs": "MOND (Modified Newtonian Dynamics, or Milgromian Dynamics) posits that the mass discrepancies observed in galaxies and systems of galaxies are driven by new physics at low accelerations, below a new constant $a_0\\simeq10^{-10}$ m s$^{-2}$, which appears in astronomical data with various different roles. The new physics may be modified gravity, modified inertia, or hybrid models where dark matter particles acquire MOND-like properties. MOND made a number of surprising, successful, a-priori predictions, such as the tight relations between the visible mass distribution and the observed dynamics of the diverse galaxy population at $z \\simeq 0$, as well as the fast and early formation of galaxies and galaxy clusters at high $z$. This white paper reviews the successes, challenges, and prospects of the MOND research program. We discuss empirical tests of MOND across all relevant astrophysical systems, from small (Solar System, binary stars, globular clusters) through intermediate (galaxies, galaxy groups, galaxy clusters) to large (cosmology and the cosmic web) scales. We also discuss the theoretical progress in building relativistic MOND theories, some of which are able to reproduce the power spectrum of the cosmic microwave background and the linear matter power spectrum in cosmology. Finally, we discuss progress and prospects in performing N-body and hydrodynamical simulations in MOND. The MOND research program has been remarkably fruitful to date, and provides ample opportunity for future development.",
    "comment": "346 pages, 58 figures, 10 tables",
-   "jref": "",
-   "doi": ""
-  },
-  {
-   "id": "2612.15664",
-   "t": "A cold gas pocket enriched by early massive stars in the outskirts of a massive halo",
-   "by": [
-    "Siwei Zou",
-    "Louise Welsh",
-    "Pasquier Noterdaeme",
-    "Dylan Nelson",
-    "Patrick Petitjean",
-    "Manuel Aravena",
-    "Zhi-Yu Zhang",
-    "Valentina D'Odorico",
-    "Naoki Yoshida",
-    "Françoise Combes",
-    "Xiaohui Fan",
-    "Zheng Cai",
-    "Roberto Assef",
-    "Cédric Ledoux",
-    "Sebastián López",
-    "Pierre Cox",
-    "Claude-André Faucher-Giguère",
-    "Rodrigo Herrera-Camus",
-    "Yunjing Wu",
-    "Linhua Jiang",
-    "Toru Misawa",
-    "Kseniia Telikova"
-   ],
-   "date": "2026-12-09",
-   "cat": "astro-ph.GA",
-   "abs": "Theory predicts that cold gas in galaxy outskirts can host metal-poor massive-star formation and preserve its chemical signatures, but direct observations remain scarce. We identify cold gas traced by neutral carbon at $z=1.5441$ toward quasar J1341+1852, when the Universe was about four billion years old. The absorber has $\\log N_{\\rm HI}=18.24\\pm0.06$ and the lowest measured neutral-hydrogen and metal column densities in a sample of 66 neutral-carbon systems. The sample was selected from 41,696 SDSS quasar spectra. ALMA detects a gas-rich galaxy with a stellar mass of approximately $2\\times10^{11}\\,M_\\odot$ at a projected separation of 156 kpc. Gas models favor dense gas below 100~K, predict molecular hydrogen, and require additional warmer ionized material to account for the higher ions. High-resolution Magellan/MIKE spectroscopy gives integrated silicon-to-oxygen and carbon-to-oxygen ratios approximately three and two times solar, respectively, at an oxygen abundance below one-quarter solar. The silicon enhancement persists in the central component and under the tested dust-depletion prescriptions. Solar relative abundances fail to reproduce the tested cold-phase silicon and aluminum diagnostics. Comparisons with stellar yields and stochastic enrichment models are consistent with enrichment by a few massive stars, potentially including core-collapse supernovae and hypernovae from metal-free progenitors. None of one million TNG50-1/SALSA mock sightlines reproduces the complete absorber. This system identifies very cold, potentially molecular halo gas as a candidate reservoir of massive-star enrichment signatures well after reionization and provides a benchmark for modelling small-scale circumgalactic structure.",
-   "comment": "17 pages, 6 figures, 1 table in the main text, submitted",
    "jref": "",
    "doi": ""
   },

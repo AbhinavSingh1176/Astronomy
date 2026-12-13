@@ -1,40 +1,16 @@
 {
- "fetched": "2026-12-13T04:35:05.613Z",
+ "fetched": "2026-12-13T21:49:11.229Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
-   "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-   "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-13T12:15:00.000Z",
-   "win": [
-    "2026-12-13T12:15:00.000Z",
-    "2026-12-13T14:35:00.000Z"
-   ],
-   "prec": "Hour",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "NZ",
-   "rocket": "Electron",
-   "mission": "BlackSky Gen-3 6",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "Note: Payload and customer identities are uncertain. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "pad": "Unknown Pad",
-   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "fail": null,
-   "url": null
-  },
-  {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
    "name": "Falcon 9 Block 5 | USSF-321",
-   "net": "2026-12-14T00:11:00.000Z",
+   "net": "2026-12-14T02:10:58.000Z",
    "win": [
     "2026-12-14T00:11:00.000Z",
     "2026-12-14T04:11:00.000Z"
    ],
-   "prec": "Minute",
+   "prec": "Second",
    "status": "Go",
    "statusName": "Go for Launch",
    "provider": "SpaceX",
@@ -75,26 +51,26 @@
    "url": null
   },
   {
-   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "name": "Electron | Blizzard",
-   "net": "2026-12-14T17:30:00.000Z",
+   "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+   "name": "Electron | BlackSky Gen-3 6",
+   "net": "2026-12-14T12:00:00.000Z",
    "win": [
-    "2026-12-14T17:30:00.000Z",
-    "2026-12-14T23:15:00.000Z"
+    "2026-12-14T11:45:00.000Z",
+    "2026-12-14T14:35:00.000Z"
    ],
-   "prec": "Hour",
+   "prec": "Minute",
    "status": "Go",
    "statusName": "Go for Launch",
    "provider": "Rocket Lab",
    "ptype": "Commercial",
-   "country": "US",
+   "country": "NZ",
    "rocket": "Electron",
-   "mission": "Blizzard",
-   "mtype": "Government/Top Secret",
-   "orbit": "Suborbital",
-   "desc": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-   "loc": "Wallops Flight Facility, Virginia, USA",
+   "mission": "BlackSky Gen-3 6",
+   "mtype": "Earth Science",
+   "orbit": "Low Earth Orbit",
+   "desc": "Note: Payload and customer identities are uncertain. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "pad": "Unknown Pad",
+   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null
   },
@@ -119,6 +95,30 @@
    "desc": "Details TBD.",
    "pad": "Yellow Sea (launch location 6)",
    "loc": "Haiyang Oriental Spaceport",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+   "name": "Electron | Blizzard",
+   "net": "2026-12-15T17:30:00.000Z",
+   "win": [
+    "2026-12-15T17:30:00.000Z",
+    "2026-12-15T23:15:00.000Z"
+   ],
+   "prec": "Hour",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "Rocket Lab",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Electron",
+   "mission": "Blizzard",
+   "mtype": "Government/Top Secret",
+   "orbit": "Suborbital",
+   "desc": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+   "loc": "Wallops Flight Facility, Virginia, USA",
    "fail": null,
    "url": null
   },
