@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12T09:42:19.895Z",
+ "fetched": "2026-12-13T04:35:03.399Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,26 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "4b197bc6803b",
+   "t": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
+   "url": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
+   "site": "Universe Today",
+   "date": "2026-12-13T02:46:37.000Z",
+   "sum": "The role of artificial intelligence (AI) in astronomy and planetary science has drastically increased in the last few years, including for data analysis, spacecraft and telescope automation, image resolution, and exoplanet discovery. While the scientific community continues to hone and improve AI’s role in their respective disciplines, AI nonetheless has become a valuable tool in improving our understanding of our…",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "d84de6f59e1a",
+   "t": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+   "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+   "site": "Universe Today",
+   "date": "2026-12-12T22:33:34.000Z",
+   "sum": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "0bc5b8133e01",
    "t": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
@@ -884,28 +904,6 @@
    "desk": "other",
    "who": [
     "CNSA"
-   ]
-  },
-  {
-   "id": "f5573b1cbbae",
-   "t": "Massive Galaxy Groups Stifle the Flow of Star-forming Gas to Their Nearby, Isolated Neighbours",
-   "url": "https://www.universetoday.com/articles/massive-galaxy-groups-stifle-the-flow-of-star-forming-gas-to-their-nearby-isolated-neighbours",
-   "site": "Universe Today",
-   "date": "2026-12-08T21:13:35.000Z",
-   "sum": "New research shows that isolated galaxies are in a tough spot and doomed to stifled star formation. The flow of cold, star-forming gas is siphoned away from them by galaxies in the center of nearby groups. These groups have massive dark matter halos, and the much smaller halos around the isolated galaxies simply can't compete with their gravitational pull.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "750dfeed36a4",
-   "t": "How Chemistry Learns, Competes, and Passes Ideas On",
-   "url": "https://www.universetoday.com/articles/how-chemistry-learns-competes-and-passes-ideas-on",
-   "site": "Universe Today",
-   "date": "2026-12-08T18:47:51.000Z",
-   "sum": "Even before cells evolved, early chemical systems on Earth had a basic test to pass – keeping a beneficial chemical reaction going from one “generation” to the next without losing out to the chaos happening around them or being hijacked by other molecules. That simple question forms the foundation of a new framework about life and intelligence from Slava Turyshev, a scientist at NASA’s Jet Propulsion Laboratory. Dr.…",
-   "desk": "other",
-   "who": [
-    "NASA"
    ]
   },
   {

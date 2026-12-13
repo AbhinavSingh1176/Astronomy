@@ -1,19 +1,11 @@
 {
- "fetched": "2026-12-12T09:42:16.233Z",
+ "fetched": "2026-12-13T04:35:02.632Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
    "id": "gdscc",
    "name": "Goldstone, California",
    "dishes": [
-    {
-     "name": "DSS25",
-     "az": 61,
-     "el": 78,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
     {
      "name": "DSS14",
      "az": 0,
@@ -23,53 +15,52 @@
      "targets": []
     },
     {
-     "name": "DSS23",
-     "az": 106,
+     "name": "DSS24",
+     "az": 108,
      "el": 40,
      "up": [
       {
-       "sc": "Mars Reconnaissance Orbiter",
+       "sc": "James Webb Space Telescope",
        "rate": 0,
-       "band": "X",
-       "power": 5
+       "band": "S",
+       "power": 4.9
       }
      ],
      "down": [
       {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 3000000,
-       "band": "X",
+       "sc": "James Webb Space Telescope",
+       "rate": 0,
+       "band": "S",
        "power": -120
+      },
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 28000000,
+       "band": "K",
+       "power": -91
       }
      ],
      "targets": [
       {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": 161000000,
-       "rtlt": 1080
+       "code": "JWST",
+       "name": "James Webb Space Telescope",
+       "km": 1700000,
+       "rtlt": 11.3
       }
      ]
     },
     {
-     "name": "DSS26",
-     "az": 105,
-     "el": 40,
-     "up": [
-      {
-       "sc": "Mars 2020 (Perseverance)",
-       "rate": 0,
-       "band": "S",
-       "power": 18
-      }
-     ],
+     "name": "DSS23",
+     "az": 242,
+     "el": 33,
+     "up": [],
      "down": [],
      "targets": [
       {
-       "code": "M20",
-       "name": "Mars 2020 (Perseverance)",
-       "km": 161000000,
-       "rtlt": 1080
+       "code": "MMS4",
+       "name": "MMS 4",
+       "km": 163000,
+       "rtlt": 1.08
       }
      ]
     }
@@ -80,12 +71,48 @@
    "name": "Madrid, Spain",
    "dishes": [
     {
-     "name": "DSS53",
-     "az": 306,
-     "el": 18,
+     "name": "DSS63",
+     "az": 129,
+     "el": 88,
      "up": [],
      "down": [],
-     "targets": []
+     "targets": [
+      {
+       "code": "PSYC",
+       "name": "Psyche",
+       "km": 213000000,
+       "rtlt": 1420
+      }
+     ]
+    },
+    {
+     "name": "DSS54",
+     "az": 254,
+     "el": 66,
+     "up": [
+      {
+       "sc": "Europa Clipper",
+       "rate": 0,
+       "band": "X",
+       "power": 18
+      }
+     ],
+     "down": [
+      {
+       "sc": "Europa Clipper",
+       "rate": 119000,
+       "band": "X",
+       "power": -130
+      }
+     ],
+     "targets": [
+      {
+       "code": "EURC",
+       "name": "Europa Clipper",
+       "km": 9380000,
+       "rtlt": 62.6
+      }
+     ]
     },
     {
      "name": "DSS55",
@@ -96,74 +123,63 @@
      "targets": []
     },
     {
-     "name": "DSS65",
-     "az": 262,
-     "el": 28,
+     "name": "DSS53",
+     "az": 173,
+     "el": 63,
      "up": [
       {
-       "sc": "Trace Gas Orbiter",
+       "sc": "Juno",
        "rate": 0,
-       "band": "X",
-       "power": 10
+       "band": "S",
+       "power": 18
       }
      ],
-     "down": [],
+     "down": [
+      {
+       "sc": "Juno",
+       "rate": 40000,
+       "band": "X",
+       "power": -130
+      }
+     ],
      "targets": [
       {
-       "code": "TGO",
-       "name": "Trace Gas Orbiter",
-       "km": 161000000,
-       "rtlt": 1080
+       "code": "JNO",
+       "name": "Juno",
+       "km": 724000000,
+       "rtlt": 4830
       }
      ]
     },
     {
-     "name": "DSS63",
-     "az": 121,
-     "el": 47,
+     "name": "DSS65",
+     "az": 156,
+     "el": 59,
      "up": [],
      "down": [
       {
-       "sc": "Voyager 1",
-       "rate": 40,
+       "sc": "Mars Reconnaissance Orbiter",
+       "rate": 3000000,
        "band": "X",
-       "power": -160
+       "power": -120
+      },
+      {
+       "sc": "Mars Express",
+       "rate": 262200,
+       "band": "X",
+       "power": -120
       }
      ],
      "targets": [
       {
-       "code": "VGR1",
-       "name": "Voyager 1",
-       "km": 25900000000,
-       "rtlt": 173000
-      }
-     ]
-    },
-    {
-     "name": "DSS56",
-     "az": 137,
-     "el": 17,
-     "up": [],
-     "down": [],
-     "targets": [
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": 160000000,
+       "rtlt": 1070
+      },
       {
-       "code": "ACE",
-       "name": "Advanced Composition Explorer",
-       "km": 1540000,
-       "rtlt": 10.3
-      }
-     ]
-    },
-    {
-     "name": "DSS54",
-     "az": 90,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "IMAP",
-       "name": "IMAP",
+       "code": "MEX",
+       "name": "Mars Express",
        "km": null,
        "rtlt": null
       }
@@ -177,30 +193,10 @@
    "dishes": [
     {
      "name": "DSS36",
-     "az": 258,
-     "el": 23,
-     "up": [
-      {
-       "sc": "Lunar Reconnaissance Orbiter",
-       "rate": 0,
-       "band": "X",
-       "power": 0.1
-      }
-     ],
-     "down": [
-      {
-       "sc": "Lunar Reconnaissance Orbiter",
-       "rate": 146400,
-       "band": "S",
-       "power": -110
-      },
-      {
-       "sc": "Lunar Reconnaissance Orbiter",
-       "rate": 28590000,
-       "band": "K",
-       "power": -89
-      }
-     ],
+     "az": 31,
+     "el": 72,
+     "up": [],
+     "down": [],
      "targets": [
       {
        "code": "LRO",
@@ -212,20 +208,13 @@
     },
     {
      "name": "DSS43",
-     "az": 255,
-     "el": 15,
-     "up": [
-      {
-       "sc": "New Horizons",
-       "rate": 0,
-       "band": "X",
-       "power": 19
-      }
-     ],
+     "az": 328,
+     "el": 73,
+     "up": [],
      "down": [
       {
        "sc": "New Horizons",
-       "rate": 375.7,
+       "rate": 793.6,
        "band": "X",
        "power": -150
       },
@@ -233,7 +222,7 @@
        "sc": "New Horizons",
        "rate": 0,
        "band": "X",
-       "power": -160
+       "power": -170
       }
      ],
      "targets": [
@@ -247,59 +236,38 @@
     },
     {
      "name": "DSS35",
-     "az": 258,
-     "el": 23,
-     "up": [
-      {
-       "sc": "Korea Pathfinder Lunar Orbiter",
-       "rate": 0,
-       "band": "S",
-       "power": 0.2
-      }
-     ],
+     "az": 273,
+     "el": 44,
+     "up": [],
      "down": [
       {
-       "sc": "Korea Pathfinder Lunar Orbiter",
-       "rate": 8192,
-       "band": "S",
-       "power": -100
+       "sc": "BepiColombo",
+       "rate": 104900,
+       "band": "X",
+       "power": -130
       }
      ],
      "targets": [
       {
-       "code": "KPLO",
-       "name": "Korea Pathfinder Lunar Orbiter",
-       "km": 403000,
-       "rtlt": 2.69
+       "code": "BEPI",
+       "name": "BepiColombo",
+       "km": 206000000,
+       "rtlt": 1380
       }
      ]
     },
     {
      "name": "DSS34",
-     "az": 257,
-     "el": 22,
-     "up": [
-      {
-       "sc": "THEMIS B",
-       "rate": 0,
-       "band": "S",
-       "power": 0.2
-      }
-     ],
-     "down": [
-      {
-       "sc": "THEMIS B",
-       "rate": 131100,
-       "band": "S",
-       "power": -120
-      }
-     ],
+     "az": 15,
+     "el": 90,
+     "up": [],
+     "down": [],
      "targets": [
       {
-       "code": "THB",
-       "name": "THEMIS B",
-       "km": null,
-       "rtlt": null
+       "code": "SOHO",
+       "name": "SOHO",
+       "km": 1360000,
+       "rtlt": 9.1
       }
      ]
     }

@@ -120,6 +120,104 @@
    ]
   },
   {
+   "id": "2612-15678",
+   "arxiv": "2612.15678",
+   "t": "Chaos at cosmic dawn: Constraining mass- and redshift-dependent stochasticity with high-redshift UV luminosity functions",
+   "by": "Emily Bregou, Michael Boylan-Kolchin and Julian B. Muñoz",
+   "date": "2026-12-09",
+   "added": "2026-12-13",
+   "cat": "astro-ph.GA",
+   "status": "",
+   "url": "https://arxiv.org/abs/2612.15678",
+   "one": "We find that increasing stochasticity at z ≳ 8 explains the data without evolving star formation efficiency or modifying dust properties.",
+   "q": "The James Webb Space Telescope (JWST) has found an overabundance of bright galaxies at redshifts z>10 compared to pre-launch predictions. One plausible solution is increased stochasticity in early galaxy formation: common, low-mass galaxies can temporarily be much brighter than their time-averaged luminosity through episodes of high star formation.",
+   "how": "We develop an analytic model to investigate the mass and redshift dependencies of stochasticity, parameterized as σ_UV, required to explain the galaxy UV luminosity function (UVLF) for z=4-12.5.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "When extending our models to earlier times, we find that σ_UV must be smaller than 1.6 mag so as not to overpredict the UVLF at z ~16, indicating a possible ceiling on variability."
+    ],
+    [
+     "From the abstract (2)",
+     "We also demonstrate how measurements of the bright end of the UVLF at 6 ≲ z ≲ 9, within the reach of Roman, can break degeneracies related to star formation in the most massive halos."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "redshift",
+    "reionisation"
+   ],
+   "links": [
+    "obj:jwst",
+    "obj:milky-way",
+    "canon:carniani-2024"
+   ]
+  },
+  {
+   "id": "2612-15148",
+   "arxiv": "2612.15148",
+   "t": "A paucity of low-mass black holes in Gaia DR4 binaries",
+   "by": "Qing-Cang Shui, Xiao-Tian Xu, Thomas A. Baycroft and 2 others",
+   "date": "2026-12-09",
+   "added": "2026-12-13",
+   "cat": "astro-ph.SR",
+   "status": "25 pages, 7 figures",
+   "url": "https://arxiv.org/abs/2612.15148",
+   "one": "We conclude that either stellar evolution only produces black holes above ~5 solar masses, or lowerer-mass black holes are produced but receive strong natal kicks that unbind them from binaries.",
+   "q": "How massive stars form black holes at the end of their lives remains an open question in stellar astrophysics. Measuring the mass function of black holes can provide important insights into this issue.",
+   "how": "Here we use astrometric and spectroscopic orbits from the Gaia Data Release 4 to trace the mass spectrum of candidate compact companions around main-sequence primaries.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "A preliminary mass gap between neutron stars and black holes, from 2.5 to 5 solar masses, has emerged from X-ray binary studies, while gravitational-wave observations reveal one object that might populate this gap."
+    ],
+    [
+     "From the abstract (2)",
+     "Our vetted sample of 1,899 binaries, which encompass the high-confidence Gaia black holes reported by Gaia Collaboration, exhibit a clear and empty gap from ~2.3 to ~6.4 solar masses."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "main-sequence",
+    "spectrum"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
+   "id": "2612-14157",
+   "arxiv": "2612.14157",
+   "t": "Constraining the Transition from Neutron Star to Black Hole Formation",
+   "by": "Andrea Ceja, Anarya Ray and Vicky Kalogera",
+   "date": "2026-12-09",
+   "added": "2026-12-13",
+   "cat": "astro-ph.HE",
+   "status": "",
+   "url": "https://arxiv.org/abs/2612.14157",
+   "one": "We demonstrate how the drop in the merger rate density from the NS peak to the BH plateau in the measured GW mass spectrum can be used to place a quantitative upper limit on the first transition mass between progenitors…",
+   "q": "Features of the remnant population inferred from gravitational-wave (GW) observations inform our understanding of the formation mechanisms of black holes (BHs) and neutron stars (NSs) in binary mergers. In particular, the shape of the mass spectrum in the transition region between the heaviest NS and the lightest BH is sensitive to the underlying supernova explosion mechanism and the uncertain transition of their stellar progenitors.",
+   "how": "Theoretical models predict the remnant mass distribution using different supernova explosion mechanisms; reconstructing features in the remnant--progenitor relationship can constrain these mechanisms. In this work, we present a new approach to analyzing the GW mass spectrum and show how we can empirically constrain the critical progenitor mass below which remnants are predominantly NSs.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-wave",
+    "neutron-star",
+    "spectrum"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
    "id": "2612-15674",
    "arxiv": "2612.15674",
    "t": "Emulating Disk Ejecta from Black Hole - Neutron Star Mergers",

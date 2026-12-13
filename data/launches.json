@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12T09:42:17.310Z",
+ "fetched": "2026-12-13T04:35:05.613Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -483,30 +483,6 @@
    "url": null
   },
   {
-   "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-   "name": "Themis Demonstrator | T1H-1",
-   "net": "2026-12-31T00:00:00.000Z",
-   "win": [
-    "2026-12-31T00:00:00.000Z",
-    "2026-12-31T00:00:00.000Z"
-   ],
-   "prec": "Quarter 4",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "European Space Agency",
-   "ptype": "Multinational",
-   "country": "SE",
-   "rocket": "Themis Demonstrator",
-   "mission": "T1H-1",
-   "mtype": "Test Flight",
-   "orbit": "Suborbital",
-   "desc": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
-   "pad": "Launch Complex 3B",
-   "loc": "Esrange Space Center",
-   "fail": null,
-   "url": null
-  },
-  {
    "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
    "name": "Electron | iQPS Launch 11",
    "net": "2026-12-31T00:00:00.000Z",
@@ -961,6 +937,30 @@
    "loc": "Cape Canaveral SFS, FL, USA",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "5276b922-e440-466b-9b19-5851a2d67e75",
+   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
+   "net": "2027-01-31T00:00:00.000Z",
+   "win": [
+    "2027-01-31T00:00:00.000Z",
+    "2027-01-31T00:00:00.000Z"
+   ],
+   "prec": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "SDA Tranche 2 Transport Layer F",
+   "mtype": "Government/Top Secret",
+   "orbit": "Polar Orbit",
+   "desc": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
+   "pad": "Space Launch Complex 4E",
+   "loc": "Vandenberg SFB, CA, USA",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
@@ -991,12 +991,12 @@
   {
    "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
    "name": "Angara 1.2 | Kosmos (Unknown Payload)",
-   "net": "2026-12-11T13:30:00.000Z",
+   "net": "2026-12-11T10:50:00.000Z",
    "win": [
     "2026-12-11T06:00:00.000Z",
     "2026-12-11T21:00:00.000Z"
    ],
-   "prec": "Hour",
+   "prec": "Minute",
    "status": "Success",
    "statusName": "Launch Successful",
    "provider": "Russian Space Forces",
