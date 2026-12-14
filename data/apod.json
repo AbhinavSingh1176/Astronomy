@@ -1,7 +1,19 @@
 {
- "fetched": "2026-12-13T21:49:09.771Z",
+ "fetched": "2026-12-14T14:21:40.457Z",
  "source": "NASA Astronomy Picture of the Day (science.nasa.gov/apod)",
  "days": [
+  {
+   "date": "2026-12-14",
+   "title": "Wings of the Seagull Nebula",
+   "text": "This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula. Dubbed Sh2-296, these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full Moon. They are colored red from the glow of hydrogen gas. These wings were likely caused by an older and now fading shockwave driven by supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: Thor's Helmet. Tomorrow's picture: Open Space",
+   "media": "image",
+   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+   "thumb": null,
+   "credit": "Yaguang Wan",
+   "by": "Yaguang Wan",
+   "page": "https://science.nasa.gov/apod/"
+  },
   {
    "date": "2026-12-13",
    "title": "Geminid Meteors over MAGIC Telescopes",
@@ -157,17 +169,6 @@
    "credit": null,
    "by": "NASA, ESA, CSA, STScI, JWST; Processing: A. Pagan (STScI)",
    "page": "https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/"
-  },
-  {
-   "date": "2026-11-15",
-   "title": "Leonid Meteors Through Orion",
-   "text": "The 2022 Leonid meteor shower over the South China Sea, seen from Hainan, China. Meteor streaks caught over several hours were combined with an earlier image of the foreground, and seem to cross Orion, with Mars near the top of the frame. The Leonids peak every mid-November.",
-   "media": "image",
-   "url": null,
-   "hd": null,
-   "thumb": null,
-   "credit": "Luo Hongyang",
-   "page": "https://science.nasa.gov/apod/"
   }
  ]
 }

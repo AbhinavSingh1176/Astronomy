@@ -2,6 +2,114 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-18671",
+   "arxiv": "2612.18671",
+   "t": "Are Gaia Dormant Black Holes Really Dormant?",
+   "by": "Tatsuya Matsumoto and Ataru Tanikawa",
+   "date": "2026-12-11",
+   "added": "2026-12-14",
+   "cat": "astro-ph.HE",
+   "status": "8 pages, 3 figures, 2 tables, will be submitted to PASJ, comments welcome!!!",
+   "url": "https://arxiv.org/abs/2612.18671",
+   "one": "We find that stellar wind accretion dominates in most systems, although the resulting emission is generally too faint to be detected.",
+   "q": "The Gaia Collaboration has recently reported the discovery of 23 new black hole (BH) binaries through astrometric observations. Owing to their large orbital separations, these BHs lack the substantial mass accretion seen in X-ray binaries and are thus considered ``dormant.'' Nevertheless, accretion from the ambient interstellar medium (ISM) or stellar winds from their companions may power faint electromagnetic emission.",
+   "how": "Using the positions and velocities measured by Gaia, we estimate the mass accretion rates onto these BHs and predict their X-ray and radio fluxes.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "For Gaia BH10, our predicted X-ray flux falls short of that of its candidate X-ray counterpart by about six orders of magnitude."
+    ],
+    [
+     "From the abstract (2)",
+     "In contrast, Gaia BH15 may produce detectable emission powered by accretion of the strong stellar wind from its giant companion."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "accretion-disc",
+    "black-hole"
+   ],
+   "links": [
+    "canon:gaia-2016"
+   ]
+  },
+  {
+   "id": "2612-18884",
+   "arxiv": "2612.18884",
+   "t": "The QUBRICS Collection of the most luminous quasars at 2.5<z ≤ 5",
+   "by": "S. Cristiani, K. Boutsia, G. Calderone and 12 others",
+   "date": "2026-12-11",
+   "added": "2026-12-14",
+   "cat": "astro-ph.CO",
+   "status": "Accepted for publication in A&A. 18 pages, 6 figures, 6 tables. Table A.1 is available at the CDS",
+   "url": "https://arxiv.org/abs/2612.18884",
+   "one": "The QUBRICS Collection provides a reference sample of rare, luminous quasars at 2.5<z ≤ 5.0.",
+   "q": "The most luminous quasars provide constraints on supermassive black hole growth and the evolution of the quasar luminosity function. Their study requires large-area samples with well-characterized completeness and multiwavelength information.",
+   "how": "We present the QUBRICS Collection of luminous quasars at $2.5 30$ deg. Absolute magnitudes were derived using survey-dependent passbands, and lensed systems were corrected for macro-magnification.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The bright-end luminosity function was fitted directly to the unbinned (M₁₄₅₀,z) distribution with an inhomogeneous Poisson likelihood."
+    ],
+    [
+     "From the abstract (2)",
+     "Radio properties combine RACS-mid and VLASS measurements; X-ray properties were derived from eRASS:3 detections and upper limits with censored statistics."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-lensing",
+    "magnitude",
+    "quasar"
+   ],
+   "links": [
+    "canon:schmidt-1963"
+   ]
+  },
+  {
+   "id": "2612-17543",
+   "arxiv": "2612.17543",
+   "t": "Large-scale metal enrichment by reionization-era dwarf galaxies in the VESTRAL simulation",
+   "by": "Akanksha Kapahtia, Dylan Nelson, Annalisa Pillepich and 5 others",
+   "date": "2026-12-10",
+   "added": "2026-12-14",
+   "cat": "astro-ph.GA",
+   "status": "To be submitted to MNRAS. (14 pages, 12 Figures) Part of a series presenting first results from the VESTRAL Simulation. Comments are welcome",
+   "url": "https://arxiv.org/abs/2612.17543",
+   "one": "Our results suggest that supernova explosions in early low-mass galaxies are effective at enriching significant volumes of their near-field IGM.",
+   "q": "Feedback-driven galactic outflows from early galaxies are thought to enrich the intergalactic medium (IGM) at high redshift. We study the spatial extent and efficiency of metal enrichment by low-mass reionization-era galaxies on large scales, i.e. significantly beyond their own dark matter haloes.",
+   "how": "We use the new VESTRAL simulations, which explicitly model the multiphase interstellar medium, as well as individual stars and their supernova explosions down to z=5.5.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Within just a few tens of Myr after their first stars form, galaxies with stellar masses 10^5.5-8 M☉ at z=5.5 enrich the IGM gas to metallicities of 10⁻³-10⁻² Z☉ (or even larger), out to 5×R_200c (up to 100 kpc at z=5.5)."
+    ],
+    [
+     "From the abstract (2)",
+     "Potentially observable amounts of O, C, Fe, Mg and Si extend to 5 ×R_200c, with solar-normalized abundances reaching as high as 1 per cent, i.e. [O/H] ~-2."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "dark-matter",
+    "redshift",
+    "reionisation",
+    "supernova"
+   ],
+   "links": [
+    "obj:milky-way",
+    "obj:first-stars",
+    "canon:rubin-ford-1970"
+   ]
+  },
+  {
    "id": "2612-16611",
    "arxiv": "2612.16611",
    "t": "Off by a mile? Identifying lensed gravitational waves from binary black holes in supermassive black hole disks by redshift mismatch",

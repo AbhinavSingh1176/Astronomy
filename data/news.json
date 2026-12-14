@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T21:49:10.680Z",
+ "fetched": "2026-12-14T14:21:41.169Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,84 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "74b6d1800b94",
+   "t": "How did a secret dust help blindly test BepiColombo’s instruments?",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
+   "site": "ESA",
+   "date": "2026-12-14T14:00:00.000Z",
+   "sum": "From the ESA Blogs.",
+   "desk": "missions",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "929a60ed0525",
+   "t": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
+   "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
+   "site": "European Spaceflight",
+   "date": "2026-12-14T11:57:58.000Z",
+   "sum": "The Italian Space Agency (ASI) and NASA have formalised an agreement that will see Italy develop a lunar habitat for the US space agency’s planned base on the surface of the Moon. Signed on 8 December at the Italian Embassy in Washington, the agreement formalises a Statement of Intent signed in March, just days after […] The post Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat appeared first on…",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "908ba1bc4bc6",
+   "t": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
+   "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
+   "site": "European Spaceflight",
+   "date": "2026-12-14T06:00:26.000Z",
+   "sum": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite communications constellation. Speaking during a 10 December webinar, European Commission IRIS2 Critical Interfaces Manager Helmut Spitzl explained that the Commission intended to rely exclusively on Arianespace to deploy the constellation. […] The post…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "15b37a160d4d",
+   "t": "Record Heat in California’s Coastal Waters",
+   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "site": "NASA",
+   "date": "2026-12-14T05:01:00.000Z",
+   "sum": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "a0b2253f2a6d",
+   "t": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+   "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-14T03:15:41.000Z",
+   "sum": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "fdf9c8817644",
+   "t": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-14T01:15:02.000Z",
+   "sum": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "96fb61643435",
+   "t": "A New Framework to Probe Short-Lived Phase of Binary Stars",
+   "url": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
+   "site": "Universe Today",
+   "date": "2026-12-13T19:44:00.000Z",
+   "sum": "Researchers used star cluster ages as an independent clock to reconstruct the evolution of post-common envelope binaries. They applied this method to a binary in the Alessi 12 star cluster. The resulting framework can be used to study common envelope evolution across larger populations of binary star systems.",
+   "desk": "missions",
+   "who": []
+  },
   {
    "id": "0af38d83549e",
    "t": "What’s Happening in Space Policy December 13-19, 2026",
@@ -250,506 +328,6 @@
    "who": []
   },
   {
-   "id": "d6cdd79b7c82",
-   "t": "Aircraft Motion – Newton’s first law",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-   "site": "NASA",
-   "date": "2026-12-11T17:03:30.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "c2535ec05fef",
-   "t": "Aircraft Translations",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-   "site": "NASA",
-   "date": "2026-12-11T17:03:11.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "742e0efee3a7",
-   "t": "Factors That Affect Lift",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/factors-that-affect-lift/",
-   "site": "NASA",
-   "date": "2026-12-11T16:49:36.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Factors That Affect Lift Lift All that is necessary to create lift is to turn a flow of air. An aerodynamic, curved airfoil will turn a flow. But so will a simple flat plate, if it is inclined to the flow. The fuselage of an airplane will also generate lift if it is inclined to […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "937aad742977",
-   "t": "Downwash Effects on Lift",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/",
-   "site": "NASA",
-   "date": "2026-12-11T16:48:46.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Downwash Effects on Lift Aerodynamic Lift There are many factors which influence the amount of aerodynamic lift which a body generates. Lift depends on the shape, size, inclination, and flow conditions of the air passing the object. For a three dimensional wing, there is an additional effect on lift, called downwash, which will be discussed on this page. Air Pressure For a […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "70f20cf6503a",
-   "t": "Factors that Affect Drag",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/factors-that-affect-drag/",
-   "site": "NASA",
-   "date": "2026-12-11T16:47:52.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Factors that Affect Drag Aerodynamic Force When a solid body is moved through a fluid (gas or liquid), the fluid resists the motion. The object is subjected to an aerodynamic force in a direction opposed to the motion which we call drag. As with aircraft lift, there are many factors that affect drag. We can group these […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "8171b9f06d8d",
-   "t": "Size Effects on Drag",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/size-effects-on-drag/",
-   "site": "NASA",
-   "date": "2026-12-11T16:47:19.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Size Effects on Drag Drag The amount of drag generated by an object depends on the size of the object. Drag is an aerodynamic force and therefore depends on the pressure variation of the air around the body as it moves through the air. The total aerodynamic force is equal to the pressure times the surface area around the […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "a50d348d4560",
-   "t": "Inclination Effects on Drag",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inclination-effects-on-drag/",
-   "site": "NASA",
-   "date": "2026-12-11T16:47:01.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Inclination Effects on Drag Angle of Attack As a wing moves through the air, the airfoil is inclined to the flight direction at an angle. The angle between the chord line and the flight direction is called the angle of attack and has a large effect on the drag generated by the wing. Boundary Layer The magnitude […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "96e42483e36f",
-   "t": "Induced Drag Coefficient",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/induced-drag-coefficient/",
-   "site": "NASA",
-   "date": "2026-12-11T16:46:36.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Induced Drag Coefficient Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three-dimensional wing, there is an additional component of […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "829266a77919",
-   "t": "Gliders",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gliders/",
-   "site": "NASA",
-   "date": "2026-12-11T16:46:00.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS What is a glider? A glider is a special kind of aircraft that has no engine. There are many different types of gliders. Paper airplanes are the simplest gliders to build and fly. Balsa wood or Styrofoam toy gliders are an inexpensive vehicle for students to have fun while learning the […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "30c4666e24f1",
-   "t": "Paper Airplane Plans",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/paper-airplane-plans/",
-   "site": "NASA",
-   "date": "2026-12-11T16:45:41.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Paper Airplane Plans Glider A glider is a special kind of aircraft that has no engine. In flight, a glider has three forces acting on it as compared to the four forces that act on a powered aircraft. Both types of aircraft are subjected to the forces of lift, drag, and weight. The powered aircraft has an engine that generates thrust, while the […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "d870e62fdcfe",
-   "t": "Fun with Gliders",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fun-with-gliders/",
-   "site": "NASA",
-   "date": "2026-12-11T16:45:24.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Glider A glider is a special kind of aircraft that has no engine. In flight, a glider has three forces acting on it as compared to the four forces that act on a powered aircraft. Both types of aircraft are subjected to the forces of lift, drag, and weight. The powered aircraft has an engine that generates thrust, while the glider has no […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "3341955d9b3d",
-   "t": "Space Shuttle as a Glider",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/space-shuttle-as-a-glider/",
-   "site": "NASA",
-   "date": "2026-12-11T16:45:07.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Space Shuttle as a Glider Glider A glider is a special kind of aircraft that has no engine. In flight, a glider has three forces acting on it as compared to the four forces that act on a powered aircraft. Both types of aircraft are subjected to the forces of lift, drag, and weight. The powered aircraft has an engine that generates thrust, […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "dd5c5e7fcd23",
-   "t": "Equal Transit Theory Interactive",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/",
-   "site": "NASA",
-   "date": "2026-12-11T16:39:35.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Equal Transit Theory Interactive There are many theories of how lift is generated. Unfortunately, many of the theories found in encyclopedias, on web sites, and even in some textbooks are incorrect, causing unnecessary confusion for students. Incorrect Airfoil Theory The theory described on this slide is one of the most widely circulated, incorrect explanations. […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "f9cc6bdc2300",
-   "t": "Conformal Mapping",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conformal-mapping/",
-   "site": "NASA",
-   "date": "2026-12-11T16:38:45.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Conformal Mapping Conformal mapping is a mathematical technique used to convert (or map) one mathematical problem and solution into another. It involves the study of complex variables. Complex variables are combinations of real and imaginary numbers, which is taught in secondary schools. The use of complex variables to perform a conformal mapping is taught in college. Under […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "2a02af82c6a3",
-   "t": "Elementary Airfoil Interactive",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/elementary-airfoil-interactive/",
-   "site": "NASA",
-   "date": "2026-12-11T16:38:26.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Elementary Airfoil Interactive Lift and Drag With this simulator you can investigate how an airplane wing produces lift and drag. You can change the values of different factors that determine lift and drag by using the colored buttons located below the picture of the wing. The value of the lift and drag are presented by […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "805738e2a0e6",
-   "t": "Effect of Size on Lift",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effect-of-size-on-lift/",
-   "site": "NASA",
-   "date": "2026-12-11T16:38:07.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Effect of Size on Lift Lift The amount of lift generated by an object depends on the size of the object. Lift is an aerodynamic force and therefore depends on the pressure variation of the air around the body as it moves through the air. The total aerodynamic force is equal to the pressure times the surface […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "ae172a650725",
-   "t": "Skipping Stone Theory Interactive",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/skipping-stone-theory/",
-   "site": "NASA",
-   "date": "2026-12-11T16:37:30.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Skipping Stone Theory Interactive Incorrect Theories of Lift There are many theories of how lift is generated. Unfortunately, many of the theories found in encyclopedias, on web sites, and even in some textbooks are incorrect, causing unnecessary confusion for students. Reaction Force of an Airfoil The theory described on this slide is often seen […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "91aedf4ad177",
-   "t": "Hit Kiosk Interactive Simulator",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-kiosk-interactive-simulator/",
-   "site": "NASA",
-   "date": "2026-12-11T16:36:59.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Hit Kiosk Interactive Simulator Aerodynamic Forces With this software you can investigate how a baseball flies through the air by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the drag of an aircraft wing. The flight trajectory is determined by the initial velocity and the relative size of […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "11f167a72147",
-   "t": "Pitch Interactive",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/pitch-interactive/",
-   "site": "NASA",
-   "date": "2026-12-11T16:36:13.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Pitch Interactive Horizontal Stabilizer At the rear of the fuselage of most aircraft one finds a horizontal stabilizer and an elevator. The stabilizer is a fixed wing section whose job is to provide stability for the aircraft, to keep it flying straight. The horizontal stabilizer prevents up-and-down, or pitching, motion of the aircraft nose. The elevator is […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "90c7574248eb",
-   "t": "Effects of Shape on Lift Interactive",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-shape-on-lift/",
-   "site": "NASA",
-   "date": "2026-12-11T16:35:46.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Effects of Shape on Lift Interactive Shape The amount of lift generated by an object depends on how much the flow is turned, which depends on the shape of the object. In general, the lift is a very complex function of the shape. Aerodynamicists model the shape effect by a lift coefficient which is normally […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "e4ed51c9f1bf",
-   "t": "Spoilers Interactive",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spoilers-interactive/",
-   "site": "NASA",
-   "date": "2026-12-11T16:35:24.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Spoilers Interactive Spoilers are small, hinged plates on the top portion of wings. Spoilers can be used to slow an aircraft, or to make an aircraft descend, if they are deployed on both wings. Spoilers can also be used to generate a rolling motion for an aircraft, if they are deployed on only one […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "aff18e6b3b47",
-   "t": "Stabilator Interactive Simulator",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/stabilator-simulator/",
-   "site": "NASA",
-   "date": "2026-12-11T16:34:54.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Stabilator Interactive Simulator Stabilator At the rear of the fuselage of most aircraft one finds a horizontal stabilizer and an elevator to provide stability and control of the up-and-down, or pitching, motion of the aircraft nose. On many fighter planes, in order to meet their high maneuvering requirements, the stabilizer and elevator are combined into one large moving […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "051b3cf81d37",
-   "t": "Jet Engine Interactive Simulator",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/jet-engine-interactive/",
-   "site": "NASA",
-   "date": "2026-12-11T16:29:29.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Jet Engine Interactive Simulator With this simulation you can investigate how a jet (or turbine) engine produces thrust by interactively changing the values of different engine parameters. General Instructions This program is designed to be interactive, so you have to work with the program. There are several different types of widgets that you use […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "c6a5c7628f1c",
-   "t": "Wind Tunnel Wing Test Interactive",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-wing-test-interactive/",
-   "site": "NASA",
-   "date": "2026-12-11T16:27:33.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Wing Test Interactive With this simulation you can investigate the design of a wind tunnel model by changing the geometry of a representative wing model. General Instructions This program is designed to be interactive, so you have to work with the program. There are a variety of choices which […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "b6a1261c827d",
-   "t": "Propeller Propulsion",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-propulsion/",
-   "site": "NASA",
-   "date": "2026-12-11T16:24:53.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Propeller Propulsion Figure 1 showcases the use of propellers on the P-51 Mustang, a World War II-era fighter-bomber that gained a reputation as an incredibly effective aircraft in combat. An internal combustion engine powers the propeller that moves the Mustang through the air, although later aircraft would use jet engines to […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "3b1238add2ab",
-   "t": "General Thrust Equation",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gen-thrust-equation/",
-   "site": "NASA",
-   "date": "2026-12-11T16:24:02.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS General Thrust Equation How is Thrust Generated? Thrust is a mechanical force which is generated through the reaction of accelerating a mass of gas, as explained by Newton’s third law of motion. A gas or working fluid is accelerated to the rear and the engine and rocket are accelerated in the opposite direction. To accelerate the gas, we need […]",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "225858a2fe53",
-   "t": "Turbofan Thrust",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-thrust/",
-   "site": "NASA",
-   "date": "2026-12-11T16:23:25.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Turbofan Thrust A turbofan engine is the most modern variation of the basic gas turbine engine. As with other gas turbines, there is a core engine, whose parts and operation are discussed on a separate page. In the turbofan engine, the core engine is surrounded by a fan in the front […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "d0b0056262f3",
-   "t": "Turboprop Thrust",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turboprop-thrust/",
-   "site": "NASA",
-   "date": "2026-12-11T16:23:10.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Turboprop Thrust There are two main parts to a turboprop propulsion system, the core engine and the propeller. The core is very similar to a basic turbojet having a compressor, burner, and turbine. However, at the exit of the main turbine the hot exhaust gas is passed through an additional turbine, […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "b0d52b68cd5e",
-   "t": "Types of Gas Turbines",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-gas-turbines/",
-   "site": "NASA",
-   "date": "2026-12-11T16:21:42.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Types of Gas Turbines To move an airplane through the air, we have to use some kind of propulsion system to generate thrust. The most widely used form of propulsion system for modern aircraft is the gas turbine engine. Turbine engines come in a variety of forms. Engine Types This page […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "7ef62ca30188",
-   "t": "Turbojet Engine",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbojet-engine/",
-   "site": "NASA",
-   "date": "2026-12-11T16:21:27.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Turbojet Engine Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and simplest type of gas turbine is the turbojet. How does a turbojet work? Engine Parts On this page we show a computer animation of a turbojet engine. The […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "4c4b6bd2e6f8",
-   "t": "Afterburning Turbojet Engine",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/afterburning-turbojet-engine/",
-   "site": "NASA",
-   "date": "2026-12-11T16:21:12.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Afterburning Turbojet Engine To move an airplane through the air, thrust is generated by some kind of propulsion system. Most modern fighter aircraft employ an afterburner on either a low bypass turbofan or a turbojet. On this page we will discuss some of the fundamentals of an afterburning turbojet. Engine Parts […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "2c481f1024c6",
-   "t": "Turbofan Engine",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-engine/",
-   "site": "NASA",
-   "date": "2026-12-11T16:20:55.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Turbofan Engine To move an airplane through the air, thrust is generated by some kind of propulsion system. Most modern airliners use turbofan engines because of their high thrust and good fuel efficiency. On this page, we will discuss some of the fundamentals of turbofan engines. Engine Parts A turbofan engine […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "4a073f48b666",
-   "t": "Compressors",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/compressors/",
-   "site": "NASA",
-   "date": "2026-12-11T16:20:08.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Compressors Most modern passenger and military aircraft are powered by gas turbine engines, also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All turbine engines have a compressor to increase the pressure of the incoming air before it […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "e7a8f8ac6e84",
-   "t": "Axial Compressors",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/axial-compressors/",
-   "site": "NASA",
-   "date": "2026-12-11T16:19:51.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Axial Compressors There are two main types of compressors used in modern jet engines; axial compressors, which are discussed on this page, and centrifugal compressors which are discussed on another page. In the axial compressor, the air flows parallel to the axis of rotation. The compressor is composed of several rows […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "65cd25d88bef",
-   "t": "Centrifugal Compressors",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/centrifugal-compressors/",
-   "site": "NASA",
-   "date": "2026-12-11T16:19:34.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Centrifugal Compressors Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of jet engines, but all jet engines have some parts in common. All jet engines have a compressor to increase the pressure of the incoming air […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "fde40d751dcd",
-   "t": "Power Turbines",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/power-turbines/",
-   "site": "NASA",
-   "date": "2026-12-11T16:19:09.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Power Turbines Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All gas turbine engines have a power turbine located downstream of the burner […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "18e826122522",
-   "t": "Gas Turbine Schematic and Station Numbers",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gas-turbine-schematic/",
-   "site": "NASA",
-   "date": "2026-12-11T16:18:32.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Gas Turbine Schematic and Station Numbers Schematics Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. Jet engines come in a variety of shapes and sizes but all jet engines have certain parts in common. Jet engines are complicated pieces of machinery with many moving parts. To help […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "2523e02edacd",
-   "t": "Engine Thrust – Summary",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-thrust-summary/",
-   "site": "NASA",
-   "date": "2026-12-11T16:18:07.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Engine Thrust – Summary The specific thrust form of the general thrust equation is given by: \\[\\Large F_s = \\frac{F}{m_0} = (1 + f)v_e – v_0\\] where \\(F_s\\) is the specific thrust, \\(F\\) is the net thrust, \\(m_0\\) is the air flow rate through the engine, \\(f\\) is the fuel-air ratio, \\(v_e\\) is the nozzle exit velocity, and \\(v_0\\) is the free stream velocity. Meanwhile, the equation…",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "6fd2d89a82b1",
-   "t": "Pressure Variation – EPR",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/pressure-variation-epr/",
-   "site": "NASA",
-   "date": "2026-12-11T16:17:46.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Pressure Variation – EPR Overview Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and most simple type of gas turbine is the turbojet. On Figure 1, we show how the flow pressure varies through a typical turbojet engine. The pressure is color-coded with blue […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "33395df822f1",
-   "t": "Temperature Variation – ETR",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/temperature-variation-etr/",
-   "site": "NASA",
-   "date": "2026-12-11T16:17:30.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Temperature Variation – ETR Overview Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and most simple type of gas turbine is the turbojet. On Figure 1, we show how the flow temperature varies through a typical turbojet engine. The temperature is color-coded, with blue […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "8fe684387989",
-   "t": "Compressor-Turbine Matching",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/compressor-turbine-matching/",
-   "site": "NASA",
-   "date": "2026-12-11T16:16:53.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Compressor-Turbine Matching Overview Most modern passenger and military aircraft are powered by gas turbine engines, also called jet engines. The first and most simple type of gas turbine is the turbojet. In the turbojet engine, large amounts of the surrounding air are brought into the engine through the inlet. The air pressure and temperature are increased by the compressor, which […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "a3f591a54681",
-   "t": "Specific Thrust",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-thrust/",
-   "site": "NASA",
-   "date": "2026-12-11T16:16:36.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Specific Thrust Thrust is the force which moves an aircraft through the air. Thrust is generated by the engines of the airplane through the reaction of accelerating a mass of gas. The gas is accelerated to the the rear and the engine and aircraft are accelerated in the opposite direction. To […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "c7dcf8c184b4",
-   "t": "Range Games Interactive Simulator",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-games-interactive/",
-   "site": "NASA",
-   "date": "2026-12-11T16:07:42.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Range Games Interactive Simulator Screen The program screen is divided into four main parts: General Instructions OPTIONS: Aircraft Type, Problem Type, Answer Type, Program Mode, Units Intermediate Calculations For some problems, you may have to perform several intermediate calculations to get the final answer. Use a calculator if necessary. If the Easy problem […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "0483b0d56224",
-   "t": "Excess Thrust (Thrust – Drag)",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/excess-thrust/",
-   "site": "NASA",
-   "date": "2026-12-11T16:07:26.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Excess Thrust (Thrust-Drag) Propulsion System The propulsion system of an aircraft must perform two important roles: Vector Quantities Thrust T and drag D are forces and are vector quantities which have a magnitude and a direction associated with them. The thrust minus the drag of the aircraft is called the excess thrust and is also a vector quantity. Considering Newton’s second […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "250b7635a6c5",
-   "t": "Vectored Thrust",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust/",
-   "site": "NASA",
-   "date": "2026-12-11T16:07:07.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Vectored Thrust Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft. For an aircraft in cruise, the four forces are balanced, and the aircraft moves at a constant velocity […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "b063b35205fa",
-   "t": "Thrust-to-Weight Ratio",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio/",
-   "site": "NASA",
-   "date": "2026-12-11T16:06:53.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Thrust to Weight Ratio Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. Forces are vector quantities having both a magnitude and a direction. The motion of the aircraft through the air depends on the relative magnitude and direction of the various forces. The weight of an airplane is determined by the size and […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "6db5de433fbb",
-   "t": "Forces in a Climb",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/",
-   "site": "NASA",
-   "date": "2026-12-11T16:06:33.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Forces in a Climb Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft. For an aircraft in cruise, the four forces are balanced, and the aircraft moves at a […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "3b113b89fdd6",
-   "t": "Airplane Cruise – Balanced Forces",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise/",
-   "site": "NASA",
-   "date": "2026-12-11T16:06:17.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Cruise – Balanced Forces Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. A force is a vector quantity which means that it has both a magnitude (size) and a direction associated with it. If the size and direction of the forces acting on an […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "cff1f5e44d98",
-   "t": "Range-Constant Velocity",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity/",
-   "site": "NASA",
-   "date": "2026-12-11T16:05:45.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Range-Constant Velocity Speed As discussed on the airplane cruise slide, an airplane can maintain a constant speed and level flight, in which the lift is equal to the weight, and the thrust is equal to the drag. Since there is no net external force on the aircraft, the aircraft maintains a constant airspeed as described […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "cbc1012ac17b",
-   "t": "Maximum Flight Time",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time/",
-   "site": "NASA",
-   "date": "2026-12-11T16:05:27.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Maximum Flight Time Aircraft Range An airplane can cruise at a constant speed and level flight in which the lift is equal to the weight, and the thrust is equal to the drag. Since there is no net external force on the aircraft, the aircraft maintains a constant airspeed, as described by Newton’s first law of […]",
-   "desk": "other",
-   "who": []
-  },
-  {
    "id": "acad16d4a3b0",
    "t": "Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet",
    "url": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet",
@@ -780,6 +358,48 @@
    "who": []
   },
   {
+   "id": "492fa6716201",
+   "t": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
+   "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
+   "site": "European Spaceflight",
+   "date": "2026-12-11T06:00:47.000Z",
+   "sum": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has expressed support for Finnish satellite operator ICEYE’s interest in acquiring Avio and ruled out launching a competing bid. In a 10 December announcement, Leonardo confirmed that its […] The post Leonardo to Boost Stake in Italian Rocket Builder Avio From…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "6448501698f9",
+   "t": "Twin Cyclones, Opposite Spin",
+   "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+   "site": "NASA",
+   "date": "2026-12-11T05:00:00.000Z",
+   "sum": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
+   "desk": "other",
+   "who": [
+    "ISRO"
+   ]
+  },
+  {
+   "id": "fa137b935aaf",
+   "t": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+   "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-11T02:11:23.000Z",
+   "sum": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "f2ba9acac76d",
+   "t": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+   "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-11T01:46:57.000Z",
+   "sum": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com.",
+   "desk": "other",
+   "who": []
+  },
+  {
    "id": "df2b68ca2367",
    "t": "NASA Awards Contract for the Moon Base's Transportation System",
    "url": "https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system",
@@ -787,6 +407,18 @@
    "date": "2026-12-11T01:39:54.000Z",
    "sum": "NASA has selected a.i. solutions Inc. to provide the engineering and mission support for the Moon Base Transportation system, a crucial element for building and sustaining the proposed Moon Base.",
    "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "d7d5f8dcac24",
+   "t": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+   "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+   "site": "NASA",
+   "date": "2026-12-10T22:55:00.000Z",
+   "sum": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
+   "desk": "other",
    "who": [
     "NASA"
    ]
@@ -852,6 +484,40 @@
    "who": []
   },
   {
+   "id": "6009f4d4aef6",
+   "t": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+   "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+   "site": "NASA",
+   "date": "2026-12-10T16:30:00.000Z",
+   "sum": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "59e56bfade1e",
+   "t": "Replica Spacesuit at Embassy of Italy",
+   "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+   "site": "NASA",
+   "date": "2026-12-10T16:12:40.000Z",
+   "sum": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]",
+   "desk": "policy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "40f12e44019a",
+   "t": "Space Force targets budget and procurement rules in next phase of reforms",
+   "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+   "site": "SpaceNews",
+   "date": "2026-12-10T15:36:06.000Z",
+   "sum": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews.",
+   "desk": "policy",
+   "who": []
+  },
+  {
    "id": "04c936f62767",
    "t": "This Autonomous Hovering Robot Could Explore Lunar Lava Tubes",
    "url": "https://www.universetoday.com/articles/this-autonomous-hovering-robot-could-explore-lunar-lava-tubes",
@@ -862,16 +528,59 @@
    "who": []
   },
   {
+   "id": "252e0b2f548a",
+   "t": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
+   "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
+   "site": "European Spaceflight",
+   "date": "2026-12-10T15:25:45.000Z",
+   "sum": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the company’s three competitors. In a 10 December update to its original 27 August announcement, ESA confirmed that it had signed the contract with […] The post ESA Awards MaiaSpace Launcher Challenge…",
+   "desk": "policy",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "d033a644b84b",
+   "t": "A new test for Space Force acquisition",
+   "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+   "site": "SpaceNews",
+   "date": "2026-12-10T15:03:03.000Z",
+   "sum": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "dd260b05cd9a",
+   "t": "Two years after a near-death experience, Relativity Space is roaring back to life",
+   "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+   "site": "Arstechnica",
+   "date": "2026-12-10T15:00:00.000Z",
+   "sum": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "6ec42781c35d",
+   "t": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+   "site": "NASA",
+   "date": "2026-12-10T14:40:16.000Z",
+   "sum": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
    "id": "776e1f2f5246",
    "t": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
    "site": "ESA",
    "date": "2026-12-10T09:40:00.000Z",
-   "sum": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
+   "sum": "From the ESA Blogs.",
    "desk": "missions",
    "who": [
-    "ESA",
-    "JAXA"
+    "ESA"
    ]
   },
   {
@@ -905,6 +614,40 @@
    "who": []
   },
   {
+   "id": "36e160fea776",
+   "t": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
+   "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/",
+   "site": "European Spaceflight",
+   "date": "2026-12-10T06:00:28.000Z",
+   "sum": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed drop test. The test resulted in the loss of a full-scale model of the reusable spacecraft in October. On 9 December, ESA published a summary of the preliminary […] The post ESA to Redesign Space Rider Recovery System Following Failed Drop Test appeared…",
+   "desk": "missions",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "cdd52ea9b09a",
+   "t": "A Wet Turnaround for the Four Corners",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+   "site": "NASA",
+   "date": "2026-12-10T05:01:00.000Z",
+   "sum": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "72279897fa7d",
+   "t": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-10T02:03:43.000Z",
+   "sum": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
    "id": "8429b1cca6cb",
    "t": "Nearby Galaxies Present New Challenges for Dark Matter",
    "url": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter",
@@ -913,6 +656,18 @@
    "sum": "Galaxies appear to hold a surprise beneath their visible stars: their inner regions contain less dark matter than some of our most advanced simulations predict. A study of 136 nearby galaxies, involving the Instituto de Astrofísica de Canarias (IAC), reveals a discrepancy that grows more pronounced in more massive systems, offering new clues about how galaxies form and evolve.",
    "desk": "astronomy",
    "who": []
+  },
+  {
+   "id": "1deff04533ae",
+   "t": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+   "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+   "site": "NASA",
+   "date": "2026-12-09T23:16:19.000Z",
+   "sum": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
   },
   {
    "id": "a675b57d0398",
@@ -927,6 +682,18 @@
    ]
   },
   {
+   "id": "92b5534ef01c",
+   "t": "NASA Awards Moon Base Transportation Engineering Support Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+   "site": "NASA",
+   "date": "2026-12-09T21:58:09.000Z",
+   "sum": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
    "id": "699faa8cef91",
    "t": "NASA and Italian Space Agency Partner to Build and Launch Lunar Base Habitat",
    "url": "https://www.universetoday.com/articles/nasa-and-italian-space-agency-partner-to-build-and-launch-lunar-base-habitat",
@@ -934,6 +701,303 @@
    "date": "2026-12-09T20:55:21.000Z",
    "sum": "NASA Administrator Jared Isaacman and Italian Space Agency (ASI) Special Commissioner/Ambassador Mario Cospito have signed an agreement on Dec. 8th, 2026, to build and launch the Multi-Purpose Habitation module to the lunar surface.",
    "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "6e3051d6050f",
+   "t": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+   "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+   "site": "NASA",
+   "date": "2026-12-09T20:41:16.000Z",
+   "sum": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "0f9ae8d75f58",
+   "t": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+   "site": "Arstechnica",
+   "date": "2026-12-09T19:50:20.000Z",
+   "sum": "Has the sleeping giant of the US space industry finally awoken?",
+   "desk": "launch",
+   "who": [
+    "Blue Origin"
+   ]
+  },
+  {
+   "id": "6a96c7cbb248",
+   "t": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+   "site": "NASA",
+   "date": "2026-12-09T19:47:42.000Z",
+   "sum": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "472a7ef3b214",
+   "t": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "site": "NASA",
+   "date": "2026-12-09T19:46:11.000Z",
+   "sum": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "fdfd4874720e",
+   "t": "Texas A&M University Opens Space Institute Near NASA Johnson",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+   "site": "NASA",
+   "date": "2026-12-09T19:26:45.000Z",
+   "sum": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "1f4ff75c4ea5",
+   "t": "Senate Releases CR, NDAA, as Deadline Looms",
+   "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-09T19:24:12.000Z",
+   "sum": "Last night the Senate Appropriations Committee released its version of a Continuing Resolution (CR) to keep the government operating after the current CR expires on Friday. Later in the evening, […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "cd02d9a0d5dd",
+   "t": "A Colorful View from the International Space Station",
+   "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+   "site": "NASA",
+   "date": "2026-12-09T18:50:48.000Z",
+   "sum": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "27ea6dd945b7",
+   "t": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+   "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+   "site": "NASA",
+   "date": "2026-12-09T18:14:54.000Z",
+   "sum": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "4ef173e03d2d",
+   "t": "Finding the gaps in space situational awareness",
+   "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+   "site": "SpaceNews",
+   "date": "2026-12-09T18:01:26.000Z",
+   "sum": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "233b6ec02d40",
+   "t": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+   "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+   "site": "NASA",
+   "date": "2026-12-09T17:33:54.000Z",
+   "sum": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "521a2769466c",
+   "t": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+   "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+   "site": "NASA",
+   "date": "2026-12-09T17:30:08.000Z",
+   "sum": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "2c61191ffc64",
+   "t": "NASA’s Europa Clipper Captures Crescent Earth",
+   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
+   "site": "NASA",
+   "date": "2026-12-09T17:29:13.000Z",
+   "sum": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Earth’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system, where it […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "fbd96c7f810b",
+   "t": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
+   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+   "site": "NASA",
+   "date": "2026-12-09T17:28:00.000Z",
+   "sum": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system. This picture is composed of dozens of individual frames recorded by E-THEMIS […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "68a544435ee8",
+   "t": "Rogue Moons: The Next Frontier of Habitability?",
+   "url": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
+   "site": "Universe Today",
+   "date": "2026-12-09T16:18:29.000Z",
+   "sum": "The Milky Way could host billions of free-floating or rogue planets. They're ejected by planet-planet scattering early in a solar system's life. Researchers have shown that some of them can hold onto their moons when ejected. New research shows how some of these moons could have liquid oceans under ice, like some of our Solar System's ocean moons. These oceans could persist and remain heated for billions of years.…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "3a82ddd708ce",
+   "t": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+   "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+   "site": "NASA",
+   "date": "2026-12-09T15:37:07.000Z",
+   "sum": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "7d32a00063ac",
+   "t": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+   "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-09T14:03:21.000Z",
+   "sum": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "e9e9ac978e72",
+   "t": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+   "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+   "site": "SpaceNews",
+   "date": "2026-12-09T14:00:00.000Z",
+   "sum": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale appeared first on SpaceNews.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "a76202b31d46",
+   "t": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
+   "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
+   "site": "European Spaceflight",
+   "date": "2026-12-09T07:16:54.000Z",
+   "sum": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE confirmed that its Italian subsidiary, Iris 2, had submitted its offer document to the Italian Companies and Exchange Commission (CONSOB). The submission came on […] The post ICEYE Moves Forward with…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "594b60ff63c2",
+   "t": "Hunting for Hidden Fires in the Amazon",
+   "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+   "site": "NASA",
+   "date": "2026-12-09T05:01:00.000Z",
+   "sum": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "1e680d9cde03",
+   "t": "House and Senate Committees Release New NASA Authorization Bill",
+   "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-09T04:31:48.000Z",
+   "sum": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the Artemis program to […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "49136cdf34e9",
+   "t": "China’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa",
+   "url": "https://skyandtelescope.org/astronomy-news/chinas-tianwen-2-delivers-insights-into-craggy-near-earth-rock-kamooalewa/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-08T18:05:38.000Z",
+   "sum": "Images and video after the spacecraft’s first sampling attempt have given us the first close-up view after decade of observing the tiny spinning rock from afar. The post China’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": [
+    "CNSA"
+   ]
+  },
+  {
+   "id": "e7cbc4cc7459",
+   "t": "First images from Roman space telescope unveiled",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+   "site": "ESA",
+   "date": "2026-12-08T08:00:00.000Z",
+   "sum": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "7b60cdeb124f",
+   "t": "NASA Unveils Roman Space Telescope's First-Light Images",
+   "url": "https://skyandtelescope.org/astronomy-news/nasa-unveils-roman-space-telescopes-first-images/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-07T22:05:13.000Z",
+   "sum": "The team behind the Nancy Grace Roman Space Telescope has released a set of stunning images — and they are mere morsels compared to what this mission will ultimately serve up. The post NASA Unveils Roman Space Telescope's First-Light Images appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "38d6327b2708",
+   "t": "Explore the Shadows of Jupiter’s Moons",
+   "url": "https://skyandtelescope.org/astronomy-news/explore-the-shadows-of-jupiters-moons/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-07T13:00:00.000Z",
+   "sum": "December marks “shadow season” for Jupiter, as we can watch the four Galilean moons cast their shadows on the giant planet. The post Explore the Shadows of Jupiter’s Moons appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "29e8771219f5",
+   "t": "BepiColombo orbiters to separate on 9–10 December",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+   "site": "ESA",
+   "date": "2026-12-04T08:05:56.000Z",
+   "sum": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time.",
+   "desk": "missions",
+   "who": [
+    "ESA",
+    "JAXA"
+   ]
+  },
+  {
+   "id": "6016062781d8",
+   "t": "NASA's Europa Clipper Flies Past Earth On Way to Jupiter",
+   "url": "https://skyandtelescope.org/astronomy-news/nasas-europa-clipper-flies-past-earth-on-way-to-jupiter/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-03T14:00:00.000Z",
+   "sum": "NASA’s massive Europa Clipper spacecraft zooms past Earth en route to Jupiter's icy moon Europa. The post NASA's Europa Clipper Flies Past Earth On Way to Jupiter appeared first on Sky & Telescope.",
+   "desk": "missions",
    "who": [
     "NASA"
    ]
