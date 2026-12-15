@@ -1,7 +1,19 @@
 {
- "fetched": "2026-12-14T14:21:40.457Z",
+ "fetched": "2026-12-15T14:01:59.480Z",
  "source": "NASA Astronomy Picture of the Day (science.nasa.gov/apod)",
  "days": [
+  {
+   "date": "2026-12-15",
+   "title": "Filaments on the Rotating Sun",
+   "text": "Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere. As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch. Why? Because the Sun isn't solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “ differential rotation ”, meaning different parts rotate at different speeds. The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun's magnetic fields, powering flares and eruptions. By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field. Tomorrow's picture: the Baby Eagle has landed",
+   "media": "image",
+   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=2048&h=2048&fit=clip",
+   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg",
+   "thumb": null,
+   "credit": "Alessandro Ravagnin (Unione Astrofili Italiani)",
+   "by": "Alessandro Ravagnin (Unione Astrofili Italiani)",
+   "page": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
+  },
   {
    "date": "2026-12-14",
    "title": "Wings of the Seagull Nebula",
@@ -157,18 +169,6 @@
    "credit": "Mario Cogo",
    "by": "Mario Cogo",
    "page": "https://science.nasa.gov/image-article/apod-2026-november-18-an-m-class-solar-flare/"
-  },
-  {
-   "date": "2026-11-16",
-   "title": "NGC 7129: Star Formation with Jets from Webb",
-   "text": "How do stars form? To help answer this question, NASA used the James Webb Space Telescope to take the featured detailed image of the star-forming region NGC 7129 in infrared light. Star formation progresses when gravity pulls together massive amounts of gas, but soon things can get complicated when previously formed stars emit powerful jets and winds -- and some then explode. Opaque dust can form in the cool atmospheres of stars and, when dispersed, can obstruct visible-light images. Many stars can be seen to be forming in the featured image, with the young stars on the left, in the gold-colored gas, typically being more mature than the young stars on the right -- in the red region. Jets and wind s likely cause the filamentary nature of the red-colored gas. Studying stars at different stages of development bolsters understanding about what physical processes are most important and when. Tomorrow's picture: sky duel",
-   "media": "image",
-   "url": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2026/10/weic2620a.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-   "hd": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2026/10/weic2620a.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-   "thumb": null,
-   "credit": null,
-   "by": "NASA, ESA, CSA, STScI, JWST; Processing: A. Pagan (STScI)",
-   "page": "https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/"
   }
  ]
 }

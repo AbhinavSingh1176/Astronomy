@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T14:21:40.810Z",
+ "fetched": "2026-12-15T14:01:59.920Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -15,76 +15,36 @@
      "targets": []
     },
     {
-     "name": "DSS25",
-     "az": 198,
+     "name": "DSS26",
+     "az": 0,
      "el": 90,
      "up": [],
      "down": [],
-     "targets": [
-      {
-       "code": "JNO",
-       "name": "Juno",
-       "km": 722000000,
-       "rtlt": 4810
-      }
-     ]
+     "targets": []
     },
     {
-     "name": "DSS26",
-     "az": 226,
-     "el": 59,
+     "name": "DSS25",
+     "az": 0,
+     "el": 90,
      "up": [],
-     "down": [
-      {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 3000000,
-       "band": "X",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": 158000000,
-       "rtlt": 1060
-      },
-      {
-       "code": "M01O",
-       "name": "Mars Odyssey",
-       "km": 158000000,
-       "rtlt": 1060
-      }
-     ]
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS24",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
     },
     {
      "name": "DSS23",
-     "az": 148,
-     "el": 37,
-     "up": [
-      {
-       "sc": "STEREO A",
-       "rate": 0,
-       "band": "X",
-       "power": 10
-      }
-     ],
-     "down": [
-      {
-       "sc": "STEREO A",
-       "rate": 480000,
-       "band": "X",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "STA",
-       "name": "STEREO A",
-       "km": 173000000,
-       "rtlt": 1150
-      }
-     ]
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
     }
    ]
   },
@@ -101,7 +61,31 @@
      "targets": []
     },
     {
+     "name": "DSS56",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS54",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
      "name": "DSS65",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS63",
      "az": 0,
      "el": 90,
      "up": [],
@@ -115,99 +99,6 @@
      "up": [],
      "down": [],
      "targets": []
-    },
-    {
-     "name": "DSS56",
-     "az": 189,
-     "el": 28,
-     "up": [
-      {
-       "sc": "SOHO",
-       "rate": 0,
-       "band": "X",
-       "power": 0.1
-      }
-     ],
-     "down": [
-      {
-       "sc": "SOHO",
-       "rate": 245800,
-       "band": "S",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "SOHO",
-       "name": "SOHO",
-       "km": 1380000,
-       "rtlt": 9.19
-      }
-     ]
-    },
-    {
-     "name": "DSS63",
-     "az": 185,
-     "el": 29,
-     "up": [
-      {
-       "sc": "New Horizons",
-       "rate": 0,
-       "band": "X",
-       "power": 17
-      }
-     ],
-     "down": [
-      {
-       "sc": "New Horizons",
-       "rate": 631.3,
-       "band": "X",
-       "power": -150
-      },
-      {
-       "sc": "New Horizons",
-       "rate": 0,
-       "band": "X",
-       "power": -160
-      }
-     ],
-     "targets": [
-      {
-       "code": "NHPC",
-       "name": "New Horizons",
-       "km": 10000000000,
-       "rtlt": 67000
-      }
-     ]
-    },
-    {
-     "name": "DSS54",
-     "az": 225,
-     "el": 66,
-     "up": [
-      {
-       "sc": "Chandra",
-       "rate": 0,
-       "band": "S",
-       "power": 2
-      }
-     ],
-     "down": [
-      {
-       "sc": "Chandra",
-       "rate": 1188000,
-       "band": "S",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "CHDR",
-       "name": "Chandra",
-       "km": 105000,
-       "rtlt": 0.7
-      }
-     ]
     }
    ]
   },
@@ -216,77 +107,20 @@
    "name": "Canberra, Australia",
    "dishes": [
     {
+     "name": "DSS43",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
      "name": "DSS36",
      "az": 0,
      "el": 90,
      "up": [],
      "down": [],
-     "targets": [
-      {
-       "code": "JWST",
-       "name": "James Webb Space Telescope",
-       "km": 1700000,
-       "rtlt": 11.3
-      }
-     ]
-    },
-    {
-     "name": "DSS43",
-     "az": 62,
-     "el": 14,
-     "up": [
-      {
-       "sc": "Juno",
-       "rate": 0,
-       "band": "S",
-       "power": 19
-      }
-     ],
-     "down": [
-      {
-       "sc": "Juno",
-       "rate": 152800,
-       "band": "X",
-       "power": -130
-      }
-     ],
-     "targets": [
-      {
-       "code": "JNO",
-       "name": "Juno",
-       "km": 722000000,
-       "rtlt": 4810
-      }
-     ]
-    },
-    {
-     "name": "DSS34",
-     "az": 29,
-     "el": 18,
-     "up": [
-      {
-       "sc": "Europa Clipper",
-       "rate": 0,
-       "band": "X",
-       "power": 18
-      }
-     ],
-     "down": [
-      {
-       "sc": "Europa Clipper",
-       "rate": 50000,
-       "band": "X",
-       "power": -130
-      }
-     ],
-     "targets": [
-      {
-       "code": "EURC",
-       "name": "Europa Clipper",
-       "km": 10800000,
-       "rtlt": 72.1
-      }
-     ]
+     "targets": []
     },
     {
      "name": "DSS35",
@@ -294,14 +128,15 @@
      "el": 90,
      "up": [],
      "down": [],
-     "targets": [
-      {
-       "code": "EMM",
-       "name": "Emirates Mars Mission (Hope)",
-       "km": 158000000,
-       "rtlt": 1060
-      }
-     ]
+     "targets": []
+    },
+    {
+     "name": "DSS34",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
     }
    ]
   }

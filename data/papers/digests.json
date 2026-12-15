@@ -2,6 +2,104 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-22381",
+   "arxiv": "2612.22381",
+   "t": "Identification of 1 white dwarf -- black hole and 27 white dwarf -- neutron star binary candidates in Gaia DR4",
+   "by": "Gijs Nelemans, James Munday, Paul Groot and Anthony G. A. Brown",
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "cat": "astro-ph.SR",
+   "status": "Submitted to the Open Journal of Astrophysics",
+   "url": "https://arxiv.org/abs/2612.22381",
+   "one": "We find 1 candidate that has such high values of A2 that it is very likely a binary with black hole companion, as already presented by the Gaia consortium.",
+   "q": "We apply the Astrometric Companion Mass Function A2 (Nelemans et al. 2026) on the data to identify candidate white dwarf -- black hole and white dwarf -- neutron star (WD-NS) binaries. We fit the masses of the visual primary white dwarfs assuming dark companions and discuss the properties of the systems.",
+   "how": "We use the data from Gaia's Data Release 4 to astrometrically select binaries with white dwarfs as visual primaries and a dark white dwarf, neutron star or black hole companion. In addition, we identify 27 binaries with possible neutron star companions, including confirmation of the two candidates we identified earlier based on Gaia DR3 data.",
+   "found": [
+    [
+     "From the abstract",
+     "Based on the inferred masses of the dark companions, we consider 17 systems as strong candidates, while 10 are more likely double white dwarfs."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "neutron-star",
+    "white-dwarf"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
+   "id": "2612-20569",
+   "arxiv": "2612.20569",
+   "t": "From protoplanetary disks to the elemental diversity of planets -- II. An interplay of formation location, disk composition, and chemical interior-atmosphere equilibration shaping sub-Neptune compositions",
+   "by": "Jesse Polman, Remo Burn, Dan Bower and 2 others",
+   "date": "2026-12-13",
+   "added": "2026-12-15",
+   "cat": "astro-ph.EP",
+   "status": "22 pages, 20 figures, accepted for publication in A&A",
+   "url": "https://arxiv.org/abs/2612.20569",
+   "one": "This implies that formation plays a large role in shaping the final composition, and different formation pathways can still be discerned after equilibration.",
+   "q": "Sub-Neptunes are among the most interesting planets to study, and many developments in recent years have made characterising their atmospheres possible. Nonetheless, the formation pathway sub-Neptunes form through is still unclear.",
+   "how": "We combine tracking of planetary composition during formation with chemical interior-atmosphere equilibration.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Without soot, planets forming inside the water iceline emerge with lower envelope masses (envelope mass fraction of ~0.01), lower envelope metallicities, and C/O ratios of ~1 resulting from accreted nebular gas."
+    ],
+    [
+     "From the abstract (2)",
+     "Outside of the water iceline, planets with a larger envelope mass fraction and a higher Z are formed with low C/O ratios of ~0.1, stemming from enrichment by planetesimals."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "protoplanetary-disc"
+   ],
+   "links": [
+    "obj:neptune"
+   ]
+  },
+  {
+   "id": "2612-20416",
+   "arxiv": "2612.20416",
+   "t": "Extragalactic Probes for a Galactic Model: Validating the NE2025 Galactic Electron Density Model using CHIME Fast Radio Bursts Scattering Measurements",
+   "by": "Daniel Amouyal, Chloé Legué, Calvin Leung and 27 others",
+   "date": "2026-12-13",
+   "added": "2026-12-15",
+   "cat": "astro-ph.GA",
+   "status": "18 pages, 7 figures, 1 table. Accepted for publication in ApJ",
+   "url": "https://arxiv.org/abs/2612.20416",
+   "one": "We identify a statistically significant cluster (>4.1σ) of bursts with scattering below maximum NE2025 predictions traversing a region (ℓin[144.5°,179°], |b| ≤ 7.5°) of the Perseus arm of the Milky Way.",
+   "q": "Free electrons in the Milky Way impart dispersion and scattering on radio waves traversing the Galaxy. NE2025 is the most recently published Galactic electron density model; here, we compare the model's prediction against measured properties of fast radio bursts (FRBs) from the second CHIME/FRB baseband catalog.",
+   "how": "First, we test the model's scattering predictions, using 289 arcminute-level localized FRBs.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Scattering timescales are measured from coherently de-dispersed, microsecond-resolution baseband data along low (|b| ≤ 15°) Galactic latitude sightlines."
+    ],
+    [
+     "From the abstract (2)",
+     "Our measured FRB scattering values are generally consistent with NE2025 predictions, the majority (55.7%) at least as scattered as estimated by the model."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "fast-radio-burst"
+   ],
+   "links": [
+    "obj:milky-way",
+    "canon:hewish-1968"
+   ]
+  },
+  {
    "id": "2612-18671",
    "arxiv": "2612.18671",
    "t": "Are Gaia Dormant Black Holes Really Dormant?",

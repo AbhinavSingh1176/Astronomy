@@ -1,31 +1,7 @@
 {
- "fetched": "2026-12-14T14:21:42.290Z",
+ "fetched": "2026-12-15T14:02:45.842Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "name": "Electron | Blizzard",
-   "net": "2026-12-15T17:30:00.000Z",
-   "win": [
-    "2026-12-15T17:30:00.000Z",
-    "2026-12-15T23:15:00.000Z"
-   ],
-   "prec": "Hour",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Electron",
-   "mission": "Blizzard",
-   "mtype": "Government/Top Secret",
-   "orbit": "Suborbital",
-   "desc": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-   "loc": "Wallops Flight Facility, Virginia, USA",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
    "name": "Kinetica 1 | Undisclosed payload",
@@ -47,6 +23,30 @@
    "desc": "Details TBD.",
    "pad": "Yellow Sea (launch location 6)",
    "loc": "Haiyang Oriental Spaceport",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+   "name": "Electron | Blizzard",
+   "net": "2026-12-16T17:30:00.000Z",
+   "win": [
+    "2026-12-16T17:30:00.000Z",
+    "2026-12-16T23:15:00.000Z"
+   ],
+   "prec": "Hour",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "Rocket Lab",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Electron",
+   "mission": "Blizzard",
+   "mtype": "Government/Top Secret",
+   "orbit": "Suborbital",
+   "desc": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+   "loc": "Wallops Flight Facility, Virginia, USA",
    "fail": null,
    "url": null
   },
@@ -171,6 +171,30 @@
    "url": null
   },
   {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "name": "Starship V3 | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-20T21:00:00.000Z",
+   "win": [
+    "2026-12-20T21:00:00.000Z",
+    "2026-12-20T22:15:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "TBC",
+   "statusName": "To Be Confirmed",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Starship V3",
+   "mission": "Starlink Group 31-3 (Starship Flight 16)",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching. The ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the…",
+   "pad": "Orbital Launch Pad 2",
+   "loc": "SpaceX Starbase, TX, USA",
+   "fail": null,
+   "url": null
+  },
+  {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
    "name": "Long March 8A | SatNet LEO Group",
    "net": "2026-12-20T23:00:00.000Z",
@@ -221,14 +245,14 @@
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-23T09:44:00.000Z",
+   "net": "2026-12-23T09:44:25.000Z",
    "win": [
-    "2026-12-23T09:44:00.000Z",
-    "2026-12-23T09:44:00.000Z"
+    "2026-12-23T09:44:25.000Z",
+    "2026-12-23T09:44:25.000Z"
    ],
-   "prec": "Minute",
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "prec": "Second",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "provider": "Avio S.p.A",
    "ptype": "Commercial",
    "country": "GF",
@@ -236,7 +260,7 @@
    "mission": "IRIDE 1",
    "mtype": "Earth Science",
    "orbit": "Sun-Synchronous Orbit",
-   "desc": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
+   "desc": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
    "pad": "Ariane Launch Area 1 (ELV)",
    "loc": "Guiana Space Centre, French Guiana",
    "fail": null,
@@ -263,30 +287,6 @@
    "desc": "The Globalstar global mobile communications network offers global, digital real time voice, data and fax services via its Low Earth Orbit satellite constellation. The constellation operates in a 1410 km orbit inclined at 52 degrees. In early 2022, Globalstar contracted with MDA for the construction of 17 new 2nd generation refresh satellites to replenish the existing constellation. Rocket Lab is sub-contracted to…",
    "pad": "Space Launch Complex 40",
    "loc": "Cape Canaveral SFS, FL, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "name": "Starship V3 | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-31T00:00:00.000Z",
-   "win": [
-    "2026-12-31T00:00:00.000Z",
-    "2026-12-31T00:00:00.000Z"
-   ],
-   "prec": "Month",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Starship V3",
-   "mission": "Starlink Group 31-3 (Starship Flight 16)",
-   "mtype": "Communications",
-   "orbit": "Low Earth Orbit",
-   "desc": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
-   "pad": "Orbital Launch Pad 2",
-   "loc": "SpaceX Starbase, TX, USA",
    "fail": null,
    "url": null
   },
@@ -431,30 +431,6 @@
    "desc": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites. The constellation will be…",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
-   "name": "Electron | iQPS Launch 11",
-   "net": "2026-12-31T00:00:00.000Z",
-   "win": [
-    "2026-12-31T00:00:00.000Z",
-    "2026-12-31T00:00:00.000Z"
-   ],
-   "prec": "Year",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "NZ",
-   "rocket": "Electron",
-   "mission": "iQPS Launch 11",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS.",
-   "pad": "Unknown Pad",
-   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null
   },
@@ -961,6 +937,30 @@
    "loc": "Cape Canaveral SFS, FL, USA",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
+   "name": "SSLV | AayulSAT-1A & others",
+   "net": "2027-01-31T00:00:00.000Z",
+   "win": [
+    "2027-01-31T00:00:00.000Z",
+    "2027-01-31T00:00:00.000Z"
+   ],
+   "prec": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "Indian Space Research Organization",
+   "ptype": "Government",
+   "country": "IN",
+   "rocket": "SSLV",
+   "mission": "AayulSAT-1A & others",
+   "mtype": "Technology",
+   "orbit": "Low Earth Orbit",
+   "desc": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
+   "pad": "Satish Dhawan Space Centre First Launch Pad",
+   "loc": "Satish Dhawan Space Centre, India",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
@@ -983,7 +983,7 @@
    "mtype": "Earth Science",
    "orbit": "Low Earth Orbit",
    "desc": "Note: Payload and customer identities were not publicly announced. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "pad": "Unknown Pad",
+   "pad": "Rocket Lab Launch Complex 1A",
    "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null

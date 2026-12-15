@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T14:21:41.169Z",
+ "fetched": "2026-12-15T14:02:00.262Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,193 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "7a06db869210",
+   "t": "Hubble Reveals the Darker Side of Star Formation",
+   "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+   "site": "NASA",
+   "date": "2026-12-15T13:25:33.000Z",
+   "sum": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "74c286d264c3",
+   "t": "Trappist-1 System Could Be Plagued By False Positive Biosignatures, Says Paper",
+   "url": "https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper",
+   "site": "Universe Today",
+   "date": "2026-12-15T10:01:09.000Z",
+   "sum": "The quest to find bonafide biosignatures on a planet in the Trappist-1 exoplanetary system could likely be fraught with false positives, says new paper.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "aba2bfe562c1",
+   "t": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
+   "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
+   "site": "European Spaceflight",
+   "date": "2026-12-15T06:00:49.000Z",
+   "sum": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the Callisto reusable rocket demonstrator to the second quarter of 2028. In a 26 November presentation to Japan’s Space Development and Utilisation Subcommittee, JAXA revealed that additional development work […] The post Inaugural Flight of Callisto Reusable…",
+   "desk": "launch",
+   "who": [
+    "JAXA"
+   ]
+  },
+  {
+   "id": "aa0a6f1e0a6a",
+   "t": "Many Shades of Lake Magadi",
+   "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+   "site": "NASA",
+   "date": "2026-12-15T05:01:00.000Z",
+   "sum": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "645378b5e212",
+   "t": "The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space",
+   "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space",
+   "site": "Universe Today",
+   "date": "2026-12-15T00:32:31.000Z",
+   "sum": "The Astrosociology Research Institute presented numerous perspectives in its latest newsletter, including contributions from space medic Dr. Ilaria Cinelli and systems architect Christopher Aaron O'Hara, both veterans of analog spaceflight.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "e5880ad4a26a",
+   "t": "Kazakhstan Joins the Artemis Accords",
+   "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-14T23:41:13.000Z",
+   "sum": "Kazakhstan joined the Artemis Accords yesterday in Miami on the sidelines of the G-20 summit. Home to the historic Baikonur Cosmodrome where Yuri Gagarin became the first human to orbit […]",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "99539ac80881",
+   "t": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-14T22:58:33.000Z",
+   "sum": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "390fd8b0184a",
+   "t": "NASA Invites Media to Boeing’s Starliner Launch",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "site": "NASA",
+   "date": "2026-12-14T21:57:22.000Z",
+   "sum": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "e5fac5d9a560",
+   "t": "Hunting Hidden Black Holes With Space-Based Atomic Clocks",
+   "url": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks",
+   "site": "Universe Today",
+   "date": "2026-12-14T21:28:05.000Z",
+   "sum": "Ever since they were discovered more than a decade ago, scientists have been dreaming of new ways of detecting gravitational waves. A new paper in Physical Review D from researchers at UC Berkeley suggests using a new type of space-based detector that centers around ultra-precise atomic clocks floating 10 million kilometers apart from each other—and they can “see” the part of the gravitational wave spectrum that…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "9e8863d4cbef",
+   "t": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
+   "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+   "site": "Arstechnica",
+   "date": "2026-12-14T21:28:02.000Z",
+   "sum": "\"The booster is meant to land with tiny residuals.\"",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "7998fb62c3d4",
+   "t": "Mars Odyssey Comes to an End",
+   "url": "https://skyandtelescope.org/astronomy-news/mars-odyssey-comes-to-an-end/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-14T21:11:31.000Z",
+   "sum": "NASA’s longest-running mission at the Red Planet — the Mars Odyssey orbiter — has closed out its operations. The post Mars Odyssey Comes to an End appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "91ce356abc30",
+   "t": "Two of NASA’s next three private astronaut missions have no ride to space",
+   "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+   "site": "Arstechnica",
+   "date": "2026-12-14T20:12:41.000Z",
+   "sum": "Only Vast Space has secured transportation for its mission to the ISS.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "c0a48aed6cf1",
+   "t": "The JWST Spots Exomoons and Other Oddities in Orion",
+   "url": "https://www.universetoday.com/articles/the-jwst-spots-exomoons-and-other-oddities-in-orion",
+   "site": "Universe Today",
+   "date": "2026-12-14T20:08:44.000Z",
+   "sum": "Astronomers working with the JWST have examined the Orion Nebula Cluster and made some surprising discoveries. There are three new exoplanets candidates, so young that they may still have their primordiat atmospheres. There are also variable planets, something no astronomer ever thought to even look for.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "7cc44b529646",
+   "t": "Cyclones Spinning in Opposite Directions",
+   "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+   "site": "NASA",
+   "date": "2026-12-14T19:08:48.000Z",
+   "sum": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
+   "desk": "other",
+   "who": [
+    "NASA",
+    "ISRO"
+   ]
+  },
+  {
+   "id": "98626d2fd17e",
+   "t": "This Galaxy Has Lots of Gas, But Refuses to Form Stars",
+   "url": "https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars",
+   "site": "Universe Today",
+   "date": "2026-12-14T16:16:36.000Z",
+   "sum": "How can astronomers explain an ancient galaxy that's stopped forming stars, yet still retains a large amount of star-forming gas? For now, they can't, other than to conclude that quenching mechanisms are more effiecient than thought,and that they were in place only 700 million years after the Big Bagn.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "d024a481af4e",
+   "t": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+   "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
+   "site": "Arstechnica",
+   "date": "2026-12-14T14:59:03.000Z",
+   "sum": "\"We look forward to working with NASA.\"",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "9cc9f502a4d0",
+   "t": "NASA Data to Discovery Challenge",
+   "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+   "site": "NASA",
+   "date": "2026-12-14T14:44:48.000Z",
+   "sum": "The NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "74b6d1800b94",
    "t": "How did a secret dust help blindly test BepiColombo’s instruments?",
@@ -254,18 +441,6 @@
    ]
   },
   {
-   "id": "5da5767a60c8",
-   "t": "Historical Wind Tunnel Gallery",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-   "site": "NASA",
-   "date": "2026-12-11T19:22:28.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "f0c3bc827676",
    "t": "Did Astronomers Just Find Three Exomoons?",
    "url": "https://skyandtelescope.org/astronomy-news/did-astronomers-just-find-three-exomoons/",
@@ -286,46 +461,6 @@
    "who": [
     "NASA"
    ]
-  },
-  {
-   "id": "a33f0d863b4e",
-   "t": "Basic Object Motion",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-   "site": "NASA",
-   "date": "2026-12-11T17:05:34.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "eff0be95d6ba",
-   "t": "Motion of Free Falling Object",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-   "site": "NASA",
-   "date": "2026-12-11T17:04:57.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "e38876faaafc",
-   "t": "Free Fall without Air Resistance",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-   "site": "NASA",
-   "date": "2026-12-11T17:04:40.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "e2073fb23252",
-   "t": "Falling Object with Air Resistance",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-   "site": "NASA",
-   "date": "2026-12-11T17:04:24.000Z",
-   "sum": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
-   "desk": "astronomy",
-   "who": []
   },
   {
    "id": "acad16d4a3b0",
@@ -584,16 +719,6 @@
    ]
   },
   {
-   "id": "f103cdc5cd02",
-   "t": "Enigmatic Planetary Nebulae Remain Key To Milky Way’s Chemical Enrichment",
-   "url": "https://www.universetoday.com/articles/enigmatic-planetary-nebulae-remain-key-to-milky-ways-chemical-enrichment",
-   "site": "Universe Today",
-   "date": "2026-12-10T09:08:00.000Z",
-   "sum": "Ubiquitous in all cosmic directions, quirky planetary nebulae are likely key to the chemical evolution of the universe.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "3ca53c14e317",
    "t": "Latest updates: BepiColombo's arrival at Mercury",
    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
@@ -648,16 +773,6 @@
    ]
   },
   {
-   "id": "8429b1cca6cb",
-   "t": "Nearby Galaxies Present New Challenges for Dark Matter",
-   "url": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter",
-   "site": "Universe Today",
-   "date": "2026-12-09T23:28:47.000Z",
-   "sum": "Galaxies appear to hold a surprise beneath their visible stars: their inner regions contain less dark matter than some of our most advanced simulations predict. A study of 136 nearby galaxies, involving the Instituto de Astrofísica de Canarias (IAC), reveals a discrepancy that grows more pronounced in more massive systems, offering new clues about how galaxies form and evolve.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "1deff04533ae",
    "t": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
    "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
@@ -670,18 +785,6 @@
    ]
   },
   {
-   "id": "a675b57d0398",
-   "t": "NASA’s IMAP Takes Its Turn in the Spotlight, Reveals New Structures in the Heliosphere",
-   "url": "https://www.universetoday.com/articles/nasas-imap-takes-its-turn-in-the-spotlight-reveals-new-structures-in-the-heliosphere",
-   "site": "Universe Today",
-   "date": "2026-12-09T22:37:40.000Z",
-   "sum": "NASA launched the Interstellar Mapping and Acceleration Probe (IMAP) to study the Sun's heliosphere in greater detail than ever. It's predecessor the Interstellar Boundary Explorer (IBEX) accomplished a lot, but IMAP provides more detailed observations across a greater energy range. It's already shown us that long-predicted structures actually do exist, and has given us a more accurate picture of our location in…",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "92b5534ef01c",
    "t": "NASA Awards Moon Base Transportation Engineering Support Contract",
    "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
@@ -689,18 +792,6 @@
    "date": "2026-12-09T21:58:09.000Z",
    "sum": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
    "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "699faa8cef91",
-   "t": "NASA and Italian Space Agency Partner to Build and Launch Lunar Base Habitat",
-   "url": "https://www.universetoday.com/articles/nasa-and-italian-space-agency-partner-to-build-and-launch-lunar-base-habitat",
-   "site": "Universe Today",
-   "date": "2026-12-09T20:55:21.000Z",
-   "sum": "NASA Administrator Jared Isaacman and Italian Space Agency (ASI) Special Commissioner/Ambassador Mario Cospito have signed an agreement on Dec. 8th, 2026, to build and launch the Multi-Purpose Habitation module to the lunar surface.",
-   "desk": "launch",
    "who": [
     "NASA"
    ]
@@ -822,118 +913,6 @@
    ]
   },
   {
-   "id": "521a2769466c",
-   "t": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-   "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-   "site": "NASA",
-   "date": "2026-12-09T17:30:08.000Z",
-   "sum": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "2c61191ffc64",
-   "t": "NASA’s Europa Clipper Captures Crescent Earth",
-   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
-   "site": "NASA",
-   "date": "2026-12-09T17:29:13.000Z",
-   "sum": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Earth’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system, where it […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "fbd96c7f810b",
-   "t": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
-   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
-   "site": "NASA",
-   "date": "2026-12-09T17:28:00.000Z",
-   "sum": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system. This picture is composed of dozens of individual frames recorded by E-THEMIS […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "68a544435ee8",
-   "t": "Rogue Moons: The Next Frontier of Habitability?",
-   "url": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
-   "site": "Universe Today",
-   "date": "2026-12-09T16:18:29.000Z",
-   "sum": "The Milky Way could host billions of free-floating or rogue planets. They're ejected by planet-planet scattering early in a solar system's life. Researchers have shown that some of them can hold onto their moons when ejected. New research shows how some of these moons could have liquid oceans under ice, like some of our Solar System's ocean moons. These oceans could persist and remain heated for billions of years.…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "3a82ddd708ce",
-   "t": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-   "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
-   "site": "NASA",
-   "date": "2026-12-09T15:37:07.000Z",
-   "sum": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "7d32a00063ac",
-   "t": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
-   "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-09T14:03:21.000Z",
-   "sum": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "e9e9ac978e72",
-   "t": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-   "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
-   "site": "SpaceNews",
-   "date": "2026-12-09T14:00:00.000Z",
-   "sum": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale appeared first on SpaceNews.",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "a76202b31d46",
-   "t": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
-   "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
-   "site": "European Spaceflight",
-   "date": "2026-12-09T07:16:54.000Z",
-   "sum": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE confirmed that its Italian subsidiary, Iris 2, had submitted its offer document to the Italian Companies and Exchange Commission (CONSOB). The submission came on […] The post ICEYE Moves Forward with…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "594b60ff63c2",
-   "t": "Hunting for Hidden Fires in the Amazon",
-   "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-   "site": "NASA",
-   "date": "2026-12-09T05:01:00.000Z",
-   "sum": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "1e680d9cde03",
-   "t": "House and Senate Committees Release New NASA Authorization Bill",
-   "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-09T04:31:48.000Z",
-   "sum": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the Artemis program to […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "49136cdf34e9",
    "t": "China’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa",
    "url": "https://skyandtelescope.org/astronomy-news/chinas-tianwen-2-delivers-insights-into-craggy-near-earth-rock-kamooalewa/",
@@ -1001,6 +980,28 @@
    "who": [
     "NASA"
    ]
+  },
+  {
+   "id": "a95398b28961",
+   "t": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "site": "ESA",
+   "date": "2026-12-02T09:00:00.000Z",
+   "sum": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
+   "desk": "missions",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "c3022f3abc62",
+   "t": "Organization Release: Exploring the Hidden Universe",
+   "url": "http://noirlab.edu/public/news/noirlab2630/",
+   "site": "NOIRLab",
+   "date": "2026-12-01T21:30:00.000Z",
+   "sum": "The night sky holds far more than our eyes can see. Stars emerge inside clouds of dust, stellar explosions leave behind extraordinary remnants, and colliding galaxies trigger new generations of stars. Using previously unreleased images from NSF NOIRLab, funded by the U.S. National Science Foundation, Exploring the Hidden Universe invites students, educators, and curious explorers to discover these cosmic stories…",
+   "desk": "astronomy",
+   "who": []
   }
  ]
 }
