@@ -2,6 +2,100 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-25044",
+   "arxiv": "2612.25044",
+   "t": "A Handful of Supernovae Cannot Close the Hubble Tension",
+   "by": "Alessandro Melchiorri",
+   "date": "2026-12-15",
+   "added": "2026-12-16",
+   "cat": "astro-ph.CO",
+   "status": "11 pages, 3 figures, 2 tables",
+   "url": "https://arxiv.org/abs/2612.25044",
+   "one": "The removal tests leave offsets common to all calibrators unconstrained.",
+   "q": "Can a few Type Ia supernova calibrators account for the gap between the local distance ladder and the Hubble constant from Planck in flat ΛCDM? At fixed Hubble-flow intercept, I refit the SH0ES Cepheid ladder after removing each of the 111,930 sets of four of its 42 calibrators, and four ladders calibrated with the tip of the red giant branch (TRGB).",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The lowest SH0ES value is 72.05 km s⁻¹ Mpc⁻¹, against 73.32 for all 42 and 67.4 for Planck: removing up to four closes at most 21% of the gap, and the smallest remaining difference is 3.9σ."
+    ],
+    [
+     "From the abstract (2)",
+     "All 204 sets that lower H₀ by at least 1 contain SN 2007af."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "cepheid",
+    "hubble-constant",
+    "supernova"
+   ],
+   "links": [
+    "canon:riess-1998"
+   ]
+  },
+  {
+   "id": "2612-23114",
+   "arxiv": "2612.23114",
+   "t": "The Geoscience and Observables of Hot Rocky Exoplanets",
+   "by": "Jacob Lustig-Yaeger, Claire Marie Guimond, Hannah Diamond-Lowe and 10 others",
+   "date": "2026-12-14",
+   "added": "2026-12-16",
+   "cat": "astro-ph.EP",
+   "status": "39 pages, 9 figures. Published in Space Science Reviews, topical collection 'The Geoscience of Exoplanets: Going Beyond Habitability'. Published in Space Sci Rev 222, 89 (2026)",
+   "url": "https://arxiv.org/abs/2612.23114",
+   "one": "Finally, we highlight the laboratory, Solar System, and observational advances needed to interpret the emerging population of hot rocky worlds.",
+   "q": "The launch and early success of the James Webb Space Telescope (JWST) have opened the first practical observational window into the atmospheres and surfaces of rocky exoplanets. In the near term, the most accessible targets are warm to hot rocky planets that transit small M-dwarf stars, for which transmission spectra, secondary eclipses, and phase curves can probe the presence or absence of substantial secondary atmospheres.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "spectrum",
+    "transit"
+   ],
+   "links": [
+    "obj:jwst",
+    "canon:mayor-queloz-1995"
+   ]
+  },
+  {
+   "id": "2612-23291",
+   "arxiv": "2612.23291",
+   "t": "EWOCS-X: Interstellar extinction and photometric evidence of CO ice in the direction of the supermassive star cluster Westerlund 1",
+   "by": "V. Cusimano, M. G. Guarcello, V. Almendros-Abad and 10 others",
+   "date": "2026-12-14",
+   "added": "2026-12-16",
+   "cat": "astro-ph.GA",
+   "status": "15 pages, 20 figures, 1 table. Accepted for publication in A&A",
+   "url": "https://arxiv.org/abs/2612.23291",
+   "one": "We identify three regions with A_V > 20 mag that also show photometric evidence of CO ice absorption.",
+   "q": "Westerlund 1 is one of the most studied supermassive star clusters in the Milky Way. Because of its location in the Galactic plane, it suffers from high and patchy extinction, which must be characterized to constrain its fundamental parameters.",
+   "how": "In this paper, the tenth of the Extended Westerlund 1 and 2 Open Clusters Survey (EWOCS) series, we present JWST/NIRCam narrowband observations of Westerlund 1 to characterize the 3D distribution of the interstellar medium along the line of sight. From the [F150W]-[F200W] color of the stellar content we derived an extinction map, and we used the [F444W]-[F466N] color to search for CO ice absorption.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Applying Gaussian mixture models and the Bayesian information criterion to the [F277W]-[F444W] vs. [F150W]-[F200W] color-color diagram, we divided the sources into populations with similar A_V and, from their spatial distributions, reconstructed the stratification of the interstellar medium along the line of sight."
+    ],
+    [
+     "From the abstract (2)",
+     "The extinction of Westerlund 1 is A_V ≃ 10 mag, with members spanning A_V ≃ 9-12 mag."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "magnitude"
+   ],
+   "links": [
+    "obj:milky-way"
+   ]
+  },
+  {
    "id": "2612-22381",
    "arxiv": "2612.22381",
    "t": "Identification of 1 white dwarf -- black hole and 27 white dwarf -- neutron star binary candidates in Gaia DR4",

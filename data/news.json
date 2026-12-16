@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T14:02:00.262Z",
+ "fetched": "2026-12-16T08:39:34.787Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -12,12 +12,194 @@
  },
  "items": [
   {
+   "id": "e9c6e3ffbd19",
+   "t": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
+   "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
+   "site": "European Spaceflight",
+   "date": "2026-12-16T06:00:24.000Z",
+   "sum": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain. However, with the European Space Agency denying direct involvement despite the regional government having claimed its support, Spanish rocket builder PLD Space questioning the technical feasibility of launch operations, and no […] The post Is Spain’s €220M…",
+   "desk": "launch",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "b380fd94a446",
+   "t": "Aqua Satellite Eyes Punjab Fires",
+   "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+   "site": "NASA",
+   "date": "2026-12-16T05:01:00.000Z",
+   "sum": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+   "desk": "other",
+   "who": [
+    "ISRO"
+   ]
+  },
+  {
+   "id": "5b27956bf32d",
+   "t": "ESA Makes “Historic Decision” For Future Spaceflight",
+   "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-16T00:57:43.000Z",
+   "sum": "In a “historic decision,” the European Space Agency’s 23 Member States agreed today to develop their own capability to put astronauts in space and pursue other human and robotic spaceflight […]",
+   "desk": "missions",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "ba32abca45be",
+   "t": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-16T00:39:49.000Z",
+   "sum": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "54cc80fcf1b6",
+   "t": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+   "site": "NASA",
+   "date": "2026-12-16T00:30:35.000Z",
+   "sum": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
+   "desk": "policy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "0aa2a9b745a3",
+   "t": "Lightning on Venus? Good Question",
+   "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
+   "site": "Universe Today",
+   "date": "2026-12-15T21:07:53.000Z",
+   "sum": "When we think of hellish places in the solar system, the planet Venus comes to mind (along with the moon Io). It's often been called Earth's \"evil twin\" because it extremely high temperatures, volcanism that spews material out from beneath the surface under a heavy, smothering CO2 atmosphere. Not only that, somewhere in all the studies of Venus, scientists detected what they thought was the signature of lightning.…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "14340e24f119",
+   "t": "Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor",
+   "url": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor",
+   "site": "Universe Today",
+   "date": "2026-12-15T19:51:38.000Z",
+   "sum": "Enceladus has been a focal point of astrobiological research for years. Its liquid subsurface ocean is one of the most likely spots for life off of Earth in the solar system. But so far we’ve only been able to take a passing glance at it via flybys and remote sensing. To come up with a clearer picture of what we could expect on the seafloor of this icy moon, a new study by Laura Jenkins and her co-authors at the…",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "e04c655cc3ed",
+   "t": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
+   "url": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
+   "site": "Universe Today",
+   "date": "2026-12-15T19:42:00.000Z",
+   "sum": "Nothing seems to spur on astronomical interest more than an out-sized ‘supermoon’ rising. The good news is, we’re currently in the second act of a triple cycle of Full Moons occurring near perigee next week. Perigee marks the Moon’s closest point to Earth in its orbit. This also has the distinction of arriving just after the December Solstice and right before Christmas, meaning the Full Yule Moon will ride high in…",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "5a2b14dc2aae",
+   "t": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "site": "NASA",
+   "date": "2026-12-15T18:21:41.000Z",
+   "sum": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. Port relocation coverage will stream live beginning at 6 a.m. EST through a variety of platforms. Learn where to watch online: https://www.nasa.gov/live NASA […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "3734d0a72150",
+   "t": "Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028",
+   "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/",
+   "site": "European Spaceflight",
+   "date": "2026-12-15T18:06:07.000Z",
+   "sum": "The European Space Agency has secured support from its Member States to begin preparatory work on the development of a sovereign European crew transportation capability. However, whether that political commitment will be matched by the financial commitment needed to realise the ambition remains to be seen. Meeting in Rome on 15 December, ministers adopted the […] The post Europe’s Bid for Independent Human…",
+   "desk": "missions",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "43dd7e45c3ec",
+   "t": "Satellites Can Detect AI Data Center Pollution From Space",
+   "url": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
+   "site": "Universe Today",
+   "date": "2026-12-15T18:05:22.000Z",
+   "sum": "Satellite monitoring shows that SpaceX's Colossus 2 AI data center and its natural gas powerplants emitted damaging levels of nitrogen oxides (NOx). These atmospheric pollutants create acid rain and smog, and are recognized causes of respiratory illness. SpaceX is in the process of elimination most of these emissions, but with the overall growth of power-hungry AI data centers, the risk from greater emissions is…",
+   "desk": "other",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "7d170328690c",
+   "t": "Great Egret at NASA Kennedy",
+   "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+   "site": "NASA",
+   "date": "2026-12-15T16:32:13.000Z",
+   "sum": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "7116208a0331",
+   "t": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue",
+   "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+   "site": "SpaceNews",
+   "date": "2026-12-15T15:36:14.000Z",
+   "sum": "There is no excerpt because this is a protected post. The post Protected: The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "d09b3346da39",
+   "t": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+   "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+   "site": "Arstechnica",
+   "date": "2026-12-15T14:55:42.000Z",
+   "sum": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "5afab52ddb04",
+   "t": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+   "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+   "site": "NASA",
+   "date": "2026-12-15T14:49:30.000Z",
+   "sum": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
    "id": "7a06db869210",
    "t": "Hubble Reveals the Darker Side of Star Formation",
    "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
    "site": "NASA",
    "date": "2026-12-15T13:25:33.000Z",
    "sum": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "38d6327b2708",
+   "t": "Explore the Shadows of Jupiter’s Moons",
+   "url": "https://skyandtelescope.org/astronomy-news/explore-the-shadows-of-jupiters-moons/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-15T13:00:00.000Z",
+   "sum": "December marks “shadow season” for Jupiter, as we can watch the four Galilean moons cast their shadows on the giant planet. The post Explore the Shadows of Jupiter’s Moons appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
   },
@@ -579,16 +761,6 @@
    "who": []
   },
   {
-   "id": "e4c73083e9e1",
-   "t": "Why Smart Machines Still Can't Rebuild Their Own Factories",
-   "url": "https://www.universetoday.com/articles/why-smart-machines-still-cant-rebuild-their-own-factories",
-   "site": "Universe Today",
-   "date": "2026-12-10T19:21:35.000Z",
-   "sum": "I still remember the first time I ever encountered the concept of a von Neumann probe. It was in a fiction book, though I don’t want to ruin the plot of one of my favorite sci-fi novels ever (which won a Hugo award back in the 2000s). But today, the reality of machines being able to reproduce themselves seems as far-fetched as when I was originally reading about them 20 years ago. That impression is backed up by a…",
-   "desk": "missions",
-   "who": []
-  },
-  {
    "id": "79b319c300a9",
    "t": "Watch for Lunar Impact Flashes during the Geminid Meteor Shower",
    "url": "https://skyandtelescope.org/astronomy-news/watch-for-lunar-impact-flashes-during-the-geminid-meteor-shower/",
@@ -596,26 +768,6 @@
    "date": "2026-12-10T18:50:05.000Z",
    "sum": "Observers have a chance to make an unusual observation during the 2026 Geminids — look to the Earthshine-lit Moon and see if you can spot a lunar impact flash! The post Watch for Lunar Impact Flashes during the Geminid Meteor Shower appeared first on Sky & Telescope.",
    "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "1773269e06d3",
-   "t": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
-   "url": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data",
-   "site": "Universe Today",
-   "date": "2026-12-10T18:26:00.000Z",
-   "sum": "Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "c78f6fa23b05",
-   "t": "Firing Harpoons Into a Moon Crater Could Build Humanity’s Biggest Radio Telescope",
-   "url": "https://www.universetoday.com/articles/firing-harpoons-into-a-moon-crater-could-build-humanitys-biggest-radio-telescope",
-   "site": "Universe Today",
-   "date": "2026-12-10T16:45:42.000Z",
-   "sum": "A radio telescope on the far side of the Moon has been a favorite concept here at UT for a number of years now. There are so many advantages to such a system that it seems almost criminal not to consider one, and especially before we start sending too many other radio sources to the one pristinely radio-quiet place in the solar system. And one of the leading candidates for such as mission, known as the Lunar Crater…",
-   "desk": "missions",
    "who": []
   },
   {
@@ -650,16 +802,6 @@
    "date": "2026-12-10T15:36:06.000Z",
    "sum": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews.",
    "desk": "policy",
-   "who": []
-  },
-  {
-   "id": "04c936f62767",
-   "t": "This Autonomous Hovering Robot Could Explore Lunar Lava Tubes",
-   "url": "https://www.universetoday.com/articles/this-autonomous-hovering-robot-could-explore-lunar-lava-tubes",
-   "site": "Universe Today",
-   "date": "2026-12-10T15:33:37.000Z",
-   "sum": "Lunar lava tubes are two things: pristine environments that are desirable scientific targets, and potential safe spaces for lunar astronauts. But they need to be explored first, and we need very capable robots to do it. The Lunar Underground eXplorer (LUX) could be the one.",
-   "desk": "missions",
    "who": []
   },
   {
@@ -773,146 +915,6 @@
    ]
   },
   {
-   "id": "1deff04533ae",
-   "t": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-   "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-   "site": "NASA",
-   "date": "2026-12-09T23:16:19.000Z",
-   "sum": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "92b5534ef01c",
-   "t": "NASA Awards Moon Base Transportation Engineering Support Contract",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-   "site": "NASA",
-   "date": "2026-12-09T21:58:09.000Z",
-   "sum": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "6e3051d6050f",
-   "t": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-   "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-   "site": "NASA",
-   "date": "2026-12-09T20:41:16.000Z",
-   "sum": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "0f9ae8d75f58",
-   "t": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-   "site": "Arstechnica",
-   "date": "2026-12-09T19:50:20.000Z",
-   "sum": "Has the sleeping giant of the US space industry finally awoken?",
-   "desk": "launch",
-   "who": [
-    "Blue Origin"
-   ]
-  },
-  {
-   "id": "6a96c7cbb248",
-   "t": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-   "site": "NASA",
-   "date": "2026-12-09T19:47:42.000Z",
-   "sum": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "472a7ef3b214",
-   "t": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-   "site": "NASA",
-   "date": "2026-12-09T19:46:11.000Z",
-   "sum": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "fdfd4874720e",
-   "t": "Texas A&M University Opens Space Institute Near NASA Johnson",
-   "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-   "site": "NASA",
-   "date": "2026-12-09T19:26:45.000Z",
-   "sum": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "1f4ff75c4ea5",
-   "t": "Senate Releases CR, NDAA, as Deadline Looms",
-   "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-09T19:24:12.000Z",
-   "sum": "Last night the Senate Appropriations Committee released its version of a Continuing Resolution (CR) to keep the government operating after the current CR expires on Friday. Later in the evening, […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "cd02d9a0d5dd",
-   "t": "A Colorful View from the International Space Station",
-   "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-   "site": "NASA",
-   "date": "2026-12-09T18:50:48.000Z",
-   "sum": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "27ea6dd945b7",
-   "t": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-   "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-   "site": "NASA",
-   "date": "2026-12-09T18:14:54.000Z",
-   "sum": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "4ef173e03d2d",
-   "t": "Finding the gaps in space situational awareness",
-   "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
-   "site": "SpaceNews",
-   "date": "2026-12-09T18:01:26.000Z",
-   "sum": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "233b6ec02d40",
-   "t": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-   "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-   "site": "NASA",
-   "date": "2026-12-09T17:33:54.000Z",
-   "sum": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "49136cdf34e9",
    "t": "China’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa",
    "url": "https://skyandtelescope.org/astronomy-news/chinas-tianwen-2-delivers-insights-into-craggy-near-earth-rock-kamooalewa/",
@@ -945,16 +947,6 @@
    "who": [
     "NASA"
    ]
-  },
-  {
-   "id": "38d6327b2708",
-   "t": "Explore the Shadows of Jupiter’s Moons",
-   "url": "https://skyandtelescope.org/astronomy-news/explore-the-shadows-of-jupiters-moons/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-07T13:00:00.000Z",
-   "sum": "December marks “shadow season” for Jupiter, as we can watch the four Galilean moons cast their shadows on the giant planet. The post Explore the Shadows of Jupiter’s Moons appeared first on Sky & Telescope.",
-   "desk": "astronomy",
-   "who": []
   },
   {
    "id": "29e8771219f5",
@@ -1002,6 +994,19 @@
    "sum": "The night sky holds far more than our eyes can see. Stars emerge inside clouds of dust, stellar explosions leave behind extraordinary remnants, and colliding galaxies trigger new generations of stars. Using previously unreleased images from NSF NOIRLab, funded by the U.S. National Science Foundation, Exploring the Hidden Universe invites students, educators, and curious explorers to discover these cosmic stories…",
    "desk": "astronomy",
    "who": []
+  },
+  {
+   "id": "96882d792a27",
+   "t": "ESO statement on approval of launch of one million space data centres",
+   "url": "https://www.eso.org/public/news/eso2614/",
+   "site": "ESO",
+   "date": "2026-11-26T17:00:00.000Z",
+   "sum": "On 25 November, the Federal Communications Commission (FCC), a US federal agency, announced that it has authorised SpaceX to deploy a constellation of one million satellites for data centres in space.",
+   "desk": "launch",
+   "who": [
+    "SpaceX",
+    "ESO"
+   ]
   }
  ]
 }

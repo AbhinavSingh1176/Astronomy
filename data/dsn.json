@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T14:01:59.920Z",
+ "fetched": "2026-12-16T08:39:34.451Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -15,36 +15,82 @@
      "targets": []
     },
     {
-     "name": "DSS26",
-     "az": 0,
-     "el": 90,
+     "name": "DSS25",
+     "az": 102,
+     "el": 39,
      "up": [],
      "down": [],
-     "targets": []
+     "targets": [
+      {
+       "code": "JNO",
+       "name": "Juno",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     },
     {
-     "name": "DSS25",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
+     "name": "DSS26",
+     "az": 97,
+     "el": 30,
+     "up": [
+      {
+       "sc": "Mars Reconnaissance Orbiter",
+       "rate": 0,
+       "band": "X",
+       "power": 5
+      }
+     ],
+     "down": [
+      {
+       "sc": "Mars Reconnaissance Orbiter",
+       "rate": 3000000,
+       "band": "X",
+       "power": -120
+      },
+      {
+       "sc": "Mars Express",
+       "rate": 262200,
+       "band": "X",
+       "power": -120
+      }
+     ],
+     "targets": [
+      {
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": null,
+       "rtlt": null
+      },
+      {
+       "code": "MEX",
+       "name": "Mars Express",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     },
     {
      "name": "DSS24",
-     "az": 0,
-     "el": 90,
-     "up": [],
+     "az": 97,
+     "el": 30,
+     "up": [
+      {
+       "sc": "Mars Science Laboratory (Curiosity)",
+       "rate": 0,
+       "band": "X",
+       "power": 18
+      }
+     ],
      "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS23",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
+     "targets": [
+      {
+       "code": "MSL",
+       "name": "Mars Science Laboratory (Curiosity)",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     }
    ]
   },
@@ -52,6 +98,43 @@
    "id": "mdscc",
    "name": "Madrid, Spain",
    "dishes": [
+    {
+     "name": "DSS63",
+     "az": 261,
+     "el": 31,
+     "up": [
+      {
+       "sc": "Juno",
+       "rate": 0,
+       "band": "X",
+       "power": 18
+      }
+     ],
+     "down": [],
+     "targets": [
+      {
+       "code": "JNO",
+       "name": "Juno",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS53",
+     "az": 261,
+     "el": 31,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "JNO",
+       "name": "Juno",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
     {
      "name": "DSS55",
      "az": 0,
@@ -69,14 +152,6 @@
      "targets": []
     },
     {
-     "name": "DSS54",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
      "name": "DSS65",
      "az": 0,
      "el": 90,
@@ -85,20 +160,19 @@
      "targets": []
     },
     {
-     "name": "DSS63",
-     "az": 0,
+     "name": "DSS54",
+     "az": 90,
      "el": 90,
      "up": [],
      "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS53",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
+     "targets": [
+      {
+       "code": "STA",
+       "name": "STEREO A",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     }
    ]
   },
@@ -108,35 +182,90 @@
    "dishes": [
     {
      "name": "DSS43",
-     "az": 0,
-     "el": 90,
+     "az": 218,
+     "el": 45,
      "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS36",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
+     "down": [
+      {
+       "sc": "Voyager 2",
+       "rate": 160,
+       "band": "X",
+       "power": -160
+      }
+     ],
+     "targets": [
+      {
+       "code": "VGR2",
+       "name": "Voyager 2",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     },
     {
      "name": "DSS35",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
+     "az": 326,
+     "el": 54,
+     "up": [
+      {
+       "sc": "Korea Pathfinder Lunar Orbiter",
+       "rate": 0,
+       "band": "X",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "Korea Pathfinder Lunar Orbiter",
+       "rate": 8500000,
+       "band": "X",
+       "power": -95
+      },
+      {
+       "sc": "Korea Pathfinder Lunar Orbiter",
+       "rate": 8192,
+       "band": "S",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "KPLO",
+       "name": "Korea Pathfinder Lunar Orbiter",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     },
     {
      "name": "DSS34",
-     "az": 0,
-     "el": 90,
+     "az": 326,
+     "el": 54,
      "up": [],
      "down": [],
-     "targets": []
+     "targets": [
+      {
+       "code": "LRO",
+       "name": "Lunar Reconnaissance Orbiter",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS36",
+     "az": 326,
+     "el": 54,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "MMS2",
+       "name": "MMS 2",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     }
    ]
   }
