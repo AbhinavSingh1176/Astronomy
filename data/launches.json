@@ -1,40 +1,16 @@
 {
- "fetched": "2026-12-16T08:39:35.323Z",
+ "fetched": "2026-12-16T21:09:31.055Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
-   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "name": "Electron | Blizzard",
-   "net": "2026-12-16T17:30:00.000Z",
-   "win": [
-    "2026-12-16T17:30:00.000Z",
-    "2026-12-16T23:15:00.000Z"
-   ],
-   "prec": "Hour",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Electron",
-   "mission": "Blizzard",
-   "mtype": "Government/Top Secret",
-   "orbit": "Suborbital",
-   "desc": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-   "loc": "Wallops Flight Facility, Virginia, USA",
-   "fail": null,
-   "url": null
-  },
-  {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T02:21:00.000Z",
+   "net": "2026-12-17T04:16:56.000Z",
    "win": [
     "2026-12-17T02:21:00.000Z",
     "2026-12-17T06:21:00.000Z"
    ],
-   "prec": "Minute",
+   "prec": "Second",
    "status": "Go",
    "statusName": "Go for Launch",
    "provider": "SpaceX",
@@ -961,9 +937,57 @@
    "loc": "Kennedy Space Center, FL, USA",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "3ac1bd74-bf9a-4afe-ae00-3e1d180142dd",
+   "name": "Astra Rocket 4 | Maiden Flight",
+   "net": "2027-01-31T00:00:00.000Z",
+   "win": [
+    "2027-01-31T00:00:00.000Z",
+    "2027-01-31T00:00:00.000Z"
+   ],
+   "prec": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "Astra Space",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Astra Rocket 4",
+   "mission": "Maiden Flight",
+   "mtype": "Test Flight",
+   "orbit": "Low Earth Orbit",
+   "desc": "First flight of Astra Space's second generation small satellite launch vehicle.",
+   "pad": "Unknown Pad",
+   "loc": "Wallops Flight Facility, Virginia, USA",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
+  {
+   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+   "name": "Electron | Blizzard",
+   "net": "2026-12-16T20:40:00.000Z",
+   "win": [
+    "2026-12-16T17:30:00.000Z",
+    "2026-12-16T23:15:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "In Flight",
+   "statusName": "Launch in Flight",
+   "provider": "Rocket Lab",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Electron",
+   "mission": "Blizzard",
+   "mtype": "Government/Top Secret",
+   "orbit": "Suborbital",
+   "desc": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+   "loc": "Wallops Flight Facility, Virginia, USA",
+   "fail": null,
+   "url": null
+  },
   {
    "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
    "name": "Kinetica 1 | 2 satellites",
@@ -982,7 +1006,7 @@
    "mission": "2 satellites",
    "mtype": "Earth Science",
    "orbit": "Low Earth Orbit",
-   "desc": "2 satellites launched on ride-share to 530 km, 55° LEO: * Taijing-6 * China Mobile 03",
+   "desc": "2 satellites launched on ride-share to 530 km, 55° LEO: * Taijing-6 SAR Earth observation satellite * China Mobile 03 prototype LEO communications satellite",
    "pad": "Yellow Sea (launch location 6)",
    "loc": "Haiyang Oriental Spaceport",
    "fail": null,
@@ -1417,30 +1441,6 @@
    "desc": "Synthetic aperture radar satellite for Japanese Earth imaging company Synspective.",
    "pad": "Rocket Lab Launch Complex 1B",
    "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4",
-   "name": "Long March 2D | Yaogan 49 Group 01",
-   "net": "2026-11-26T09:38:00.000Z",
-   "win": [
-    "2026-11-26T09:30:00.000Z",
-    "2026-11-26T09:52:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "ptype": "Government",
-   "country": "CN",
-   "rocket": "Long March 2D",
-   "mission": "Yaogan 49 Group 01",
-   "mtype": "Government/Top Secret",
-   "orbit": "Low Earth Orbit",
-   "desc": "Chinese reconnaissance satellites of unknown functions.",
-   "pad": "Launch Complex 3 (LC-3/LA-1)",
-   "loc": "Xichang Satellite Launch Center, People's Republic of China",
    "fail": null,
    "url": null
   }

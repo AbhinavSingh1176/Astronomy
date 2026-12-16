@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T08:39:34.451Z",
+ "fetched": "2026-12-16T21:09:30.470Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -16,55 +16,21 @@
     },
     {
      "name": "DSS25",
-     "az": 102,
-     "el": 39,
+     "az": 212,
+     "el": 25,
      "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "JNO",
-       "name": "Juno",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS26",
-     "az": 97,
-     "el": 30,
-     "up": [
-      {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 0,
-       "band": "X",
-       "power": 5
-      }
-     ],
      "down": [
       {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 3000000,
+       "sc": "BepiColombo",
+       "rate": 2731,
        "band": "X",
-       "power": -120
-      },
-      {
-       "sc": "Mars Express",
-       "rate": 262200,
-       "band": "X",
-       "power": -120
+       "power": -140
       }
      ],
      "targets": [
       {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": null,
-       "rtlt": null
-      },
-      {
-       "code": "MEX",
-       "name": "Mars Express",
+       "code": "BEPI",
+       "name": "BepiColombo",
        "km": null,
        "rtlt": null
       }
@@ -72,21 +38,65 @@
     },
     {
      "name": "DSS24",
-     "az": 97,
+     "az": 180,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS23",
+     "az": 188,
      "el": 30,
      "up": [
       {
-       "sc": "Mars Science Laboratory (Curiosity)",
+       "sc": "Parker Solar Probe",
        "rate": 0,
-       "band": "X",
+       "band": "S",
        "power": 18
       }
      ],
-     "down": [],
+     "down": [
+      {
+       "sc": "Parker Solar Probe",
+       "rate": 160.2,
+       "band": "X",
+       "power": -160
+      }
+     ],
      "targets": [
       {
-       "code": "MSL",
-       "name": "Mars Science Laboratory (Curiosity)",
+       "code": "SPP",
+       "name": "Parker Solar Probe",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS26",
+     "az": 175,
+     "el": 34,
+     "up": [
+      {
+       "sc": "SOHO",
+       "rate": 0,
+       "band": "S",
+       "power": 0.1
+      }
+     ],
+     "down": [
+      {
+       "sc": "SOHO",
+       "rate": 245800,
+       "band": "S",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "SOHO",
+       "name": "SOHO",
        "km": null,
        "rtlt": null
       }
@@ -98,43 +108,6 @@
    "id": "mdscc",
    "name": "Madrid, Spain",
    "dishes": [
-    {
-     "name": "DSS63",
-     "az": 261,
-     "el": 31,
-     "up": [
-      {
-       "sc": "Juno",
-       "rate": 0,
-       "band": "X",
-       "power": 18
-      }
-     ],
-     "down": [],
-     "targets": [
-      {
-       "code": "JNO",
-       "name": "Juno",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS53",
-     "az": 261,
-     "el": 31,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "JNO",
-       "name": "Juno",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
     {
      "name": "DSS55",
      "az": 0,
@@ -152,23 +125,59 @@
      "targets": []
     },
     {
-     "name": "DSS65",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
+     "name": "DSS54",
+     "az": 82,
+     "el": 42,
+     "up": [
+      {
+       "sc": "Roman Space Telescope",
+       "rate": 0,
+       "band": "S",
+       "power": 0.4
+      }
+     ],
+     "down": [
+      {
+       "sc": "Roman Space Telescope",
+       "rate": 780000,
+       "band": "S",
+       "power": -97
+      }
+     ],
+     "targets": [
+      {
+       "code": "RST",
+       "name": "Roman Space Telescope",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     },
     {
-     "name": "DSS54",
-     "az": 90,
+     "name": "DSS65",
+     "az": 80,
      "el": 90,
      "up": [],
      "down": [],
      "targets": [
       {
-       "code": "STA",
-       "name": "STEREO A",
+       "code": "MMS3",
+       "name": "MMS 3",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS53",
+     "az": 116,
+     "el": 42,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "JWST",
+       "name": "James Webb Space Telescope",
        "km": null,
        "rtlt": null
       }
@@ -181,22 +190,15 @@
    "name": "Canberra, Australia",
    "dishes": [
     {
-     "name": "DSS43",
-     "az": 218,
-     "el": 45,
+     "name": "DSS34",
+     "az": 321,
+     "el": 34,
      "up": [],
-     "down": [
-      {
-       "sc": "Voyager 2",
-       "rate": 160,
-       "band": "X",
-       "power": -160
-      }
-     ],
+     "down": [],
      "targets": [
       {
-       "code": "VGR2",
-       "name": "Voyager 2",
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
        "km": null,
        "rtlt": null
       }
@@ -204,68 +206,48 @@
     },
     {
      "name": "DSS35",
-     "az": 326,
-     "el": 54,
+     "az": 104,
+     "el": 34,
      "up": [
       {
-       "sc": "Korea Pathfinder Lunar Orbiter",
+       "sc": "Space Weather Follow On-Lagrange 1",
        "rate": 0,
        "band": "X",
-       "power": 0.2
+       "power": 0.1
       }
      ],
      "down": [
       {
-       "sc": "Korea Pathfinder Lunar Orbiter",
-       "rate": 8500000,
-       "band": "X",
-       "power": -95
-      },
-      {
-       "sc": "Korea Pathfinder Lunar Orbiter",
-       "rate": 8192,
+       "sc": "Space Weather Follow On-Lagrange 1",
+       "rate": 0,
        "band": "S",
-       "power": -110
+       "power": -130
       }
      ],
      "targets": [
       {
-       "code": "KPLO",
-       "name": "Korea Pathfinder Lunar Orbiter",
+       "code": "SWFO",
+       "name": "Space Weather Follow On-Lagrange 1",
        "km": null,
        "rtlt": null
       }
      ]
     },
     {
-     "name": "DSS34",
-     "az": 326,
-     "el": 54,
+     "name": "DSS43",
+     "az": 0,
+     "el": 90,
      "up": [],
      "down": [],
-     "targets": [
-      {
-       "code": "LRO",
-       "name": "Lunar Reconnaissance Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
+     "targets": []
     },
     {
      "name": "DSS36",
-     "az": 326,
-     "el": 54,
+     "az": 0,
+     "el": 90,
      "up": [],
      "down": [],
-     "targets": [
-      {
-       "code": "MMS2",
-       "name": "MMS 2",
-       "km": null,
-       "rtlt": null
-      }
-     ]
+     "targets": []
     }
    ]
   }

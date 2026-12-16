@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T08:39:34.787Z",
+ "fetched": "2026-12-16T21:09:30.629Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,138 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "bf7715ea3337",
+   "t": "Could Hungry Martian Microbes Be Breathing in the Red Planet's Thin Air?",
+   "url": "https://www.universetoday.com/articles/could-hungry-martian-microbes-be-breathing-in-the-red-planets-thin-air",
+   "site": "Universe Today",
+   "date": "2026-12-16T20:58:44.000Z",
+   "sum": "Follow the water. That has been the mantra of NASA’s search for life on Mars for decades. Rovers have driven through dried-up lakebeds and river deltas, looking for signs of life. So far, they have effectively found none. But, according to a new hypothesis in a paper available in preprint on arXiv from astrobiologist Jan Špaček, founder of IMPRESS Spaceworks and a researcher at the Foundation for Applied Molecular…",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "ef44b5379c10",
+   "t": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+   "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+   "site": "SpaceNews",
+   "date": "2026-12-16T19:02:39.000Z",
+   "sum": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centralized Power Conditioning Unit appeared first on SpaceNews.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "70e35e507419",
+   "t": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+   "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+   "site": "NASA",
+   "date": "2026-12-16T18:53:01.000Z",
+   "sum": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "1d892bd33be8",
+   "t": "OSIRIS-APEX Sees Earth from a Distance",
+   "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+   "site": "NASA",
+   "date": "2026-12-16T16:45:01.000Z",
+   "sum": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "c00359ea6920",
+   "t": "The Importance of Finding Carbon in a Prestellar Core",
+   "url": "https://www.universetoday.com/articles/the-importance-of-finding-carbon-in-a-prestellar-core",
+   "site": "Universe Today",
+   "date": "2026-12-16T16:37:19.000Z",
+   "sum": "For the first time, scientists have identified the large carbon-ring benzonitrile molecule in the contracting dense core where a new stellar system will be born. It's a proxy for benzene, which is important in the chain of carbon chemistry that eventually leads to carbon on planets like Earth.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "06baee304db5",
+   "t": "Solar Telescope Reveals Tiny Whirlpools on the Sun",
+   "url": "https://skyandtelescope.org/astronomy-news/solar-telescope-reveals-tiny-whirlpools-on-the-sun/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-16T16:15:46.000Z",
+   "sum": "Images from the Daniel K. Inouye Solar Telescope show whirls of plasma on the Sun, potentially heating the solar atmosphere. The post Solar Telescope Reveals Tiny Whirlpools on the Sun appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "de49e2f61cc0",
+   "t": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+   "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+   "site": "NASA",
+   "date": "2026-12-16T16:00:54.000Z",
+   "sum": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "b3f798a44693",
+   "t": "Science Release: Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
+   "url": "http://noirlab.edu/public/news/noirlab2632/",
+   "site": "NOIRLab",
+   "date": "2026-12-16T16:00:00.000Z",
+   "sum": "Using the Gemini South telescope in Chile, an international team of astronomers has discovered the most chemically pristine galaxy ever. Named UMP-DLA-1, this galaxy has a chemical composition consisting almost entirely of hydrogen and helium created in the Big Bang. This makes it the first galaxy of a brand-new category that can be probed to study how stars form in such chemically primitive environments.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "eca5cf12511e",
+   "t": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+   "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+   "site": "SpaceNews",
+   "date": "2026-12-16T15:00:00.000Z",
+   "sum": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared first on SpaceNews.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "af7e9de724f6",
+   "t": "Everyone's pivoting to military space—except this deep space startup",
+   "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+   "site": "Arstechnica",
+   "date": "2026-12-16T14:43:16.000Z",
+   "sum": "Can one build a profitable space company whose primary purpose is space exploration?",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "8b93f40c120b",
+   "t": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+   "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+   "site": "NASA",
+   "date": "2026-12-16T13:16:11.000Z",
+   "sum": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "b1c23290e0d8",
+   "t": "NASA’s Hubble Catches an Exploding Star",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+   "site": "NASA",
+   "date": "2026-12-16T13:06:22.000Z",
+   "sum": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "e9c6e3ffbd19",
    "t": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
@@ -741,26 +873,6 @@
    ]
   },
   {
-   "id": "4977f4b1ff91",
-   "t": "The Asteroids That Brought Water to Earth Created Their Own Carbon, Says Yale Study",
-   "url": "https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study",
-   "site": "Universe Today",
-   "date": "2026-12-10T22:28:16.000Z",
-   "sum": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon (elements crucial to the emergence of life) changed over time inside the asteroids that may have brought them to Earth.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "7584fbb9ce29",
-   "t": "Mars Has A Lot To Teach Us About Exoplanet Habitability",
-   "url": "https://www.universetoday.com/articles/mars-has-a-lot-to-teach-us-about-exoplanet-habitability",
-   "site": "Universe Today",
-   "date": "2026-12-10T19:25:03.000Z",
-   "sum": "When it comes finding habitable exoplanets, we're far more likely to come across marginally habitable worlds than we are worlds like Earth. Our planet has sustained habitable conditions for billions of years, and recovered from habitability-threatening conditions multiple times. Planets like Mars, that's experience marginal episodic habitability, must exist in greater numbers, and we can learn a lot from it.",
-   "desk": "missions",
-   "who": []
-  },
-  {
    "id": "79b319c300a9",
    "t": "Watch for Lunar Impact Flashes during the Geminid Meteor Shower",
    "url": "https://skyandtelescope.org/astronomy-news/watch-for-lunar-impact-flashes-during-the-geminid-meteor-shower/",
@@ -817,47 +929,16 @@
    ]
   },
   {
-   "id": "d033a644b84b",
-   "t": "A new test for Space Force acquisition",
-   "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-   "site": "SpaceNews",
-   "date": "2026-12-10T15:03:03.000Z",
-   "sum": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "dd260b05cd9a",
-   "t": "Two years after a near-death experience, Relativity Space is roaring back to life",
-   "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-   "site": "Arstechnica",
-   "date": "2026-12-10T15:00:00.000Z",
-   "sum": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "6ec42781c35d",
-   "t": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-   "site": "NASA",
-   "date": "2026-12-10T14:40:16.000Z",
-   "sum": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "776e1f2f5246",
    "t": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
    "site": "ESA",
    "date": "2026-12-10T09:40:00.000Z",
-   "sum": "From the ESA Blogs.",
+   "sum": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
    "desk": "missions",
    "who": [
-    "ESA"
+    "ESA",
+    "JAXA"
    ]
   },
   {
@@ -879,40 +960,6 @@
    "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "36e160fea776",
-   "t": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
-   "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/",
-   "site": "European Spaceflight",
-   "date": "2026-12-10T06:00:28.000Z",
-   "sum": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed drop test. The test resulted in the loss of a full-scale model of the reusable spacecraft in October. On 9 December, ESA published a summary of the preliminary […] The post ESA to Redesign Space Rider Recovery System Following Failed Drop Test appeared…",
-   "desk": "missions",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "cdd52ea9b09a",
-   "t": "A Wet Turnaround for the Four Corners",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-   "site": "NASA",
-   "date": "2026-12-10T05:01:00.000Z",
-   "sum": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "72279897fa7d",
-   "t": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
-   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-10T02:03:43.000Z",
-   "sum": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
   },
   {
    "id": "49136cdf34e9",
@@ -959,53 +1006,6 @@
    "who": [
     "ESA",
     "JAXA"
-   ]
-  },
-  {
-   "id": "6016062781d8",
-   "t": "NASA's Europa Clipper Flies Past Earth On Way to Jupiter",
-   "url": "https://skyandtelescope.org/astronomy-news/nasas-europa-clipper-flies-past-earth-on-way-to-jupiter/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-03T14:00:00.000Z",
-   "sum": "NASA’s massive Europa Clipper spacecraft zooms past Earth en route to Jupiter's icy moon Europa. The post NASA's Europa Clipper Flies Past Earth On Way to Jupiter appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "a95398b28961",
-   "t": "Gaia unveils two-billion-star map of our galaxy and beyond",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "site": "ESA",
-   "date": "2026-12-02T09:00:00.000Z",
-   "sum": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
-   "desk": "missions",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "c3022f3abc62",
-   "t": "Organization Release: Exploring the Hidden Universe",
-   "url": "http://noirlab.edu/public/news/noirlab2630/",
-   "site": "NOIRLab",
-   "date": "2026-12-01T21:30:00.000Z",
-   "sum": "The night sky holds far more than our eyes can see. Stars emerge inside clouds of dust, stellar explosions leave behind extraordinary remnants, and colliding galaxies trigger new generations of stars. Using previously unreleased images from NSF NOIRLab, funded by the U.S. National Science Foundation, Exploring the Hidden Universe invites students, educators, and curious explorers to discover these cosmic stories…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "96882d792a27",
-   "t": "ESO statement on approval of launch of one million space data centres",
-   "url": "https://www.eso.org/public/news/eso2614/",
-   "site": "ESO",
-   "date": "2026-11-26T17:00:00.000Z",
-   "sum": "On 25 November, the Federal Communications Commission (FCC), a US federal agency, announced that it has authorised SpaceX to deploy a constellation of one million satellites for data centres in space.",
-   "desk": "launch",
-   "who": [
-    "SpaceX",
-    "ESO"
    ]
   }
  ]
