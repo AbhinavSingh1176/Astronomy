@@ -1,31 +1,7 @@
 {
- "fetched": "2026-12-17T06:00:00.484Z",
+ "fetched": "2026-12-17T13:18:24.252Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-   "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T06:19:16.000Z",
-   "win": [
-    "2026-12-17T02:21:00.000Z",
-    "2026-12-17T06:21:00.000Z"
-   ],
-   "prec": "Second",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "USSF-491",
-   "mtype": "Government/Top Secret",
-   "orbit": "Low Earth Orbit",
-   "desc": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space…",
-   "pad": "Space Launch Complex 4E",
-   "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
    "name": "Ariane 62 | Metop-SG B1",
@@ -961,9 +937,57 @@
    "loc": "Wallops Flight Facility, Virginia, USA",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
+   "name": "Epsilon S | Demo Flight",
+   "net": "2027-02-01T03:30:00.000Z",
+   "win": [
+    "2027-02-01T03:30:00.000Z",
+    "2027-02-01T08:00:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "Japan Aerospace Exploration Agency",
+   "ptype": "Government",
+   "country": "JP",
+   "rocket": "Epsilon S",
+   "mission": "Demo Flight",
+   "mtype": "Test Flight",
+   "orbit": "Sun-Synchronous Orbit",
+   "desc": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
+   "pad": "Mu Center",
+   "loc": "Uchinoura Space Center, Japan",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
+  {
+   "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+   "name": "Falcon 9 Block 5 | USSF-491",
+   "net": "2026-12-17T06:19:16.000Z",
+   "win": [
+    "2026-12-17T02:21:00.000Z",
+    "2026-12-17T06:21:00.000Z"
+   ],
+   "prec": "Second",
+   "status": "Success",
+   "statusName": "Launch Successful",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "USSF-491",
+   "mtype": "Government/Top Secret",
+   "orbit": "Low Earth Orbit",
+   "desc": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space…",
+   "pad": "Space Launch Complex 4E",
+   "loc": "Vandenberg SFB, CA, USA",
+   "fail": null,
+   "url": null
+  },
   {
    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
    "name": "Electron | Blizzard",
@@ -1417,30 +1441,6 @@
    "desc": "The Yaogan 50-04 is a Chinese military “remote sensing” satellite of unknown purposes.",
    "pad": "Launch Complex 9A",
    "loc": "Taiyuan Satellite Launch Center, People's Republic of China",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "2093e4fc-ac8c-4296-a1b5-deececee6a72",
-   "name": "Electron | Night Owls Never Sleep (StriX Launch 14)",
-   "net": "2026-11-27T00:15:00.000Z",
-   "win": [
-    "2026-11-27T00:00:00.000Z",
-    "2026-11-27T01:00:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "NZ",
-   "rocket": "Electron",
-   "mission": "Night Owls Never Sleep (StriX Launch 14)",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "Synthetic aperture radar satellite for Japanese Earth imaging company Synspective.",
-   "pad": "Rocket Lab Launch Complex 1B",
-   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null
   }

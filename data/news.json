@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T06:00:00.074Z",
+ "fetched": "2026-12-17T13:18:23.330Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,16 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "784046702c74",
+   "t": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
+   "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
+   "site": "European Spaceflight",
+   "date": "2026-12-17T05:50:01.000Z",
+   "sum": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information before resuming. In a 16 December announcement, ICEYE explained that CONSOB had suspended its review for up to 15 calendar days. The company did not […] The post Italian Regulator Suspends Review of…",
+   "desk": "launch",
+   "who": []
+  },
   {
    "id": "f6bcb487265c",
    "t": "Terra’s Parting Shot",
@@ -897,16 +907,6 @@
    "who": [
     "ISRO"
    ]
-  },
-  {
-   "id": "fa137b935aaf",
-   "t": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
-   "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-11T02:11:23.000Z",
-   "sum": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
-   "desk": "launch",
-   "who": []
   },
   {
    "id": "79b319c300a9",
