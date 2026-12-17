@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T13:18:22.601Z",
+ "fetched": "2026-12-17T22:11:15.321Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -15,29 +15,37 @@
      "targets": []
     },
     {
+     "name": "DSS23",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
      "name": "DSS24",
-     "az": 201,
-     "el": 65,
+     "az": 193,
+     "el": 33,
      "up": [
       {
-       "sc": "Mars Reconnaissance Orbiter",
+       "sc": "SOHO",
        "rate": 0,
-       "band": "X",
-       "power": 5
+       "band": "S",
+       "power": 1.7
       }
      ],
      "down": [
       {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 3000000,
-       "band": "X",
+       "sc": "SOHO",
+       "rate": 245800,
+       "band": "S",
        "power": -120
       }
      ],
      "targets": [
       {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
+       "code": "SOHO",
+       "name": "SOHO",
        "km": null,
        "rtlt": null
       }
@@ -45,55 +53,28 @@
     },
     {
      "name": "DSS25",
-     "az": 201,
-     "el": 65,
-     "up": [],
-     "down": [
-      {
-       "sc": "Mars Express",
-       "rate": 262200,
-       "band": "X",
-       "power": -120
-      },
-      {
-       "sc": "Trace Gas Orbiter",
-       "rate": 1250000,
-       "band": "X",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "MEX",
-       "name": "Mars Express",
-       "km": null,
-       "rtlt": null
-      },
-      {
-       "code": "TGO",
-       "name": "Trace Gas Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS23",
-     "az": 201,
-     "el": 65,
+     "az": 218,
+     "el": 16,
      "up": [
       {
-       "sc": "Mars 2020 (Perseverance)",
+       "sc": "IMAP",
        "rate": 0,
-       "band": "S",
-       "power": 17
+       "band": "X",
+       "power": 2
       }
      ],
-     "down": [],
+     "down": [
+      {
+       "sc": "IMAP",
+       "rate": 714300,
+       "band": "X",
+       "power": -110
+      }
+     ],
      "targets": [
       {
-       "code": "M20",
-       "name": "Mars 2020 (Perseverance)",
+       "code": "IMAP",
+       "name": "IMAP",
        "km": null,
        "rtlt": null
       }
@@ -103,12 +84,50 @@
      "name": "DSS26",
      "az": 180,
      "el": 90,
-     "up": [],
-     "down": [],
+     "up": [
+      {
+       "sc": "SRBB",
+       "rate": 0,
+       "band": "X",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "SRBB",
+       "rate": 2000000,
+       "band": "X",
+       "power": -100
+      },
+      {
+       "sc": "SRJT",
+       "rate": 2000000,
+       "band": "X",
+       "power": -100
+      },
+      {
+       "sc": "SRSP",
+       "rate": 2000000,
+       "band": "X",
+       "power": -100
+      }
+     ],
      "targets": [
       {
-       "code": "LUCY",
-       "name": "Lucy",
+       "code": "SRBB",
+       "name": "SRBB",
+       "km": null,
+       "rtlt": null
+      },
+      {
+       "code": "SRJT",
+       "name": "SRJT",
+       "km": null,
+       "rtlt": null
+      },
+      {
+       "code": "SRSP",
+       "name": "SRSP",
        "km": null,
        "rtlt": null
       }
@@ -137,36 +156,42 @@
      "targets": []
     },
     {
-     "name": "DSS65",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS63",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
      "name": "DSS54",
-     "az": 0,
-     "el": 90,
+     "az": 257,
+     "el": 34,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "CAPS",
+       "name": "CAPSTONE",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS65",
+     "az": 46,
+     "el": 41,
      "up": [],
      "down": [],
      "targets": []
     },
     {
      "name": "DSS53",
-     "az": 0,
+     "az": 90,
      "el": 90,
      "up": [],
      "down": [],
-     "targets": []
+     "targets": [
+      {
+       "code": "RST",
+       "name": "Roman Space Telescope",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     }
    ]
   },
@@ -175,43 +200,58 @@
    "name": "Canberra, Australia",
    "dishes": [
     {
-     "name": "DSS34",
-     "az": 247,
-     "el": 16,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
      "name": "DSS36",
-     "az": 9,
-     "el": 43,
+     "az": 299,
+     "el": 22,
      "up": [
       {
-       "sc": "James Webb Space Telescope",
+       "sc": "Psyche",
        "rate": 0,
        "band": "S",
-       "power": 0.1
+       "power": 18
       }
      ],
      "down": [
       {
-       "sc": "James Webb Space Telescope",
-       "rate": 28000000,
-       "band": "K",
-       "power": -91
-      },
+       "sc": "Psyche",
+       "rate": 0,
+       "band": "X",
+       "power": -150
+      }
+     ],
+     "targets": [
       {
-       "sc": "James Webb Space Telescope",
-       "rate": 40000,
-       "band": "S",
+       "code": "PSYC",
+       "name": "Psyche",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS34",
+     "az": 306,
+     "el": 25,
+     "up": [
+      {
+       "sc": "Mars Reconnaissance Orbiter",
+       "rate": 0,
+       "band": "X",
+       "power": 4.9
+      }
+     ],
+     "down": [
+      {
+       "sc": "Mars Reconnaissance Orbiter",
+       "rate": 3000000,
+       "band": "X",
        "power": -120
       }
      ],
      "targets": [
       {
-       "code": "JWST",
-       "name": "James Webb Space Telescope",
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
        "km": null,
        "rtlt": null
       }
@@ -219,25 +259,40 @@
     },
     {
      "name": "DSS43",
-     "az": 17,
-     "el": 88,
+     "az": 55,
+     "el": 22,
      "up": [
       {
-       "sc": "Europa Clipper",
+       "sc": "Voyager 1",
        "rate": 0,
        "band": "S",
-       "power": 0
+       "power": 100
       }
      ],
-     "down": [],
+     "down": [
+      {
+       "sc": "Voyager 1",
+       "rate": 40,
+       "band": "X",
+       "power": -160
+      }
+     ],
      "targets": [
       {
-       "code": "EURC",
-       "name": "Europa Clipper",
+       "code": "VGR1",
+       "name": "Voyager 1",
        "km": null,
        "rtlt": null
       }
      ]
+    },
+    {
+     "name": "DSS35",
+     "az": 6,
+     "el": 87,
+     "up": [],
+     "down": [],
+     "targets": []
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T13:18:23.330Z",
+ "fetched": "2026-12-17T22:11:15.944Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,115 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "60acdd43aee3",
+   "t": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
+   "url": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
+   "site": "Universe Today",
+   "date": "2026-12-17T20:39:47.000Z",
+   "sum": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They’re often depicted that way in videos, and for the bigger examples of them in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned Two-meter…",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "ffc246fef499",
+   "t": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+   "url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-17T19:47:35.000Z",
+   "sum": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "f24ce8b102b3",
+   "t": "ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace",
+   "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
+   "site": "European Spaceflight",
+   "date": "2026-12-17T19:31:18.000Z",
+   "sum": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket builder since its founding in 2022. In a 15 December announcement, ArianeGroup confirmed that the appointment would take effect immediately and that Caroline Arnoux, director of Arianespace’s Ariane Business Unit, would serve as the company’s […] The post ArianeGroup…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "6399099da843",
+   "t": "These SMBH Are Really Close Together and Could Merge in 2 Billion Years",
+   "url": "https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years",
+   "site": "Universe Today",
+   "date": "2026-12-17T18:43:50.000Z",
+   "sum": "After years of observations, astronomers working with NASA's Chandra X-ray Observatory have confirmed something that was only hinted at. They've found a pair of SMBH of about 10 million solar masses each that are only about 570 light years apart. They were observed when the Universe was only about 2 billion years old.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "f02bab97cd28",
+   "t": "Using space to fix the weather forecast with Rei Goffer",
+   "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+   "site": "SpaceNews",
+   "date": "2026-12-17T18:31:12.000Z",
+   "sum": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews.",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "c2ad49231e8f",
+   "t": "Northern Coalsack Nebula",
+   "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+   "site": "NASA",
+   "date": "2026-12-17T17:13:58.000Z",
+   "sum": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
+   "desk": "missions",
+   "who": [
+    "NASA",
+    "ESA"
+   ]
+  },
+  {
+   "id": "6647ef55655b",
+   "t": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "site": "NASA",
+   "date": "2026-12-17T16:52:46.000Z",
+   "sum": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "62509a7a4394",
+   "t": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+   "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+   "site": "SpaceNews",
+   "date": "2026-12-17T16:00:00.000Z",
+   "sum": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […] The post Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem appeared first on SpaceNews.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "98ab83432229",
+   "t": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
+   "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+   "site": "SpaceNews",
+   "date": "2026-12-17T15:52:56.000Z",
+   "sum": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission appeared first on SpaceNews.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "e28cb7e82e41",
+   "t": "The Hubble Probes a Dark Nebula and Finds frEGGs",
+   "url": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
+   "site": "Universe Today",
+   "date": "2026-12-17T15:50:43.000Z",
+   "sum": "We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated. They're called dark nebulae because their thick gas and dust block light. The Hubble examined one part of the dark Northern Coalsack Nebula and found a pair of free-floating Evaporating Gaseous Globules, or frEGGs. frEGGs are dense clumps of gas and dust that are able to withstand the stellar winds and…",
+   "desk": "missions",
+   "who": []
+  },
   {
    "id": "784046702c74",
    "t": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
@@ -769,38 +878,6 @@
    ]
   },
   {
-   "id": "6038685fe7f6",
-   "t": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
-   "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-12T03:58:54.000Z",
-   "sum": "Tonight the Senate approved the House-passed Continuing Resolution (CR) to fund the government through March 19, 2027. The bill was held up most of the day by Sen. Rick Scott […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "2dd4d198ed70",
-   "t": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
-   "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
-   "site": "Universe Today",
-   "date": "2026-12-12T02:05:59.000Z",
-   "sum": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa — but there's much, much more to come.",
-   "desk": "missions",
-   "who": [
-    "CNSA"
-   ]
-  },
-  {
-   "id": "36483b33ea67",
-   "t": "What comes next for the Space Development Agency",
-   "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
-   "site": "SpaceNews",
-   "date": "2026-12-12T01:10:18.000Z",
-   "sum": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews.",
-   "desk": "policy",
-   "who": []
-  },
-  {
    "id": "7c9047acc5f9",
    "t": "Organization Release: DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
    "url": "http://noirlab.edu/public/news/noirlab2631/",
@@ -809,18 +886,6 @@
    "sum": "NSF–DOE Vera C. Rubin Observatory was officially inaugurated today at its mountaintop site in Chile, celebrating a major milestone for the international effort behind the observatory and its decade-long survey of the southern sky. The celebration of recent successes includes the discovery of almost 50,000 new asteroids.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "31c73558b44a",
-   "t": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
-   "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/",
-   "site": "NASA",
-   "date": "2026-12-11T21:39:41.000Z",
-   "sum": "NASA’s historic Artemis II mission, which took place in April 2026, flew astronauts around the Moon for the first time since NASA’s Apollo program ended more than fifty years ago. These crew members included NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch and CSA (Canadian Space Agency) astronaut Jeremy Hansen. But the astronauts were […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "88202fa1624e",
@@ -833,18 +898,6 @@
    "who": []
   },
   {
-   "id": "ca0ca932a416",
-   "t": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-   "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-   "site": "Arstechnica",
-   "date": "2026-12-11T20:07:30.000Z",
-   "sum": "Voyager 1 is now more than one light-day from Earth.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "f0c3bc827676",
    "t": "Did Astronomers Just Find Three Exomoons?",
    "url": "https://skyandtelescope.org/astronomy-news/did-astronomers-just-find-three-exomoons/",
@@ -852,28 +905,6 @@
    "date": "2026-12-11T18:05:09.000Z",
    "sum": "After peering deep into the star-forming region of Orion, astronomers have found three potential moons orbiting another world. The post Did Astronomers Just Find Three Exomoons? appeared first on Sky & Telescope.",
    "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "9e5444333663",
-   "t": "The Roman's Detailed View of a Changing Galaxy",
-   "url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
-   "site": "Universe Today",
-   "date": "2026-12-11T17:09:18.000Z",
-   "sum": "NASA's Nancy Grace Roman Space Telescope is living up to expectations. It was planned as a 'wide, fast, and deep' observatory that would require only few hours to gather detailed images that other telescopes would need months of observation time to capture. One of its first images, of the merging Fornax A galaxy, proves the point.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "acad16d4a3b0",
-   "t": "Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet",
-   "url": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet",
-   "site": "Universe Today",
-   "date": "2026-12-11T14:29:30.000Z",
-   "sum": "The Europa Clipper has completed its gravity-assist maneuvers and is now on its way to the Jovian system to study the icy ocean moon Europa. It captured images of Earth during its last flyby a few days ago. It was an opportunity for the spacecraft to test its instruments.",
-   "desk": "missions",
    "who": []
   },
   {
@@ -885,28 +916,6 @@
    "sum": "It's Geminid meteor weekend. The Summer Triangle and wintry Sirius are visible at the same time on opposite sides of the sky... if your timing is right. Jupiter and Mars rise in late evening and shine high by dawn. The post This Week's Sky at a Glance, December 11 – 20 appeared first on Sky & Telescope.",
    "desk": "missions",
    "who": []
-  },
-  {
-   "id": "492fa6716201",
-   "t": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
-   "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
-   "site": "European Spaceflight",
-   "date": "2026-12-11T06:00:47.000Z",
-   "sum": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has expressed support for Finnish satellite operator ICEYE’s interest in acquiring Avio and ruled out launching a competing bid. In a 10 December announcement, Leonardo confirmed that its […] The post Leonardo to Boost Stake in Italian Rocket Builder Avio From…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "6448501698f9",
-   "t": "Twin Cyclones, Opposite Spin",
-   "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-   "site": "NASA",
-   "date": "2026-12-11T05:00:00.000Z",
-   "sum": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-   "desk": "other",
-   "who": [
-    "ISRO"
-   ]
   },
   {
    "id": "79b319c300a9",
@@ -996,18 +1005,6 @@
    "who": [
     "ESA",
     "JAXA"
-   ]
-  },
-  {
-   "id": "a95398b28961",
-   "t": "Gaia unveils two-billion-star map of our galaxy and beyond",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "site": "ESA",
-   "date": "2026-12-02T09:00:00.000Z",
-   "sum": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
-   "desk": "missions",
-   "who": [
-    "ESA"
    ]
   }
  ]
