@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-16T21:09:31.055Z",
+ "fetched": "2026-12-17T06:00:00.484Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T04:16:56.000Z",
+   "net": "2026-12-17T06:19:16.000Z",
    "win": [
     "2026-12-17T02:21:00.000Z",
     "2026-12-17T06:21:00.000Z"
@@ -967,14 +967,14 @@
   {
    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
    "name": "Electron | Blizzard",
-   "net": "2026-12-16T20:40:00.000Z",
+   "net": "2026-12-16T20:39:00.000Z",
    "win": [
     "2026-12-16T17:30:00.000Z",
     "2026-12-16T23:15:00.000Z"
    ],
    "prec": "Minute",
-   "status": "In Flight",
-   "statusName": "Launch in Flight",
+   "status": "Deployed",
+   "statusName": "Payload Deployed",
    "provider": "Rocket Lab",
    "ptype": "Commercial",
    "country": "US",

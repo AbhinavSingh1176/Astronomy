@@ -2,6 +2,105 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-26153",
+   "arxiv": "2612.26153",
+   "t": "The spatio-temporal architecture of young stars across the Local Bubble: A statistical 3D analysis",
+   "by": "Marco Tarantino, Loredana Prisinzano, Radu S. Stoica and 4 others",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "cat": "astro-ph.GA",
+   "status": "Accepted for publication in A&A. 27 pages, 17 figures, 10 tables",
+   "url": "https://arxiv.org/abs/2612.26153",
+   "one": "A definitive test requires the kinematics of the shell population across its full age range.",
+   "q": "Whether recent star formation near the Sun was triggered by the expansion of the Local Bubble (LB), or originated in pre-existing clouds later modulated by the bubble, remains debated. We investigate the spatio-temporal architecture of young stars across the LB and test whether it is consistent with star formation triggered in situ as the expanding LB sweeps up and compresses shell gas.",
+   "how": "We analyse over 190000 candidate young stars from Gaia EDR3, classifying 676 clusters by their internal age distributions into a young (YP) and an intermediate-age (IAP) population.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "For the YP (134 clusters, 98254 stars), we infer interior, shell and outside LB membership from a dust-based model via Monte Carlo propagation of distance and shell-boundary uncertainties, perform directional hotspot analyses relative to complete spatial randomness, and compare age distributions across regions."
+    ],
+    [
+     "From the abstract (2)",
+     "The YP is non-uniform with respect to the LB geometry: 96.29+/-0.14% of interior and 95.12+/-0.35% of shell stars lie within a few stable hotspot sectors."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [],
+   "links": [
+    "obj:local-bubble",
+    "canon:gaia-2016"
+   ]
+  },
+  {
+   "id": "2612-25669",
+   "arxiv": "2612.25669",
+   "t": "Support for sub-Neptune Cool Dayside Temperatures: The Null Detection of an Eclipse of GJ 3470b with JWST",
+   "by": "Laura Flagg, Jake D. Turner, Ray Jayawardhana and 15 others",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "cat": "astro-ph.EP",
+   "status": "accepted to AJ; 18 pages",
+   "url": "https://arxiv.org/abs/2612.25669",
+   "one": "In this paper, we report on the analysis of its emission spectrum, obtained with NIRSpec G395H on JWST.",
+   "q": "Warm sub-Neptunes are an interesting class of exoplanets whose atmospheric chemistry can be well-studied with the James Webb Space Telescope (JWST). Recent observations with JWST of such planets have clarified some issues, but have also raised new questions.",
+   "how": "After calculating orbital parameters based on new TESS data of the system and confirming that we did not miss the eclipse due to the timing of our JWST observations, we set a 2σ upper limit of 600 K on the blackbody temperature based on the null detection. Based on these findings and comparisons to similar planets, we discuss the potential characteristics of GJ 3470 b's atmosphere, such as the presence of aerosols --- and what that may mean for the atmospheres of other warm sub-Neptunes.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "GJ 3470 b is a prominent example of a warm sub-Neptune."
+    ],
+    [
+     "From the abstract (2)",
+     "We also analyze archival data at both 3.6 and 4.5 μm from the IRAC instrument on the Spitzer Space Telescope independently, and find that planetary emission may be weaker than previously reported."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "spectrum"
+   ],
+   "links": [
+    "obj:neptune",
+    "obj:jwst",
+    "canon:mayor-queloz-1995"
+   ]
+  },
+  {
+   "id": "2612-26082",
+   "arxiv": "2612.26082",
+   "t": "A Fast Radio Burst Associated to a 29th Magnitude Host Galaxy by JWST: Implications for FRB Progenitors",
+   "by": "Adam T. Deller, Themiya Nanayakkara, Alexa C. Gordon and 16 others",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "cat": "astro-ph.HE",
+   "status": "12 pages, 4 figures, 1 table. Submitted to ApJL",
+   "url": "https://arxiv.org/abs/2612.26082",
+   "one": "Within the plausible redshift range given the properties of the FRB and host (z=1.41_-0.25^+0.21), however, it must be an extremely low luminosity dwarf galaxy (lower than any other known host of a non-repeating FRB), and we discuss implications for the…",
+   "q": "Detected by the Australian Square Kilometre Array Pathfinder in 2021, FRB 20210912A is a fast radio burst whose dispersion measure of 1234 pc cm⁻³ places its host galaxy at a redshift of z ≲ 1.8. However, despite a precise localization and very deep optical/near-infrared follow-up (R>26.7 mag, K>24.9 mag), no host could be identified from ground-based imaging.",
+   "how": "Its temporal-polarimetric features are both strikingly similar to those of an otherwise unrelated source (FRB 20181112A) and compatible with widely applied models for neutron star emission, which gave rise to a prediction (based on the known redshift of FRB 20181112A) that FRB~20210912A should have originated at a redshift of z~1.33, well within the plausible range allowed by the burst dispersion measure. In this paper, we present JWST/NIRCam imaging that reveals an extremely faint (29th magnitude) galaxy coincident with its location, which is confidently associated as the FRB host.",
+   "found": [
+    [
+     "From the abstract",
+     "In deep JWST/NIRSpec spectroscopy of this host galaxy, no significant (>3σ) features are visible, and the host's spectroscopic redshift remains unconfirmed."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "dispersion-measure",
+    "fast-radio-burst",
+    "magnitude",
+    "neutron-star"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
    "id": "2612-25044",
    "arxiv": "2612.25044",
    "t": "A Handful of Supernovae Cannot Close the Hubble Tension",

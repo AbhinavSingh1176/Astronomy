@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T21:09:30.470Z",
+ "fetched": "2026-12-17T05:59:59.404Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -15,9 +15,173 @@
      "targets": []
     },
     {
+     "name": "DSS23",
+     "az": 205,
+     "el": 43,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
      "name": "DSS25",
-     "az": 212,
-     "el": 25,
+     "az": 267,
+     "el": 22,
+     "up": [
+      {
+       "sc": "CAPSTONE",
+       "rate": 0,
+       "band": "X",
+       "power": 2
+      }
+     ],
+     "down": [
+      {
+       "sc": "CAPSTONE",
+       "rate": 256000,
+       "band": "X",
+       "power": -150
+      }
+     ],
+     "targets": [
+      {
+       "code": "CAPS",
+       "name": "CAPSTONE",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mdscc",
+   "name": "Madrid, Spain",
+   "dishes": [
+    {
+     "name": "DSS63",
+     "az": 222,
+     "el": 57,
+     "up": [
+      {
+       "sc": "Juno",
+       "rate": 0,
+       "band": "X",
+       "power": 17
+      }
+     ],
+     "down": [
+      {
+       "sc": "Juno",
+       "rate": 22000,
+       "band": "X",
+       "power": -120
+      }
+     ],
+     "targets": [
+      {
+       "code": "JNO",
+       "name": "Juno",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS65",
+     "az": 203,
+     "el": 59,
+     "up": [
+      {
+       "sc": "Trace Gas Orbiter",
+       "rate": 0,
+       "band": "S",
+       "power": 10
+      }
+     ],
+     "down": [
+      {
+       "sc": "Mars Reconnaissance Orbiter",
+       "rate": 3000000,
+       "band": "X",
+       "power": -110
+      },
+      {
+       "sc": "Trace Gas Orbiter",
+       "rate": 1250000,
+       "band": "X",
+       "power": -120
+      }
+     ],
+     "targets": [
+      {
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": null,
+       "rtlt": null
+      },
+      {
+       "code": "TGO",
+       "name": "Trace Gas Orbiter",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS55",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS56",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS53",
+     "az": 137,
+     "el": 26,
+     "up": [
+      {
+       "sc": "STEREO A",
+       "rate": 0,
+       "band": "S",
+       "power": 10
+      }
+     ],
+     "down": [
+      {
+       "sc": "STEREO A",
+       "rate": 480000,
+       "band": "X",
+       "power": -120
+      }
+     ],
+     "targets": [
+      {
+       "code": "STA",
+       "name": "STEREO A",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdscc",
+   "name": "Canberra, Australia",
+   "dishes": [
+    {
+     "name": "DSS34",
+     "az": 261,
+     "el": 30,
      "up": [],
      "down": [
       {
@@ -37,33 +201,11 @@
      ]
     },
     {
-     "name": "DSS24",
-     "az": 180,
+     "name": "DSS35",
+     "az": 0,
      "el": 90,
      "up": [],
      "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS23",
-     "az": 188,
-     "el": 30,
-     "up": [
-      {
-       "sc": "Parker Solar Probe",
-       "rate": 0,
-       "band": "S",
-       "power": 18
-      }
-     ],
-     "down": [
-      {
-       "sc": "Parker Solar Probe",
-       "rate": 160.2,
-       "band": "X",
-       "power": -160
-      }
-     ],
      "targets": [
       {
        "code": "SPP",
@@ -74,14 +216,29 @@
      ]
     },
     {
-     "name": "DSS26",
-     "az": 175,
-     "el": 34,
+     "name": "DSS43",
+     "az": 234,
+     "el": 50,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "GBRA",
+       "name": "Ground Based Radio Astronomy",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS36",
+     "az": 287,
+     "el": 56,
      "up": [
       {
        "sc": "SOHO",
        "rate": 0,
-       "band": "S",
+       "band": "X",
        "power": 0.1
       }
      ],
@@ -101,153 +258,6 @@
        "rtlt": null
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "mdscc",
-   "name": "Madrid, Spain",
-   "dishes": [
-    {
-     "name": "DSS55",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS56",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS54",
-     "az": 82,
-     "el": 42,
-     "up": [
-      {
-       "sc": "Roman Space Telescope",
-       "rate": 0,
-       "band": "S",
-       "power": 0.4
-      }
-     ],
-     "down": [
-      {
-       "sc": "Roman Space Telescope",
-       "rate": 780000,
-       "band": "S",
-       "power": -97
-      }
-     ],
-     "targets": [
-      {
-       "code": "RST",
-       "name": "Roman Space Telescope",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS65",
-     "az": 80,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "MMS3",
-       "name": "MMS 3",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS53",
-     "az": 116,
-     "el": 42,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "JWST",
-       "name": "James Webb Space Telescope",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cdscc",
-   "name": "Canberra, Australia",
-   "dishes": [
-    {
-     "name": "DSS34",
-     "az": 321,
-     "el": 34,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS35",
-     "az": 104,
-     "el": 34,
-     "up": [
-      {
-       "sc": "Space Weather Follow On-Lagrange 1",
-       "rate": 0,
-       "band": "X",
-       "power": 0.1
-      }
-     ],
-     "down": [
-      {
-       "sc": "Space Weather Follow On-Lagrange 1",
-       "rate": 0,
-       "band": "S",
-       "power": -130
-      }
-     ],
-     "targets": [
-      {
-       "code": "SWFO",
-       "name": "Space Weather Follow On-Lagrange 1",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS43",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS36",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
     }
    ]
   }
