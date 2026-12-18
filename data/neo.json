@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T05:30:26.492Z",
+ "fetched": "2026-12-18T12:55:10.596Z",
  "source": "NASA/JPL CNEOS close-approach data",
  "note": "Sizes are a range from brightness alone (albedo 0.25 to 0.05).",
  "items": [
@@ -25,6 +25,18 @@
    "size": [
     16,
     35
+   ]
+  },
+  {
+   "des": "2026 YT",
+   "when": "2026-12-18T07:02:00Z",
+   "au": 0.0286908154354171,
+   "ld": 11.17,
+   "kms": 8.48616064094159,
+   "h": 25.85,
+   "size": [
+    18,
+    40
    ]
   },
   {

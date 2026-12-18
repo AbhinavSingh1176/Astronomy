@@ -1,7 +1,19 @@
 {
- "fetched": "2026-12-16T08:39:34.162Z",
+ "fetched": "2026-12-18T12:55:10.421Z",
  "source": "NASA Astronomy Picture of the Day (science.nasa.gov/apod)",
  "days": [
+  {
+   "date": "2026-12-18",
+   "title": "Candidate GRB Lens Pair",
+   "text": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA 's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRB s -- again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato -- who found the pair using AI -- is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed. If so, this would be the first clear case for the gravitational lensing of GRBs, although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe. Tomorrow's picture: open space",
+   "media": "image",
+   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
+   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
+   "thumb": null,
+   "credit": null,
+   "by": "NASA, Fermi Mission, Swift Mission; h/t: D. Palmer",
+   "page": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+  },
   {
    "date": "2026-12-16",
    "title": "LBN 777: the Baby Eagle Nebula",
@@ -157,18 +169,6 @@
    "credit": "Assembly/Processing - Rolf Olsen, Data - Voyager 2, NASA Planetary Data System",
    "by": "Assembly/Processing - Rolf Olsen, Data - Voyager 2, NASA Planetary Data System",
    "page": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/"
-  },
-  {
-   "date": "2026-11-20",
-   "title": "V-G-R",
-   "text": "On November 17, fans of interstellar spaceflight around planet Earth were invited to shine a message into the night sky. Traced by a flashlight beam switched on and off, the dashes and dots of a Morse code message captured in this time exposure from the Emirates Astronomical Observatory are read V-G-R. That's a call sign for the Voyager 1 spacecraft currently in interstellar space some 26 billion kilometers away. How long did it take the message to reach humanity's most distant interstellar spacecraft? Traveling at the speed of light, the answer is one day. In fact, the Voyager 1 spacecraft was confirmed to reach its one light-day distance milestone on November 18, at 10:16:07 UTC, nearly 50 years after launch in 1977. For extra credit, fans of math can calculate that at one light-day per 50 years, Voyager 1 will reach its one light-year (365 light-days) distance milestone in about 18,250 years. Tomorrow's picture: cruising",
-   "media": "image",
-   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/IMG_4364N_Kyriazis.jpg?w=2048&h=2048&fit=clip",
-   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/IMG_4364N_Kyriazis.jpg",
-   "thumb": null,
-   "credit": "Apostolos Kyriazis",
-   "by": "Apostolos Kyriazis",
-   "page": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/"
   }
  ]
 }

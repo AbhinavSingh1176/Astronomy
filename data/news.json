@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T05:30:27.415Z",
+ "fetched": "2026-12-18T12:55:11.394Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,71 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "41ba6ab6a94e",
+   "t": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+   "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+   "site": "Arstechnica",
+   "date": "2026-12-18T12:00:01.000Z",
+   "sum": "\"Could there be a spot that could do that without putting the population at risk?\"",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "81fc97f60ea7",
+   "t": "Ancient star with unique chemistry gives clues about first stars in the Universe",
+   "url": "https://www.eso.org/public/news/eso2616/",
+   "site": "ESO",
+   "date": "2026-12-18T11:00:00.000Z",
+   "sum": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before.…",
+   "desk": "astronomy",
+   "who": [
+    "ESO"
+   ]
+  },
+  {
+   "id": "bde159f32207",
+   "t": "This Week's Sky at a Glance, December 18 – 27",
+   "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-18T10:07:00.000Z",
+   "sum": "The first-quarter Moon passes Saturn in the evening sky. Orion climbs; Sirius flashes. And in coming days the Moon, Jupiter, Mars, and Regulus will line up late at night. The post This Week's Sky at a Glance, December 18 – 27 appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "7ac3820801da",
+   "t": "Perseverance Update: The Martian Graffiti Artist",
+   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "site": "NASA",
+   "date": "2026-12-18T06:12:30.000Z",
+   "sum": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior […]",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "ce3b20707b42",
+   "t": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
+   "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
+   "site": "European Spaceflight",
+   "date": "2026-12-18T06:00:27.000Z",
+   "sum": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the possibility of repurposing its habitation module for use on the lunar surface. Speaking during a media briefing following a meeting of the ESA Council on 17 December, ESA Director of Human […] The post ESA Cancels One Gateway Module and Explores Lunar Surface Role for…",
+   "desk": "missions",
+   "who": [
+    "NASA",
+    "ESA"
+   ]
+  },
+  {
+   "id": "16e190267dbc",
+   "t": "A Gold View of the Blue Planet",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "site": "NASA",
+   "date": "2026-12-18T05:01:00.000Z",
+   "sum": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+   "desk": "missions",
+   "who": []
+  },
   {
    "id": "5ba9ab79bf52",
    "t": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
@@ -824,40 +889,6 @@
    "who": []
   },
   {
-   "id": "15b37a160d4d",
-   "t": "Record Heat in California’s Coastal Waters",
-   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-   "site": "NASA",
-   "date": "2026-12-14T05:01:00.000Z",
-   "sum": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "a0b2253f2a6d",
-   "t": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-   "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-14T03:15:41.000Z",
-   "sum": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "fdf9c8817644",
-   "t": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
-   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-14T01:15:02.000Z",
-   "sum": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
    "id": "96fb61643435",
    "t": "A New Framework to Probe Short-Lived Phase of Binary Stars",
    "url": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
@@ -865,16 +896,6 @@
    "date": "2026-12-13T19:44:00.000Z",
    "sum": "Researchers used star cluster ages as an independent clock to reconstruct the evolution of post-common envelope binaries. They applied this method to a binary in the Alessi 12 star cluster. The resulting framework can be used to study common envelope evolution across larger populations of binary star systems.",
    "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "0af38d83549e",
-   "t": "What’s Happening in Space Policy December 13-19, 2026",
-   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-13T17:08:30.000Z",
-   "sum": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]",
-   "desk": "policy",
    "who": []
   },
   {
@@ -915,16 +936,6 @@
    "date": "2026-12-11T18:05:09.000Z",
    "sum": "After peering deep into the star-forming region of Orion, astronomers have found three potential moons orbiting another world. The post Did Astronomers Just Find Three Exomoons? appeared first on Sky & Telescope.",
    "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "230caab1f397",
-   "t": "This Week's Sky at a Glance, December 11 – 20",
-   "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-11T09:59:00.000Z",
-   "sum": "It's Geminid meteor weekend. The Summer Triangle and wintry Sirius are visible at the same time on opposite sides of the sky... if your timing is right. Jupiter and Mars rise in late evening and shine high by dawn. The post This Week's Sky at a Glance, December 11 – 20 appeared first on Sky & Telescope.",
-   "desk": "missions",
    "who": []
   },
   {
@@ -991,18 +1002,6 @@
    "sum": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "7b60cdeb124f",
-   "t": "NASA Unveils Roman Space Telescope's First-Light Images",
-   "url": "https://skyandtelescope.org/astronomy-news/nasa-unveils-roman-space-telescopes-first-images/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-07T22:05:13.000Z",
-   "sum": "The team behind the Nancy Grace Roman Space Telescope has released a set of stunning images — and they are mere morsels compared to what this mission will ultimately serve up. The post NASA Unveils Roman Space Telescope's First-Light Images appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
   }
  ]
 }
