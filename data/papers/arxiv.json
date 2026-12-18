@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T05:30:27.022Z",
+ "fetched": "2026-12-18T22:06:09.839Z",
  "source": "arXiv API (export.arxiv.org)",
  "papers": [
   {
@@ -1661,7 +1661,7 @@
     "Lillian Jiang",
     "Jerry W. Xuan",
     "Adina D. Feinstein",
-    "Darryl Znearby. Seligman",
+    "Darryl Z. Seligman",
     "David R. Ciardi",
     "Kimberly Ward-Duong",
     "Claire Finley",
@@ -2543,21 +2543,6 @@
    "doi": ""
   },
   {
-   "id": "2612.27355",
-   "t": "Coleman-Weinberg Dark Energy",
-   "by": [
-    "Aleksandr Chatrchyan",
-    "Florian Niedermann",
-    "Martin S. Sloth"
-   ],
-   "date": "2026-12-16",
-   "cat": "astro-ph.CO",
-   "abs": "We consider the modulus of a complex scalar field charged under a local $\\mathrm{U}(1)$ as a quintessence candidate. In this simple model, evolving dark energy arises naturally at late times through radiative symmetry breaking. In addition, if the field is very weakly coupled to dark matter, it can also give rise to a sizeable yet transient energy contribution around matter-radiation equality, thereby providing a unified description of early and late dark energy with potential applications to both the Hubble tension and the DESI anomaly. An initial test against late-time cosmological datasets yields a fit improvement comparable to that obtained by varying the Taylor coefficients of the equation-of-state parameter.",
-   "comment": "33 pages, 6 figures",
-   "jref": "",
-   "doi": ""
-  },
-  {
    "id": "2612.27354",
    "t": "Constraints on dark photons from continuous wave superradiance searches",
    "by": [
@@ -2569,6 +2554,21 @@
    "cat": "hep-ph",
    "abs": "Continuous, quasi-monochromatic gravitational waves provide a direct probe of ultralight bosons through black hole superradiance. Vector clouds around Galactic stellar-mass black holes produce loud, robust, and individually resolvable signals already within the sensitivity of current interferometers. We compute the effects of the cloud's own gravity and find that, unlike for scalars, it leaves the fastest-growing vector cloud unaffected and shortens, but does not eliminate, the signal from the next, slower-growing cloud. We develop a semi-analytical framework to predict the joint strain and frequency distribution of resolvable signals from the first two superradiant levels, accounting for the effects of self-gravity and kinetic mixing on the cloud evolution. Translating the strain upper limits from existing LIGO-Virgo-KAGRA searches into constraints on fundamental boson parameters is hindered by black hole population uncertainties, but we find that signals from vector clouds remain observable even for pessimistic population assumptions. Applying our pipeline to existing searches, we exclude nearly a decade of vector masses around $10^{-13}\\,\\mathrm{eV}$ for kinetic mixing smaller than $10^{-8}$, extending up to $4\\times10^{-7}$ for a subset of masses, assuming $10^8$ Galactic black holes with flat spins up to 0.1 and power-law masses up to $20\\, M_\\odot$. Continuous wave searches thus provide an independent test of the constraints on ultralight bosons derived from black hole spin measurements. Our pipeline is publicly available to facilitate interpretation of future searches and reassessment of the results with improved understanding of the Galactic black hole population.",
    "comment": "47 pages, 12 figures",
+   "jref": "",
+   "doi": ""
+  },
+  {
+   "id": "2612.27355",
+   "t": "Coleman-Weinberg Dark Energy",
+   "by": [
+    "Aleksandr Chatrchyan",
+    "Florian Niedermann",
+    "Martin S. Sloth"
+   ],
+   "date": "2026-12-16",
+   "cat": "astro-ph.CO",
+   "abs": "We consider the modulus of a complex scalar field charged under a local $\\mathrm{U}(1)$ as a quintessence candidate. In this simple model, evolving dark energy arises naturally at late times through radiative symmetry breaking. In addition, if the field is very weakly coupled to dark matter, it can also give rise to a sizeable yet transient energy contribution around matter-radiation equality, thereby providing a unified description of early and late dark energy with potential applications to both the Hubble tension and the DESI anomaly. An initial test against late-time cosmological datasets yields a fit improvement comparable to that obtained by varying the Taylor coefficients of the equation-of-state parameter.",
+   "comment": "33 pages, 6 figures",
    "jref": "",
    "doi": ""
   },

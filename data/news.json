@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T12:55:11.394Z",
+ "fetched": "2026-12-18T22:06:10.562Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,246 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "49192e3bcbb2",
+   "t": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+   "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "site": "NASA",
+   "date": "2026-12-18T20:21:49.000Z",
+   "sum": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "51ed0d5ecf9a",
+   "t": "NASA Takes Quantum Communications to Skies",
+   "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+   "site": "NASA",
+   "date": "2026-12-18T19:22:10.000Z",
+   "sum": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "e48df8282b62",
+   "t": "Galaxy Groups Seem to Hasten the End of Star Formation",
+   "url": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation",
+   "site": "Universe Today",
+   "date": "2026-12-18T17:28:26.000Z",
+   "sum": "Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups. This suggests that early interactions between galaxies caused the quenching. Interactions could've triggered an early burst of star formation that used up a quenched galaxy's gas. New research shows a strong correlation between quenched galaxies having close neighbouring galaxies, but the cause isn't proven yet.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "721a690e87ab",
+   "t": "Space Station Festivities",
+   "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+   "site": "NASA",
+   "date": "2026-12-18T17:10:13.000Z",
+   "sum": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "ed5c71733373",
+   "t": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "site": "NASA",
+   "date": "2026-12-18T16:56:28.000Z",
+   "sum": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "2b8368e8442c",
+   "t": "Earthshine May Have Given the Moon Its Mottled Face",
+   "url": "https://skyandtelescope.org/astronomy-news/earthshine-may-have-given-the-moon-its-mottled-face/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-18T16:06:42.000Z",
+   "sum": "The stark difference between the near and far sides of the Moon could be due to a bad case of Earthburn. The post Earthshine May Have Given the Moon Its Mottled Face appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "f2024043651c",
+   "t": "EIC: Earth Science Technology Office",
+   "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+   "site": "NASA",
+   "date": "2026-12-18T16:00:00.000Z",
+   "sum": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "a2882a89d3af",
+   "t": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+   "site": "NASA",
+   "date": "2026-12-18T15:42:24.000Z",
+   "sum": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "9d876c240ddd",
+   "t": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+   "site": "NASA",
+   "date": "2026-12-18T15:27:54.000Z",
+   "sum": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "fd7e4a67240a",
+   "t": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+   "site": "NASA",
+   "date": "2026-12-18T15:26:35.000Z",
+   "sum": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "630e495de361",
+   "t": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+   "site": "NASA",
+   "date": "2026-12-18T15:23:15.000Z",
+   "sum": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "153c48c22695",
+   "t": "LEAP: Legged Exploration Across the Plume",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+   "site": "NASA",
+   "date": "2026-12-18T15:22:51.000Z",
+   "sum": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "8c0fade8e935",
+   "t": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "site": "NASA",
+   "date": "2026-12-18T15:22:33.000Z",
+   "sum": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ…",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "36f06751314b",
+   "t": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+   "site": "NASA",
+   "date": "2026-12-18T15:22:12.000Z",
+   "sum": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "bbcde4987de7",
+   "t": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+   "site": "NASA",
+   "date": "2026-12-18T15:21:17.000Z",
+   "sum": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "0b77da38c143",
+   "t": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+   "site": "NASA",
+   "date": "2026-12-18T15:20:37.000Z",
+   "sum": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "1f4e26dfb2f0",
+   "t": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+   "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+   "site": "NASA",
+   "date": "2026-12-18T15:19:55.000Z",
+   "sum": "Robert Hinshaw NASA Ames Research Center MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to cellular degeneration akin to accelerated aging due in large part to radiation-induced […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "1acf41aa9e2c",
+   "t": "Exploring Venus with Electrolysis (EVE)",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/",
+   "site": "NASA",
+   "date": "2026-12-18T15:17:31.000Z",
+   "sum": "Michael HechtPlanetary Science Institute In Phase I studies of Exploring Venus with Electrolysis (EVE), we demonstrated the viability of using solid oxide electrolysis (SOE) to replenish buoyant gases in a Venus balloon as they leak from pinholes in the balloon envelope, and reversal of that process to provide nightside power with a solid oxide fuel […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "db21f7924c4e",
+   "t": "A Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI)",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/",
+   "site": "NASA",
+   "date": "2026-12-18T15:16:46.000Z",
+   "sum": "Kenneth CarpenterNASA Goddard Space Flight Center The Artemis-enabled Stellar Imager (AeSI) represents a transformative opportunity to advance astrophysical imaging through the unique advantages of a lunar-based UV/optical interferometer. Building on the findings of our NIAC Phase I study, this proposal seeks to address key technical and scientific challenges required to realize AeSI and refine the […]",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "df3da431c954",
+   "t": "Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers",
+   "url": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
+   "site": "Universe Today",
+   "date": "2026-12-18T14:38:07.000Z",
+   "sum": "Communicating to a probe in deep space usually requires a massive radio dish like those that make up NASA’s Deep Space Network (DSN). While those have proven reliable workhorses for decades, they have one major disadvantage – they’re slow. Optical communications (i.e. lasers) offer much faster link speeds, but have their own disadvantage - they’re very weak when traveling multiple AU from their spacecraft back to…",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "e724e6ec5c6f",
+   "t": "Evidence stacks up: Webb details some of first stars to form",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "site": "ESA",
+   "date": "2026-12-18T13:00:00.000Z",
+   "sum": "From the ESA Blogs.",
+   "desk": "astronomy",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "50a90c2d0cd6",
+   "t": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+   "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "site": "NASA",
+   "date": "2026-12-18T13:00:00.000Z",
+   "sum": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is […]",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "41ba6ab6a94e",
    "t": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
@@ -612,62 +852,6 @@
    ]
   },
   {
-   "id": "cf1319a7a636",
-   "t": "ESA Member States make historic decision for Europe’s future in space exploration",
-   "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
-   "site": "ESA",
-   "date": "2026-12-15T16:00:00.000Z",
-   "sum": "From the ESA Blogs.",
-   "desk": "other",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "7116208a0331",
-   "t": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue",
-   "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-   "site": "SpaceNews",
-   "date": "2026-12-15T15:36:14.000Z",
-   "sum": "There is no excerpt because this is a protected post. The post Protected: The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "d09b3346da39",
-   "t": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
-   "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-   "site": "Arstechnica",
-   "date": "2026-12-15T14:55:42.000Z",
-   "sum": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "5afab52ddb04",
-   "t": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-   "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-   "site": "NASA",
-   "date": "2026-12-15T14:49:30.000Z",
-   "sum": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "7a06db869210",
-   "t": "Hubble Reveals the Darker Side of Star Formation",
-   "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-   "site": "NASA",
-   "date": "2026-12-15T13:25:33.000Z",
-   "sum": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "38d6327b2708",
    "t": "Explore the Shadows of Jupiter’s Moons",
    "url": "https://skyandtelescope.org/astronomy-news/explore-the-shadows-of-jupiters-moons/",
@@ -682,31 +866,9 @@
    "t": "Trappist-1 System Could Be Plagued By False Positive Biosignatures, Says Paper",
    "url": "https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper",
    "site": "Universe Today",
-   "date": "2026-12-15T10:01:09.000Z",
+   "date": "2026-12-15T10:01:00.000Z",
    "sum": "The quest to find bonafide biosignatures on a planet in the Trappist-1 exoplanetary system could likely be fraught with false positives, says new paper.",
    "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "aba2bfe562c1",
-   "t": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
-   "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
-   "site": "European Spaceflight",
-   "date": "2026-12-15T06:00:49.000Z",
-   "sum": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the Callisto reusable rocket demonstrator to the second quarter of 2028. In a 26 November presentation to Japan’s Space Development and Utilisation Subcommittee, JAXA revealed that additional development work […] The post Inaugural Flight of Callisto Reusable…",
-   "desk": "launch",
-   "who": [
-    "JAXA"
-   ]
-  },
-  {
-   "id": "aa0a6f1e0a6a",
-   "t": "Many Shades of Lake Magadi",
-   "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-   "site": "NASA",
-   "date": "2026-12-15T05:01:00.000Z",
-   "sum": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-   "desk": "other",
    "who": []
   },
   {
@@ -720,38 +882,6 @@
    "who": []
   },
   {
-   "id": "e5880ad4a26a",
-   "t": "Kazakhstan Joins the Artemis Accords",
-   "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-14T23:41:13.000Z",
-   "sum": "Kazakhstan joined the Artemis Accords yesterday in Miami on the sidelines of the G-20 summit. Home to the historic Baikonur Cosmodrome where Yuri Gagarin became the first human to orbit […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "99539ac80881",
-   "t": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-14T22:58:33.000Z",
-   "sum": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "390fd8b0184a",
-   "t": "NASA Invites Media to Boeing’s Starliner Launch",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-   "site": "NASA",
-   "date": "2026-12-14T21:57:22.000Z",
-   "sum": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "e5fac5d9a560",
    "t": "Hunting Hidden Black Holes With Space-Based Atomic Clocks",
    "url": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks",
@@ -762,36 +892,12 @@
    "who": []
   },
   {
-   "id": "9e8863d4cbef",
-   "t": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
-   "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-   "site": "Arstechnica",
-   "date": "2026-12-14T21:28:02.000Z",
-   "sum": "\"The booster is meant to land with tiny residuals.\"",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
    "id": "7998fb62c3d4",
    "t": "Mars Odyssey Comes to an End",
    "url": "https://skyandtelescope.org/astronomy-news/mars-odyssey-comes-to-an-end/",
    "site": "Sky & Telescope",
    "date": "2026-12-14T21:11:31.000Z",
    "sum": "NASA’s longest-running mission at the Red Planet — the Mars Odyssey orbiter — has closed out its operations. The post Mars Odyssey Comes to an End appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "91ce356abc30",
-   "t": "Two of NASA’s next three private astronaut missions have no ride to space",
-   "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-   "site": "Arstechnica",
-   "date": "2026-12-14T20:12:41.000Z",
-   "sum": "Only Vast Space has secured transportation for its mission to the ISS.",
    "desk": "missions",
    "who": [
     "NASA"
@@ -808,19 +914,6 @@
    "who": []
   },
   {
-   "id": "7cc44b529646",
-   "t": "Cyclones Spinning in Opposite Directions",
-   "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-   "site": "NASA",
-   "date": "2026-12-14T19:08:48.000Z",
-   "sum": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
-   "desk": "other",
-   "who": [
-    "NASA",
-    "ISRO"
-   ]
-  },
-  {
    "id": "98626d2fd17e",
    "t": "This Galaxy Has Lots of Gas, But Refuses to Form Stars",
    "url": "https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars",
@@ -831,81 +924,13 @@
    "who": []
   },
   {
-   "id": "d024a481af4e",
-   "t": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-   "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-   "site": "Arstechnica",
-   "date": "2026-12-14T14:59:03.000Z",
-   "sum": "\"We look forward to working with NASA.\"",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "9cc9f502a4d0",
-   "t": "NASA Data to Discovery Challenge",
-   "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-   "site": "NASA",
-   "date": "2026-12-14T14:44:48.000Z",
-   "sum": "The NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "74b6d1800b94",
    "t": "How did a secret dust help blindly test BepiColombo’s instruments?",
    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
    "site": "ESA",
    "date": "2026-12-14T14:00:00.000Z",
-   "sum": "From the ESA Blogs.",
+   "sum": "Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments 155 million km away from us?",
    "desk": "missions",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "929a60ed0525",
-   "t": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
-   "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
-   "site": "European Spaceflight",
-   "date": "2026-12-14T11:57:58.000Z",
-   "sum": "The Italian Space Agency (ASI) and NASA have formalised an agreement that will see Italy develop a lunar habitat for the US space agency’s planned base on the surface of the Moon. Signed on 8 December at the Italian Embassy in Washington, the agreement formalises a Statement of Intent signed in March, just days after […] The post Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat appeared first on…",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "908ba1bc4bc6",
-   "t": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
-   "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
-   "site": "European Spaceflight",
-   "date": "2026-12-14T06:00:26.000Z",
-   "sum": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite communications constellation. Speaking during a 10 December webinar, European Commission IRIS2 Critical Interfaces Manager Helmut Spitzl explained that the Commission intended to rely exclusively on Arianespace to deploy the constellation. […] The post…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "96fb61643435",
-   "t": "A New Framework to Probe Short-Lived Phase of Binary Stars",
-   "url": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
-   "site": "Universe Today",
-   "date": "2026-12-13T19:44:00.000Z",
-   "sum": "Researchers used star cluster ages as an independent clock to reconstruct the evolution of post-common envelope binaries. They applied this method to a binary in the Alessi 12 star cluster. The resulting framework can be used to study common envelope evolution across larger populations of binary star systems.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "949789f541de",
-   "t": "Could a Spacecraft Surf Its Own Gravitational Waves?",
-   "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
-   "site": "Universe Today",
-   "date": "2026-12-13T13:23:41.000Z",
-   "sum": "The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That’s the case for rocket fuel, xenon, or even light itself in the case of a “photon rocket” that pushes itself by shining a laser beam as its engine. But there’s another potential method a really advanced civilization could use to push a spacecraft forward that doesn’t require carrying any propellant or…",
-   "desk": "launch",
    "who": []
   },
   {
@@ -969,38 +994,6 @@
    "date": "2026-12-10T09:00:00.000Z",
    "sum": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
    "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "10738703c49c",
-   "t": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
-   "url": "https://www.eso.org/public/news/eso2615/",
-   "site": "ESO",
-   "date": "2026-12-10T08:00:00.000Z",
-   "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "49136cdf34e9",
-   "t": "China’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa",
-   "url": "https://skyandtelescope.org/astronomy-news/chinas-tianwen-2-delivers-insights-into-craggy-near-earth-rock-kamooalewa/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-08T18:05:38.000Z",
-   "sum": "Images and video after the spacecraft’s first sampling attempt have given us the first close-up view after decade of observing the tiny spinning rock from afar. The post China’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": [
-    "CNSA"
-   ]
-  },
-  {
-   "id": "e7cbc4cc7459",
-   "t": "First images from Roman space telescope unveiled",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
-   "site": "ESA",
-   "date": "2026-12-08T08:00:00.000Z",
-   "sum": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
-   "desk": "astronomy",
    "who": []
   }
  ]
