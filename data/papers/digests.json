@@ -2,6 +2,109 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-29260",
+   "arxiv": "2612.29260",
+   "t": "Rubin and Roman's First View of Little Red Dot Candidates at z ≲ 1",
+   "by": "Sabrina Marcelo, Katie Auchettl, Tiziana Di Matteo and 7 others",
+   "date": "2026-12-17",
+   "added": "2026-12-18",
+   "cat": "astro-ph.GA",
+   "status": "To be submitted to ApJL. Comments welcome! Sabrina Marcelo previously published under the name Sabrina Berger. 18 pages",
+   "url": "https://arxiv.org/abs/2612.29260",
+   "one": "We identify 5,814 compact candidates across the full footprint and 320 candidates within a more uniform 76.1 deg² high-latitude region with best fitting LRD template redshifts of 0.45 ≤ z_LRD < 1.05.",
+   "q": "The abundance of Little Red Dots (LRDs) at z ≲ 1 is crucial for testing their formation scenarios and evolution from higher-z, but this regime remains poorly explored. Rubin Observatory Data Preview 2 (DP2) photometry across ~1500 deg² to perform the widest photometric search for low-z LRD-like sources to date.",
+   "how": "We use six-band (ugrizy) Vera C. We fit each source's photometry within its photometric redshift interval using empirical JWST/NIRSpec LRD spectra alongside stellar, galaxy, and AGN templates, and use Gaia DR4 to remove astrometrically identified stars.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "In mock Rubin observations of the ASTRID simulation, no ordinary galaxies brighter than $i = 22.5$ mag satisfy our selection, indicating strong rejection of some bright galaxy contaminants."
+    ],
+    [
+     "From the abstract (2)",
+     "In Roman commissioning imaging of 20 Rubin-compact candidates with measurable morphologies, 14 show extended emission while 6 remain unresolved."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "active-galactic-nucleus",
+    "redshift",
+    "spectrum"
+   ],
+   "links": [
+    "canon:gaia-2016"
+   ]
+  },
+  {
+   "id": "2612-27749",
+   "arxiv": "2612.27749",
+   "t": "JWST/MIRI Coronagraphy Reveals a Complex M-dwarf System: an Eccentric Warm Jupiter and Benchmark Binary Brown-Dwarf Pair Orbiting HIP 79431",
+   "by": "Marvin Morgan, Brendan P. Bowler, Kyle Franson and 8 others",
+   "date": "2026-12-17",
+   "added": "2026-12-18",
+   "cat": "astro-ph.EP",
+   "status": "Submitted to ApJL",
+   "url": "https://arxiv.org/abs/2612.27749",
+   "one": "Continued monitoring of the three-dimensional orbit of HIP 79431 Bab will yield dynamical masses and resolved spectroscopy will determine bolometric luminosities and metallicities.",
+   "q": "HIP 79431 is a nearby (14.58 pc), metal-rich ([Fe/H] = +0.4 dex) M3V dwarf hosting an eccentric (e ≈ 0.27) warm Jupiter at 0.35 AU. Long-baseline Keck/HIRES radial velocities and Hipparcos--Gaia DR4 proper-motion measurements reveal radial and tangential accelerations indicative of a longer-period companion inducing reflex motion in the host star.",
+   "how": "We present the discovery of HIP 79431 Bab, a binary brown dwarf companion initially detected with JWST/MIRI (GO 9091) in the F1065C and F1550C filters at a projected separation of ≈ 2\" ( ≈ 30 AU).",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Follow-up Keck/NIRC2 imaging resolves the companion as a tight brown dwarf binary separated by ≈ 1 AU ( ≈ 0.07\")."
+    ],
+    [
+     "From the abstract (2)",
+     "The binary pair has implied effective temperatures of T_eff ≈ 900 and 800~K and a Kₛ-band flux ratio of F_Bb/F_Ba ≈ 0.60 (Δm ≈ 0.55±0.10~mag)."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "coronagraph",
+    "radial-velocity",
+    "spectrum"
+   ],
+   "links": [
+    "obj:jupiter",
+    "canon:gaia-2016"
+   ]
+  },
+  {
+   "id": "2612-25715",
+   "arxiv": "2612.25715",
+   "t": "A Relativistic Velocity Aberration-Free Window into Measuring Gravitational Waves with Astrometry",
+   "by": "Christopher Anderson, Tzu-Ching Chang and Kris Pardo",
+   "date": "2026-12-16",
+   "added": "2026-12-18",
+   "cat": "astro-ph.CO",
+   "status": "37 pages, 10 figures",
+   "url": "https://arxiv.org/abs/2612.25715",
+   "one": "We demonstrate that, given a sufficiently accurate focal plane model, and assuming that any un-calibrated time-dependent fluctuations in the optics and focal plane couple minimally to the DVA-free modes, these modes cut through the ~10 order-of-magnitude difference between the DVA…",
+   "q": "Many modern photometric space telescopes, such as Roman, Kepler, and Gaia, repeatedly measure(d) the angular positions of millions of stars over multi-year missions with sampling cadences ranging from a few minutes to about a month, achieving ~milli-arcsecond precision per sample per star. This raises the exciting possibility of astrometric gravitational wave (GW) detection at frequencies complementary to Pulsar Timing Arrays and laser interferometric detectors like LIGO, Virgo, KAGRA, and LISA.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract",
+     "This paper develops a formalism for measuring gravitational waves with relative astrometry for fixed-field observations in the presence of the two leading systematic uncertainties: (1) uncertain absolute pointing direction and (2) relativistic aberration due to orbital velocity, which together are known as differential velocity aberration (DVA)."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "arcsecond",
+    "gravitational-wave",
+    "magnitude",
+    "pulsar"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
    "id": "2612-26153",
    "arxiv": "2612.26153",
    "t": "The spatio-temporal architecture of young stars across the Local Bubble: A statistical 3D analysis",

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T22:11:15.944Z",
+ "fetched": "2026-12-18T05:30:27.415Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,84 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "5ba9ab79bf52",
+   "t": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-18T02:17:01.000Z",
+   "sum": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "196fbe7aa7a3",
+   "t": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+   "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "site": "NASA",
+   "date": "2026-12-17T23:11:51.000Z",
+   "sum": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "a8c7943fc2de",
+   "t": "The Latest Signatory to the Artemis Accords is Kazakhstan",
+   "url": "https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
+   "site": "Universe Today",
+   "date": "2026-12-17T22:45:19.000Z",
+   "sum": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords, expanding the coalition of nations working alongside the U.S. to advance the goal of lunar exploration and development in a safe and transparent way.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "5cce74658dd3",
+   "t": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+   "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-17T22:42:01.000Z",
+   "sum": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036 UTC).",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "c33cadaa0039",
+   "t": "Ariane 6 to launch MetOp-SGB1 weather satellite",
+   "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-17T22:29:45.000Z",
+   "sum": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket will launch EUMETSAT’s MetOp-SGB1… The post Ariane 6 to launch MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "19c27d192152",
+   "t": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
+   "url": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
+   "site": "Universe Today",
+   "date": "2026-12-17T22:08:52.000Z",
+   "sum": "When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to. NASA's OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help. During a slingshot flyby, it captured observations of Earth and its ocean glint from 16 million km away. The data can be used a reference in the HWO mission.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "a24f077cf66c",
+   "t": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "site": "NASA",
+   "date": "2026-12-17T22:05:52.000Z",
+   "sum": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "60acdd43aee3",
    "t": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
@@ -800,30 +878,6 @@
    "who": []
   },
   {
-   "id": "4965e00c215b",
-   "t": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-   "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-   "site": "NASA",
-   "date": "2026-12-13T16:59:26.000Z",
-   "sum": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "e29e3585e70f",
-   "t": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-13T13:23:52.000Z",
-   "sum": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
    "id": "949789f541de",
    "t": "Could a Spacecraft Surf Its Own Gravitational Waves?",
    "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
@@ -832,50 +886,6 @@
    "sum": "The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That’s the case for rocket fuel, xenon, or even light itself in the case of a “photon rocket” that pushes itself by shining a laser beam as its engine. But there’s another potential method a really advanced civilization could use to push a spacecraft forward that doesn’t require carrying any propellant or…",
    "desk": "launch",
    "who": []
-  },
-  {
-   "id": "f932f359ab0f",
-   "t": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-   "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-13T12:59:40.000Z",
-   "sum": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "4b197bc6803b",
-   "t": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
-   "url": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
-   "site": "Universe Today",
-   "date": "2026-12-13T02:46:37.000Z",
-   "sum": "The role of artificial intelligence (AI) in astronomy and planetary science has drastically increased in the last few years, including for data analysis, spacecraft and telescope automation, image resolution, and exoplanet discovery. While the scientific community continues to hone and improve AI’s role in their respective disciplines, AI nonetheless has become a valuable tool in improving our understanding of our…",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "d84de6f59e1a",
-   "t": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
-   "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
-   "site": "Universe Today",
-   "date": "2026-12-12T22:33:34.000Z",
-   "sum": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "0bc5b8133e01",
-   "t": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
-   "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
-   "site": "European Spaceflight",
-   "date": "2026-12-12T06:00:24.000Z",
-   "sum": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of Space Transportation Géraldine Naja explained that ArianeGroup and SSC Space would make a go/no-go decision before the end of November, ahead of the winter shutdown at the […] The post ESA Confirms First Themis Flight Test Will Not Take Place in 2026…",
-   "desk": "launch",
-   "who": [
-    "ESA"
-   ]
   },
   {
    "id": "7c9047acc5f9",
@@ -992,19 +1002,6 @@
    "desk": "missions",
    "who": [
     "NASA"
-   ]
-  },
-  {
-   "id": "29e8771219f5",
-   "t": "BepiColombo orbiters to separate on 9–10 December",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-   "site": "ESA",
-   "date": "2026-12-04T08:05:56.000Z",
-   "sum": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time.",
-   "desk": "missions",
-   "who": [
-    "ESA",
-    "JAXA"
    ]
   }
  ]
