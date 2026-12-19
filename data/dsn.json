@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T17:12:33.979Z",
+ "fetched": "2026-12-19T21:25:48.071Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -15,44 +15,44 @@
      "targets": []
     },
     {
-     "name": "DSS26",
+     "name": "DSS25",
      "az": 180,
      "el": 90,
      "up": [],
      "down": [],
      "targets": [
       {
-       "code": "M20",
-       "name": "Mars 2020 (Perseverance)",
+       "code": "BEPI",
+       "name": "BepiColombo",
        "km": null,
        "rtlt": null
       }
      ]
     },
     {
-     "name": "DSS23",
-     "az": 268,
-     "el": 24,
+     "name": "DSS26",
+     "az": 178,
+     "el": 34,
      "up": [
       {
-       "sc": "Mars Reconnaissance Orbiter",
+       "sc": "SOHO",
        "rate": 0,
        "band": "S",
-       "power": 5
+       "power": 0.1
       }
      ],
      "down": [
       {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 3000000,
-       "band": "X",
+       "sc": "SOHO",
+       "rate": 245800,
+       "band": "S",
        "power": -120
       }
      ],
      "targets": [
       {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
+       "code": "SOHO",
+       "name": "SOHO",
        "km": null,
        "rtlt": null
       }
@@ -60,57 +60,43 @@
     },
     {
      "name": "DSS24",
-     "az": 159,
-     "el": 22,
+     "az": 184,
+     "el": 34,
      "up": [
       {
-       "sc": "Carruthers Geocorona Observatory",
+       "sc": "New Horizons",
        "rate": 0,
-       "band": "S",
-       "power": 0.2
+       "band": "X",
+       "power": 18
       }
      ],
      "down": [
       {
-       "sc": "Carruthers Geocorona Observatory",
-       "rate": 1000000,
-       "band": "S",
-       "power": -110
+       "sc": "New Horizons",
+       "rate": 50,
+       "band": "X",
+       "power": -160
       }
      ],
      "targets": [
       {
-       "code": "CGO",
-       "name": "Carruthers Geocorona Observatory",
+       "code": "NHPC",
+       "name": "New Horizons",
        "km": null,
        "rtlt": null
       }
      ]
     },
     {
-     "name": "DSS25",
-     "az": 150,
-     "el": 24,
-     "up": [
-      {
-       "sc": "BepiColombo",
-       "rate": 0,
-       "band": "X",
-       "power": 10
-      }
-     ],
-     "down": [
-      {
-       "sc": "BepiColombo",
-       "rate": 2731,
-       "band": "X",
-       "power": -140
-      }
-     ],
+     "name": "DSS23",
+     "az": 118,
+     "el": 25,
+     "up": [],
+     "down": [],
      "targets": [
       {
-       "code": "BEPI",
-       "name": "BepiColombo",
+       "code": "MMS1",
+       "name": "MMS 1",
        "km": null,
        "rtlt": null
       }
@@ -131,44 +117,9 @@
      "targets": []
     },
     {
-     "name": "DSS63",
-     "az": 229,
-     "el": 12,
-     "up": [
-      {
-       "sc": "New Horizons",
-       "rate": 0,
-       "band": "X",
-       "power": 18
-      }
-     ],
-     "down": [
-      {
-       "sc": "New Horizons",
-       "rate": 375.7,
-       "band": "X",
-       "power": -150
-      },
-      {
-       "sc": "New Horizons",
-       "rate": 0,
-       "band": "X",
-       "power": -160
-      }
-     ],
-     "targets": [
-      {
-       "code": "NHPC",
-       "name": "New Horizons",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
      "name": "DSS54",
-     "az": 112,
-     "el": 45,
+     "az": 219,
+     "el": 60,
      "up": [
       {
        "sc": "Lunar Reconnaissance Orbiter",
@@ -188,7 +139,7 @@
        "sc": "Lunar Reconnaissance Orbiter",
        "rate": 146400,
        "band": "S",
-       "power": -110
+       "power": -120
       }
      ],
      "targets": [
@@ -201,36 +152,9 @@
      ]
     },
     {
-     "name": "DSS56",
-     "az": 90,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "SRBB",
-       "name": "SRBB",
-       "km": null,
-       "rtlt": null
-      },
-      {
-       "code": "SRJT",
-       "name": "SRJT",
-       "km": null,
-       "rtlt": null
-      },
-      {
-       "code": "SRSP",
-       "name": "SRSP",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
      "name": "DSS53",
-     "az": 112,
-     "el": 45,
+     "az": 219,
+     "el": 61,
      "up": [
       {
        "sc": "Korea Pathfinder Lunar Orbiter",
@@ -244,13 +168,13 @@
        "sc": "Korea Pathfinder Lunar Orbiter",
        "rate": 8500000,
        "band": "X",
-       "power": -93
+       "power": -470
       },
       {
        "sc": "Korea Pathfinder Lunar Orbiter",
        "rate": 8192,
        "band": "S",
-       "power": -94
+       "power": -110
       }
      ],
      "targets": [
@@ -264,28 +188,64 @@
     },
     {
      "name": "DSS65",
-     "az": 177,
-     "el": 40,
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "MMS4",
+       "name": "MMS 4",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS63",
+     "az": 247,
+     "el": 13,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "BIOS",
+       "name": "BioSentinel",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS56",
+     "az": 122,
+     "el": 47,
      "up": [
       {
-       "sc": "MMS 3",
+       "sc": "James Webb Space Telescope",
        "rate": 0,
-       "band": "S",
-       "power": 0.2
+       "band": "X",
+       "power": 0.1
       }
      ],
      "down": [
       {
-       "sc": "MMS 3",
-       "rate": 2500000,
+       "sc": "James Webb Space Telescope",
+       "rate": 28000000,
+       "band": "K",
+       "power": -91
+      },
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 40000,
        "band": "S",
-       "power": -110
+       "power": -120
       }
      ],
      "targets": [
       {
-       "code": "MMS3",
-       "name": "MMS 3",
+       "code": "JWST",
+       "name": "James Webb Space Telescope",
        "km": null,
        "rtlt": null
       }
@@ -299,24 +259,10 @@
    "dishes": [
     {
      "name": "DSS43",
-     "az": 18,
-     "el": 40,
-     "up": [
-      {
-       "sc": "Juno",
-       "rate": 0,
-       "band": "S",
-       "power": 18
-      }
-     ],
-     "down": [
-      {
-       "sc": "Juno",
-       "rate": 22000,
-       "band": "X",
-       "power": -130
-      }
-     ],
+     "az": 17,
+     "el": 88,
+     "up": [],
+     "down": [],
      "targets": [
       {
        "code": "JNO",
@@ -327,9 +273,38 @@
      ]
     },
     {
-     "name": "DSS34",
-     "az": 0,
-     "el": 90,
+     "name": "DSS36",
+     "az": 226,
+     "el": 46,
+     "up": [
+      {
+       "sc": "X-ray Multi-Mirror Mission (XMM-Newton)",
+       "rate": 0,
+       "band": "X",
+       "power": 0.1
+      }
+     ],
+     "down": [
+      {
+       "sc": "X-ray Multi-Mirror Mission (XMM-Newton)",
+       "rate": 80660,
+       "band": "S",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "XMM",
+       "name": "X-ray Multi-Mirror Mission (XMM-Newton)",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS35",
+     "az": 315,
+     "el": 31,
      "up": [],
      "down": [
       {
@@ -349,44 +324,15 @@
      ]
     },
     {
-     "name": "DSS35",
-     "az": 332,
-     "el": 19,
-     "up": [
-      {
-       "sc": "Roman Space Telescope",
-       "rate": 0,
-       "band": "S",
-       "power": 0.2
-      }
-     ],
-     "down": [
-      {
-       "sc": "Roman Space Telescope",
-       "rate": 780000,
-       "band": "S",
-       "power": -98
-      }
-     ],
-     "targets": [
-      {
-       "code": "RST",
-       "name": "Roman Space Telescope",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS36",
-     "az": 25,
-     "el": 43,
+     "name": "DSS34",
+     "az": 315,
+     "el": 31,
      "up": [],
      "down": [],
      "targets": [
       {
-       "code": "PSYC",
-       "name": "Psyche",
+       "code": "MEX",
+       "name": "Mars Express",
        "km": null,
        "rtlt": null
       }
