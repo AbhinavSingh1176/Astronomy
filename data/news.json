@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T22:06:10.562Z",
+ "fetched": "2026-12-19T05:22:47.311Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,62 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "d44634337fd0",
+   "t": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
+   "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-19T04:14:01.000Z",
+   "sum": "This evening the Senate passed the NASA Authorization Act of 2026, sending it to the President for approval. The bill endorses NASA’s plan to return astronauts to the Moon before […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "5e09d106f59b",
+   "t": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "site": "NASA",
+   "date": "2026-12-19T03:21:02.000Z",
+   "sum": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "42e01cc8acc6",
+   "t": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
+   "url": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
+   "site": "Universe Today",
+   "date": "2026-12-19T01:21:05.000Z",
+   "sum": "One day, far in the future, the Andromeda Galaxy is going to collide with our home, the Milky Way. It's one of the four horsemen of existential dread for many astronomy lovers, alongside the Sun’s predicted swallowing of the Earth, the eventual Heat Death of the Universe, and the chance of vacuum decay. But unlike those other eventualities, galactic collisions with the Milky Way have happened before, and a new study…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "ad3cfad87fc2",
+   "t": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+   "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "site": "NASA",
+   "date": "2026-12-18T23:22:21.000Z",
+   "sum": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "9a01ab93c87e",
+   "t": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-18T22:46:37.000Z",
+   "sum": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled during a window that opens at 3:53 a.m. EST (0853 UTC).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
   {
    "id": "49192e3bcbb2",
    "t": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -762,18 +818,6 @@
    ]
   },
   {
-   "id": "54cc80fcf1b6",
-   "t": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-   "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-   "site": "NASA",
-   "date": "2026-12-16T00:30:35.000Z",
-   "sum": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
-   "desk": "policy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "0aa2a9b745a3",
    "t": "Lightning on Venus? Good Question",
    "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
@@ -804,30 +848,6 @@
    "who": []
   },
   {
-   "id": "5a2b14dc2aae",
-   "t": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-   "site": "NASA",
-   "date": "2026-12-15T18:21:41.000Z",
-   "sum": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. Port relocation coverage will stream live beginning at 6 a.m. EST through a variety of platforms. Learn where to watch online: https://www.nasa.gov/live NASA […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "3734d0a72150",
-   "t": "Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028",
-   "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/",
-   "site": "European Spaceflight",
-   "date": "2026-12-15T18:06:07.000Z",
-   "sum": "The European Space Agency has secured support from its Member States to begin preparatory work on the development of a sovereign European crew transportation capability. However, whether that political commitment will be matched by the financial commitment needed to realise the ambition remains to be seen. Meeting in Rome on 15 December, ministers adopted the […] The post Europe’s Bid for Independent Human…",
-   "desk": "missions",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
    "id": "43dd7e45c3ec",
    "t": "Satellites Can Detect AI Data Center Pollution From Space",
    "url": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
@@ -837,18 +857,6 @@
    "desk": "other",
    "who": [
     "SpaceX"
-   ]
-  },
-  {
-   "id": "7d170328690c",
-   "t": "Great Egret at NASA Kennedy",
-   "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-   "site": "NASA",
-   "date": "2026-12-15T16:32:13.000Z",
-   "sum": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
-   "desk": "other",
-   "who": [
-    "NASA"
    ]
   },
   {
@@ -910,16 +918,6 @@
    "site": "Universe Today",
    "date": "2026-12-14T20:08:44.000Z",
    "sum": "Astronomers working with the JWST have examined the Orion Nebula Cluster and made some surprising discoveries. There are three new exoplanets candidates, so young that they may still have their primordiat atmospheres. There are also variable planets, something no astronomer ever thought to even look for.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "98626d2fd17e",
-   "t": "This Galaxy Has Lots of Gas, But Refuses to Form Stars",
-   "url": "https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars",
-   "site": "Universe Today",
-   "date": "2026-12-14T16:16:36.000Z",
-   "sum": "How can astronomers explain an ancient galaxy that's stopped forming stars, yet still retains a large amount of star-forming gas? For now, they can't, other than to conclude that quenching mechanisms are more effiecient than thought,and that they were in place only 700 million years after the Big Bagn.",
    "desk": "astronomy",
    "who": []
   },

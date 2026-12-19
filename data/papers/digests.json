@@ -2,6 +2,73 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-29438",
+   "arxiv": "2612.29438",
+   "t": "Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597",
+   "by": "Osase Omoruyi, Grant R. Tremblay, Michael Reefe and 35 others",
+   "date": "2026-12-17",
+   "added": "2026-12-19",
+   "cat": "astro-ph.GA",
+   "status": "Main text through page 22 with 13 figures. Appendices on pages 26 through 36 with 9 figures. Submitted to MNRAS. Comments welcome!",
+   "url": "https://arxiv.org/abs/2612.29438",
+   "one": "Our results support a picture in which black hole feedback regulates not only the supply of cold gas but also its physical state, heating and stirring the fuel available for star formation without necessarily expelling it.",
+   "q": "Mechanical feedback from supermassive black holes offsets much of the radiative cooling in cool-core galaxy clusters, but how this feedback couples to the gas that has already condensed remains poorly understood. The warm molecular gas forms narrow filaments and knots around the radio lobes and shares the bulk motions of the ionized gas, although the latter exhibits broader emission lines.",
+   "how": "We investigate this coupling using JWST MIRI/MRS and NIRSpec spectroscopy of warm molecular hydrogen (H₂) across the central ~10 kpc of the Abell 2597 brightest cluster galaxy, reaching spatial resolutions of ~250 pc. However, because we observe broadly similar H₂ excitation near and far from the radio lobes, heating likely extends beyond sites of direct jet--cloud interaction, potentially through turbulent dissipation, X-ray irradiation, or cosmic rays.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The estimated ~8×10⁷ M☉ reservoir of warm H₂ would radiate its thermal energy in ~10² years at its observed luminosity, requiring continued heating or replenishment."
+    ],
+    [
+     "From the abstract (2)",
+     "The vibrational H₂ levels are systematically underpopulated relative to the rotational ladder, favoring collisional excitation, and gas in selected regions bordering the radio lobes is ~25-40 K warmer than in nearby comparison regions."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "parsec",
+    "relativistic-jet",
+    "spectrum"
+   ],
+   "links": []
+  },
+  {
+   "id": "2612-27819",
+   "arxiv": "2612.27819",
+   "t": "A Model Comparison of Power-law Forms for the Differential Energy Distribution of the Hyperactive Repeating FRB 20240114A",
+   "by": "Wen-Long Zhang, Sheng-Lun Xie, Jun-Jie Wei and 3 others",
+   "date": "2026-12-17",
+   "added": "2026-12-19",
+   "cat": "astro-ph.HE",
+   "status": "15 pages,7 figures, 4 tables. Accepted for publication in ApJ. This paper presents a framework for the FRB energy distribution function based on modified simple power law",
+   "url": "https://arxiv.org/abs/2612.27819",
+   "one": "The aim of this work is therefore to provide a simple framework that describes the energy distribution of the FAST repeater sample and that can be applied to larger samples.",
+   "q": "Fast Radio Bursts (FRBs) are intense, millisecond-duration radio transients whose physical origin remains unclear. Starting from E^-α, we allow three optional modifications: a threshold shift E → E+E₀ in the power-law factor, a low-energy factor exp(-E_b/E), and a high-energy factor exp(-E/E_c).",
+   "how": "We present a simple framework of power-law functions for the differential energy distribution of repeating FRBs.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "We apply them to a sample of 11,553 bursts of the hyperactive repeater FRB 20240114A detected by FAST."
+    ],
+    [
+     "From the abstract (2)",
+     "Forms without a high-energy cutoff are disfavoured, whereas the three BIC-competitive cutoff models (TCPL, Lb-CPL and Lb-TCPL) describe the full sample well (χ²_ν=0.86--1.14)."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "fast-radio-burst"
+   ],
+   "links": [
+    "canon:lorimer-2007"
+   ]
+  },
+  {
    "id": "2612-29260",
    "arxiv": "2612.29260",
    "t": "Rubin and Roman's First View of Little Red Dot Candidates at z ≲ 1",
@@ -70,6 +137,40 @@
    "links": [
     "obj:jupiter",
     "canon:gaia-2016"
+   ]
+  },
+  {
+   "id": "2612-27513",
+   "arxiv": "2612.27513",
+   "t": "HAT-P-11b with NIRSpec/G395H: A Warm Neptune with CO2, Aerosols, and No Evidence for Sulphur Photochemistry",
+   "by": "Lili Alderson, Charlotte Fairman, Sarah E. Moran and 10 others",
+   "date": "2026-12-16",
+   "added": "2026-12-19",
+   "cat": "astro-ph.EP",
+   "status": "37 pages, 17 figures, 6 tables. Accepted for publication in the Astronomical Journal",
+   "url": "https://arxiv.org/abs/2612.27513",
+   "one": "Without the inclusion of stellar contamination, we find a sub-solar metallicity in agreement with previous analyses, but when considering stellar contamination, we find a more enhanced metallicity, consistent with expectations for exo-Neptunes based on the Solar System mass metallicity trend.",
+   "q": "Across both visits, we see increased absorption at 4.4um, corresponding to CO2, but not at 4.05 micron, which would correspond to SO2. We interpret our transmission spectrum with POSEIDON free chemistry retrievals and PICASO thermochemical equilibrium and PICASO+KINETICS disequilibrium forward models.",
+   "how": "We present two JWST NIRSpec/G395H transit observations of the ~800K, 0.45RJ, 0.08MJ exo-Neptune HAT-P-11b, which was previously observed to have an anomalously low metallicity for its mass. We refine the orbital parameters of HAT-P-11b using TESS data to inform our JWST reductions, resulting in a 2.8-5.2um transmission spectrum with a median transit depth uncertainty of 50ppm across three independent reductions.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "With our NIRSpec/G395H data alone, we are unable to constrain the atmospheric composition, with variations in the retrieved CO2 abundance."
+    ],
+    [
+     "From the abstract (2)",
+     "Our forward models strongly favour cloudy 10xsolar."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "spectrum",
+    "transit"
+   ],
+   "links": [
+    "obj:neptune"
    ]
   },
   {

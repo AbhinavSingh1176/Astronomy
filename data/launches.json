@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T22:06:10.690Z",
+ "fetched": "2026-12-19T05:22:47.344Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -23,6 +23,30 @@
    "desc": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude. This launch will…",
    "pad": "Space Launch Complex 40",
    "loc": "Cape Canaveral SFS, FL, USA",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-20T00:36:00.000Z",
+   "win": [
+    "2026-12-20T00:36:00.000Z",
+    "2026-12-20T00:36:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "Arianespace",
+   "ptype": "Commercial",
+   "country": "GF",
+   "rocket": "Ariane 62",
+   "mission": "Metop-SG B1",
+   "mtype": "Earth Science",
+   "orbit": "Sun-Synchronous Orbit",
+   "desc": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "pad": "Ariane Launch Area 4",
+   "loc": "Guiana Space Centre, French Guiana",
    "fail": null,
    "url": null
   },
@@ -287,30 +311,6 @@
    "desc": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
    "pad": "Commercial LC-2",
    "loc": "Wenchang Space Launch Site, People's Republic of China",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-31T00:00:00.000Z",
-   "win": [
-    "2026-12-31T00:00:00.000Z",
-    "2026-12-31T00:00:00.000Z"
-   ],
-   "prec": "Month",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "Arianespace",
-   "ptype": "Commercial",
-   "country": "GF",
-   "rocket": "Ariane 62",
-   "mission": "Metop-SG B1",
-   "mtype": "Earth Science",
-   "orbit": "Sun-Synchronous Orbit",
-   "desc": "Second of EUMETSAT's second generation of Metop weather satellites.",
-   "pad": "Ariane Launch Area 4",
-   "loc": "Guiana Space Centre, French Guiana",
    "fail": null,
    "url": null
   },
