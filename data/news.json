@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T12:22:46.763Z",
+ "fetched": "2026-12-19T17:12:35.299Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,38 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "f0249e13ba5d",
+   "t": "An Ancient Star With Puzzling Chemical Fingerprints",
+   "url": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints",
+   "site": "Universe Today",
+   "date": "2026-12-19T15:12:48.000Z",
+   "sum": "DESI 1917 is may be as old as 13 billion years. It's one of the lowest iron stars ever detected, yet is enhanced with other heavy elements. The puzzling star may have the chemical fingerprints from the Universe's first stars, the hypothetical Population 3 stars, which exploded as supernovae.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "6d1501f86730",
+   "t": "NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes",
+   "url": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes",
+   "site": "Universe Today",
+   "date": "2026-12-19T12:41:52.000Z",
+   "sum": "Despite potentially being one of the most hazardous things to come at us from space, we’ve long had trouble tracking solar storms. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit the Earth, largely because they only had the equivalent of a relatively blurry, small window to look through. Now, a new paper from Craig DeForest of the Southwest Research Institute…",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "a7263804d96a",
+   "t": "Future Moon Bases Could Look Like Ancient Pyramids",
+   "url": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids",
+   "site": "Universe Today",
+   "date": "2026-12-19T12:33:01.000Z",
+   "sum": "Popular media depictions of future lunar habitats show pristine metallic walls—sometimes they’re even painted white, which is a great visual contrast with the blackness of space behind them. Unfortunately, despite the awesome aesthetics, these lunar habitats suffer from one major flaw—you’d have to ship them from Earth, and that’s really really expensive. Space exploration experts know this, and have long focused on…",
+   "desk": "other",
+   "who": []
+  },
   {
    "id": "041997da8579",
    "t": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
@@ -866,26 +898,6 @@
    "who": []
   },
   {
-   "id": "645378b5e212",
-   "t": "The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space",
-   "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space",
-   "site": "Universe Today",
-   "date": "2026-12-15T00:32:31.000Z",
-   "sum": "The Astrosociology Research Institute presented numerous perspectives in its latest newsletter, including contributions from space medic Dr. Ilaria Cinelli and systems architect Christopher Aaron O'Hara, both veterans of analog spaceflight.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "e5fac5d9a560",
-   "t": "Hunting Hidden Black Holes With Space-Based Atomic Clocks",
-   "url": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks",
-   "site": "Universe Today",
-   "date": "2026-12-14T21:28:05.000Z",
-   "sum": "Ever since they were discovered more than a decade ago, scientists have been dreaming of new ways of detecting gravitational waves. A new paper in Physical Review D from researchers at UC Berkeley suggests using a new type of space-based detector that centers around ultra-precise atomic clocks floating 10 million kilometers apart from each other—and they can “see” the part of the gravitational wave spectrum that…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "7998fb62c3d4",
    "t": "Mars Odyssey Comes to an End",
    "url": "https://skyandtelescope.org/astronomy-news/mars-odyssey-comes-to-an-end/",
@@ -896,16 +908,6 @@
    "who": [
     "NASA"
    ]
-  },
-  {
-   "id": "c0a48aed6cf1",
-   "t": "The JWST Spots Exomoons and Other Oddities in Orion",
-   "url": "https://www.universetoday.com/articles/the-jwst-spots-exomoons-and-other-oddities-in-orion",
-   "site": "Universe Today",
-   "date": "2026-12-14T20:08:44.000Z",
-   "sum": "Astronomers working with the JWST have examined the Orion Nebula Cluster and made some surprising discoveries. There are three new exoplanets candidates, so young that they may still have their primordiat atmospheres. There are also variable planets, something no astronomer ever thought to even look for.",
-   "desk": "astronomy",
-   "who": []
   },
   {
    "id": "74b6d1800b94",
