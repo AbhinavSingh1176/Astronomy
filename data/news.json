@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T05:22:47.311Z",
+ "fetched": "2026-12-19T12:22:46.763Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,28 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "041997da8579",
+   "t": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-19T06:01:22.000Z",
+   "sum": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster… The post Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "be0b42cda081",
+   "t": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
+   "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/",
+   "site": "European Spaceflight",
+   "date": "2026-12-19T06:00:22.000Z",
+   "sum": "The extent of the UK Government’s ownership of SaxaVord Spaceport has been revealed for the first time, almost two months after it completed a £30 million equity investment in the facility. Speaking before the Scottish Affairs Committee on 9 December, Secretary of State for Scotland Douglas Alexander revealed the approximate size of the government’s stake […] The post UK Government’s Ownership Stake in SaxaVord…",
+   "desk": "other",
+   "who": []
+  },
   {
    "id": "d44634337fd0",
    "t": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
@@ -782,42 +804,6 @@
    ]
   },
   {
-   "id": "b380fd94a446",
-   "t": "Aqua Satellite Eyes Punjab Fires",
-   "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-   "site": "NASA",
-   "date": "2026-12-16T05:01:00.000Z",
-   "sum": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-   "desk": "other",
-   "who": [
-    "ISRO"
-   ]
-  },
-  {
-   "id": "5b27956bf32d",
-   "t": "ESA Makes “Historic Decision” For Future Spaceflight",
-   "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-16T00:57:43.000Z",
-   "sum": "In a “historic decision,” the European Space Agency’s 23 Member States agreed today to develop their own capability to put astronauts in space and pursue other human and robotic spaceflight […]",
-   "desk": "missions",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "ba32abca45be",
-   "t": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-16T00:39:49.000Z",
-   "sum": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC).",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
    "id": "0aa2a9b745a3",
    "t": "Lightning on Venus? Good Question",
    "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
@@ -992,6 +978,16 @@
    "date": "2026-12-10T09:00:00.000Z",
    "sum": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
    "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "10738703c49c",
+   "t": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+   "url": "https://www.eso.org/public/news/eso2615/",
+   "site": "ESO",
+   "date": "2026-12-10T08:00:00.000Z",
+   "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
+   "desk": "astronomy",
    "who": []
   }
  ]

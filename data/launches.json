@@ -1,31 +1,7 @@
 {
- "fetched": "2026-12-19T05:22:47.344Z",
+ "fetched": "2026-12-19T12:22:46.969Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "net": "2026-12-19T08:53:00.000Z",
-   "win": [
-    "2026-12-19T08:53:00.000Z",
-    "2026-12-19T11:18:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "Amazon Leo (LF-04)",
-   "mtype": "Communications",
-   "orbit": "Low Earth Orbit",
-   "desc": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude. This launch will…",
-   "pad": "Space Launch Complex 40",
-   "loc": "Cape Canaveral SFS, FL, USA",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
    "name": "Ariane 62 | Metop-SG B1",
@@ -221,14 +197,14 @@
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "name": "Long March 4B | Undisclosed payload",
-   "net": "2026-12-26T10:00:00.000Z",
+   "net": "2026-12-26T11:40:00.000Z",
    "win": [
-    "2026-12-26T10:00:00.000Z",
-    "2026-12-26T13:00:00.000Z"
+    "2026-12-26T11:32:00.000Z",
+    "2026-12-26T11:54:00.000Z"
    ],
    "prec": "Hour",
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "provider": "China Aerospace Science and Technology Corporation",
    "ptype": "Government",
    "country": "CN",
@@ -961,9 +937,57 @@
    "loc": "Vandenberg SFB, CA, USA",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "0c69c87a-a253-4cdd-b83f-f434ff0f666b",
+   "name": "Soyuz 2.1a | Soyuz MS-30",
+   "net": "2027-03-31T00:00:00.000Z",
+   "win": [
+    "2027-03-31T00:00:00.000Z",
+    "2027-03-31T00:00:00.000Z"
+   ],
+   "prec": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+   "ptype": "Government",
+   "country": "KZ",
+   "rocket": "Soyuz 2.1a",
+   "mission": "Soyuz MS-30",
+   "mtype": "Human Exploration",
+   "orbit": "Low Earth Orbit",
+   "desc": "Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham.",
+   "pad": "31/6",
+   "loc": "Baikonur Cosmodrome, Republic of Kazakhstan",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
+  {
+   "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+   "net": "2026-12-19T11:18:00.000Z",
+   "win": [
+    "2026-12-19T08:54:00.000Z",
+    "2026-12-19T11:18:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "In Flight",
+   "statusName": "Launch in Flight",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "Amazon Leo (LF-04)",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude. This launch will…",
+   "pad": "Space Launch Complex 40",
+   "loc": "Cape Canaveral SFS, FL, USA",
+   "fail": null,
+   "url": null
+  },
   {
    "id": "71b49ac5-941f-4804-9943-e9346877914a",
    "name": "Long March 6A | Yaogan 50-05",
@@ -1417,30 +1441,6 @@
    "desc": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
    "pad": "Space Launch Complex 40",
    "loc": "Cape Canaveral SFS, FL, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "13270554-4bdb-42ae-916f-1bb54492204f",
-   "name": "Long March 6C | 4 satellites",
-   "net": "2026-11-29T03:53:00.000Z",
-   "win": [
-    "2026-11-29T03:46:00.000Z",
-    "2026-11-29T04:15:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "ptype": "Government",
-   "country": "CN",
-   "rocket": "Long March 6C",
-   "mission": "4 satellites",
-   "mtype": "Earth Science",
-   "orbit": "Sun-Synchronous Orbit",
-   "desc": "Share-ride of 4 commercial Earth observation and technology demonstration satellites to SSO, including CAS' AIRSAT-12 & 13 X-band radar Earth observation satellites. Details TBD.",
-   "pad": "Launch Complex 16 CZ-6C Pad",
-   "loc": "Taiyuan Satellite Launch Center, People's Republic of China",
    "fail": null,
    "url": null
   }
