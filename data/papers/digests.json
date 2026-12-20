@@ -2,6 +2,35 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-29289",
+   "arxiv": "2612.29289",
+   "t": "Seeding the First Galaxies through Primordial Black Hole Clustering",
+   "by": "Wei-Xiang Feng and Florian Kühnel",
+   "date": "2026-12-17",
+   "added": "2026-12-20",
+   "cat": "astro-ph.GA",
+   "status": "6 pages, 3 figures, plus appendix (1 figure, 1 table)",
+   "url": "https://arxiv.org/abs/2612.29289",
+   "one": "Subsequent accretion can grow these seeds into the massive early black holes revealed by the James Webb Space Telescope, connecting a population of small primordial objects with the emergence of the first galactic nuclei.",
+   "q": "We study an effective mechanism by which stellar-mass primordial black holes (PBHs) assemble into massive seeds for the first galaxies, which naturally avoids the cosmic microwave background μ-distortion constraints associated with forming massive PBHs directly. Energy loss to the surrounding dark matter draws the PBHs towards the halo centre, where they form a dense cluster and can merge into a larger black hole.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "accretion-disc",
+    "black-hole",
+    "cosmic-microwave-background",
+    "dark-matter"
+   ],
+   "links": [
+    "obj:jwst",
+    "obj:cmb",
+    "canon:rubin-ford-1970"
+   ]
+  },
+  {
    "id": "2612-29438",
    "arxiv": "2612.29438",
    "t": "Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597",
@@ -138,6 +167,59 @@
     "obj:jupiter",
     "canon:gaia-2016"
    ]
+  },
+  {
+   "id": "2612-26444",
+   "arxiv": "2612.26444",
+   "t": "Assessing Eclipse Occurrence and Timing Uncertainties for Ariel's Mission Candidate Sample: A Multi-Instrument Confirmation Strategy",
+   "by": "Zoutong Shen and Billy Edwards",
+   "date": "2026-12-16",
+   "added": "2026-12-20",
+   "cat": "astro-ph.EP",
+   "status": "26 pages, 11 figures, 9 tables. Accepted for publication in RAS Techniques and Instruments (RASTI)",
+   "url": "https://arxiv.org/abs/2612.26444",
+   "one": "Among them, we identify 439 systems with radial-velocity data and a catalogued circular orbit, whose timing uncertainties may be overestimated by the population prior, and flag these as lower-priority confirmation candidates.",
+   "q": "The Ariel Space Mission will characterise exoplanet atmospheres through transmission and emission spectroscopy for ~1000 targets across four observational tiers. However, this strategy assumes eclipses occur and can be efficiently scheduled, raising two critical uncertainties: (1) geometric ambiguity questioning whether the occurrence of eclipses is guaranteed, and (2) eclipse timing uncertainties exceeding observation windows.",
+   "how": "We develop a Bayesian MCMC framework using Rayleigh-Exponential (RE) eccentricity priors tailored to the Ariel Mission Candidates (MCs, N=808) to quantify both uncertainties. We evaluate TESS, CHEOPS, PLATO, and Pandora for their eclipse confirmation capability using instrument-specific response curves, noise models, and observing strategies.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Our analysis identifies 104 geometrically ambiguous targets (12.9%) with uncertain eclipse occurrence and 510 timing-ambiguous targets (73.8% of high-confidence eclipsers) whose timing uncertainty exceeds eclipse duration."
+    ],
+    [
+     "From the abstract (2)",
+     "Among high-priority targets, defined as those requiring Nᵢₙₜ ≤ 10 Ariel eclipse observations to reach an SNR of 5, 256 geometrically or timing-ambiguous candidates remain unconfirmed and warrant pre-mission follow-up."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "spectrum"
+   ],
+   "links": [
+    "canon:mayor-queloz-1995"
+   ]
+  },
+  {
+   "id": "2612-26050",
+   "arxiv": "2612.26050",
+   "t": "Comparative Analysis of Solar Granulation Across Magnetic Regions",
+   "by": "Ananthapadmanabhan K K and Nitin Yadav",
+   "date": "2026-12-16",
+   "added": "2026-12-20",
+   "cat": "astro-ph.SR",
+   "status": "accepted for publication in JOAA",
+   "url": "https://arxiv.org/abs/2612.26050",
+   "one": "Our results show that the characteristic granulation scale (approx. 1-1.5 Mm) is insensitive to magnetic field strength, set primarily by radiative cooling and stratification.",
+   "q": "Solar granulation, the surface manifestation of near-surface convection, is central to linking the solar interior and atmosphere. Granules are identified as coherent upflows at optical depth unity, enabling consistent comparisons across magnetic environments.",
+   "how": "We present a comparative study of photospheric granulation in Quiet Sun, Weak Plage, and Strong Plage regions using high resolution radiative magnetohydrodynamic simulations. We analyze granule sizes, shapes, thermodynamic and kinematic properties, fractal scaling, vorticity, and acoustic energy flux.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [],
+   "links": []
   },
   {
    "id": "2612-27513",
