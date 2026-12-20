@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T05:11:55.566Z",
+ "fetched": "2026-12-20T12:29:00.017Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -836,18 +836,6 @@
    ]
   },
   {
-   "id": "e9c6e3ffbd19",
-   "t": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
-   "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
-   "site": "European Spaceflight",
-   "date": "2026-12-16T06:00:24.000Z",
-   "sum": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain. However, with the European Space Agency denying direct involvement despite the regional government having claimed its support, Spanish rocket builder PLD Space questioning the technical feasibility of launch operations, and no […] The post Is Spain’s €220M…",
-   "desk": "launch",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
    "id": "0aa2a9b745a3",
    "t": "Lightning on Venus? Good Question",
    "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
@@ -992,6 +980,16 @@
    "date": "2026-12-10T09:00:00.000Z",
    "sum": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
    "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "10738703c49c",
+   "t": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+   "url": "https://www.eso.org/public/news/eso2615/",
+   "site": "ESO",
+   "date": "2026-12-10T08:00:00.000Z",
+   "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
+   "desk": "astronomy",
    "who": []
   }
  ]

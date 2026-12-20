@@ -1,7 +1,19 @@
 {
- "fetched": "2026-12-18T22:06:09.742Z",
+ "fetched": "2026-12-20T12:28:59.358Z",
  "source": "NASA Astronomy Picture of the Day (science.nasa.gov/apod)",
  "days": [
+  {
+   "date": "2026-12-20",
+   "title": "Solstice: A Year of California Sunsets",
+   "text": "Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA. The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice, and furthest north of west on the June solstice. Tomorrow is the December solstice, the day of least sunlight in the Northern Hemisphere and of most sunlight in the Southern Hemisphere. Solar heating and stored energy in the Earth's surface and atmosphere are near their lowest during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, daylight hours will now increase every day until June. Tomorrow's picture: galaxy barred",
+   "media": "image",
+   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
+   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
+   "thumb": null,
+   "credit": null,
+   "by": "Aaron Wilhelm",
+   "page": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+  },
   {
    "date": "2026-12-18",
    "title": "Candidate GRB Lens Pair",
@@ -157,18 +169,6 @@
    "credit": null,
    "by": "NASA, Juno, SwRI, MSSS; Processing & License: Matt Brealey, Seán Doran",
    "page": "https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/"
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Voyager's Neptune",
-   "text": "Cruising through the outer solar system, the Voyager 2 spacecraft made its closest approach to Neptune on August 25, 1989, the only spacecraft to visit the most distant ice giant planet. Based on the images recorded during its close encounter and in the following days, this inspired composited scene covers the dim outer planet, largest moon Triton, and faint system of rings. From just beyond Neptune's orbit, the interplanetary perspective looks back toward the Sun, capturing the planet and Triton as thin sunlit crescents. Cirrus clouds and a dark band circle Neptune's south polar region, with a cloudy vortex above the pole itself. Parts of the very faint ring system along with the three bright ring arcs were first imaged by Voyager during the fly-by, though the faintest segments are modeled in this composited picture. Spanning 7.5 degrees, the background starfield is composed from sky survey data centered on the constellation Camelopardalis, corresponding to the outbound Voyager's view of the magnificent Neptunian system. Still cruising in 2026, the Voyager 2 spacecraft is now in interstellar space. Tomorrow's picture: swirling",
-   "media": "image",
-   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Neptune-South-Pole-Voyager-2_2327x1670.jpg?w=2048&h=1669&fit=clip",
-   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Neptune-South-Pole-Voyager-2_2327x1670.jpg",
-   "thumb": null,
-   "credit": "Assembly/Processing - Rolf Olsen, Data - Voyager 2, NASA Planetary Data System",
-   "by": "Assembly/Processing - Rolf Olsen, Data - Voyager 2, NASA Planetary Data System",
-   "page": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/"
   }
  ]
 }

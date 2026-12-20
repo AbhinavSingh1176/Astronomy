@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T05:11:54.894Z",
+ "fetched": "2026-12-20T12:28:59.564Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -8,8 +8,8 @@
    "dishes": [
     {
      "name": "DSS25",
-     "az": 280,
-     "el": 17,
+     "az": 180,
+     "el": 25,
      "up": [],
      "down": [],
      "targets": []
@@ -23,64 +23,40 @@
      "targets": []
     },
     {
-     "name": "DSS26",
-     "az": 121,
-     "el": 52,
-     "up": [
-      {
-       "sc": "James Webb Space Telescope",
-       "rate": 0,
-       "band": "S",
-       "power": 0.1
-      }
-     ],
+     "name": "DSS23",
+     "az": 177,
+     "el": 66,
+     "up": [],
      "down": [
       {
-       "sc": "James Webb Space Telescope",
-       "rate": 28000000,
-       "band": "K",
-       "power": -91
+       "sc": "Mars Reconnaissance Orbiter",
+       "rate": 3000000,
+       "band": "X",
+       "power": -110
       },
       {
-       "sc": "James Webb Space Telescope",
-       "rate": 40000,
-       "band": "S",
+       "sc": "Mars Express",
+       "rate": 262200,
+       "band": "X",
        "power": -120
       }
      ],
      "targets": [
       {
-       "code": "JWST",
-       "name": "James Webb Space Telescope",
+       "code": "M01O",
+       "name": "Mars Odyssey",
        "km": null,
        "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS23",
-     "az": 254,
-     "el": 21,
-     "up": [
+      },
       {
-       "sc": "MMS 3",
-       "rate": 0,
-       "band": "S",
-       "power": 0.2
-      }
-     ],
-     "down": [
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": null,
+       "rtlt": null
+      },
       {
-       "sc": "MMS 3",
-       "rate": 2500000,
-       "band": "S",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "MMS3",
-       "name": "MMS 3",
+       "code": "MEX",
+       "name": "Mars Express",
        "km": null,
        "rtlt": null
       }
@@ -88,56 +64,13 @@
     },
     {
      "name": "DSS24",
-     "az": 222,
-     "el": 67,
-     "up": [
-      {
-       "sc": "CAPSTONE",
-       "rate": 0,
-       "band": "X",
-       "power": 2
-      }
-     ],
-     "down": [],
-     "targets": [
-      {
-       "code": "CAPS",
-       "name": "CAPSTONE",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mdscc",
-   "name": "Madrid, Spain",
-   "dishes": [
-    {
-     "name": "DSS63",
-     "az": 207,
-     "el": 60,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "GBRA",
-       "name": "Ground Based Radio Astronomy",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS53",
-     "az": 207,
-     "el": 61,
+     "az": 205,
+     "el": 66,
      "up": [
       {
        "sc": "Juno",
        "rate": 0,
-       "band": "S",
+       "band": "X",
        "power": 18
       }
      ],
@@ -159,38 +92,22 @@
      ]
     },
     {
-     "name": "DSS55",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS54",
-     "az": 90,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS65",
-     "az": 184,
-     "el": 61,
-     "up": [],
-     "down": [
+     "name": "DSS26",
+     "az": 177,
+     "el": 66,
+     "up": [
       {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 3000000,
-       "band": "X",
-       "power": -120
+       "sc": "Mars Science Laboratory (Curiosity)",
+       "rate": 0,
+       "band": "S",
+       "power": 18
       }
      ],
+     "down": [],
      "targets": [
       {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
+       "code": "MSL",
+       "name": "Mars Science Laboratory (Curiosity)",
        "km": null,
        "rtlt": null
       }
@@ -199,49 +116,85 @@
    ]
   },
   {
-   "id": "cdscc",
-   "name": "Canberra, Australia",
+   "id": "mdscc",
+   "name": "Madrid, Spain",
    "dishes": [
     {
-     "name": "DSS43",
-     "az": 301,
-     "el": 19,
+     "name": "DSS55",
+     "az": 0,
+     "el": 90,
      "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS53",
+     "az": 239,
+     "el": 14,
+     "up": [
+      {
+       "sc": "STEREO A",
+       "rate": 0,
+       "band": "S",
+       "power": 10
+      }
+     ],
      "down": [
       {
-       "sc": "Voyager 1",
-       "rate": 160,
+       "sc": "STEREO A",
+       "rate": 480000,
        "band": "X",
-       "power": -160
+       "power": -120
       }
      ],
      "targets": [
       {
-       "code": "VGR1",
-       "name": "Voyager 1",
+       "code": "STA",
+       "name": "STEREO A",
        "km": null,
        "rtlt": null
       }
      ]
     },
     {
-     "name": "DSS35",
-     "az": 15,
-     "el": 36,
-     "up": [],
-     "down": [],
-     "targets": []
+     "name": "DSS54",
+     "az": 186,
+     "el": 22,
+     "up": [
+      {
+       "sc": "IMAP",
+       "rate": 0,
+       "band": "X",
+       "power": 2
+      }
+     ],
+     "down": [
+      {
+       "sc": "IMAP",
+       "rate": 714300,
+       "band": "X",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "IMAP",
+       "name": "IMAP",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     },
     {
-     "name": "DSS34",
-     "az": 304,
-     "el": 66,
+     "name": "DSS65",
+     "az": 156,
+     "el": 25,
      "up": [
       {
        "sc": "SOHO",
        "rate": 0,
        "band": "S",
-       "power": 1.8
+       "power": 0.1
       }
      ],
      "down": [
@@ -262,15 +215,150 @@
      ]
     },
     {
-     "name": "DSS36",
-     "az": 297,
-     "el": 63,
-     "up": [],
-     "down": [],
+     "name": "DSS63",
+     "az": 161,
+     "el": 27,
+     "up": [
+      {
+       "sc": "New Horizons",
+       "rate": 0,
+       "band": "X",
+       "power": 18
+      }
+     ],
+     "down": [
+      {
+       "sc": "New Horizons",
+       "rate": 631.3,
+       "band": "X",
+       "power": -150
+      },
+      {
+       "sc": "New Horizons",
+       "rate": 0,
+       "band": "X",
+       "power": -170
+      }
+     ],
      "targets": [
       {
        "code": "NHPC",
        "name": "New Horizons",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS56",
+     "az": 193,
+     "el": 28,
+     "up": [
+      {
+       "sc": "WIND",
+       "rate": 0,
+       "band": "X",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "WIND",
+       "rate": 6400,
+       "band": "S",
+       "power": -130
+      },
+      {
+       "sc": "WIND",
+       "rate": 73510,
+       "band": "S",
+       "power": -120
+      }
+     ],
+     "targets": [
+      {
+       "code": "WIND",
+       "name": "WIND",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdscc",
+   "name": "Canberra, Australia",
+   "dishes": [
+    {
+     "name": "DSS35",
+     "az": 117,
+     "el": 14,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS43",
+     "az": 207,
+     "el": 16,
+     "up": [],
+     "down": [
+      {
+       "sc": "Voyager 2",
+       "rate": 160,
+       "band": "X",
+       "power": -160
+      }
+     ],
+     "targets": [
+      {
+       "code": "VGR2",
+       "name": "Voyager 2",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS34",
+     "az": 327,
+     "el": 27,
+     "up": [
+      {
+       "sc": "Korea Pathfinder Lunar Orbiter",
+       "rate": 0,
+       "band": "S",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "Korea Pathfinder Lunar Orbiter",
+       "rate": 8192,
+       "band": "S",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "KPLO",
+       "name": "Korea Pathfinder Lunar Orbiter",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS36",
+     "az": 236,
+     "el": 33,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "TESS",
+       "name": "Transiting Exoplanet Survey Satellite",
        "km": null,
        "rtlt": null
       }
