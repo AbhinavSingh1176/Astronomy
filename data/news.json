@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T12:29:00.017Z",
+ "fetched": "2026-12-20T21:42:19.031Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,40 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "4fa7518c60f2",
+   "t": "New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System",
+   "url": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system",
+   "site": "Universe Today",
+   "date": "2026-12-20T20:24:02.000Z",
+   "sum": "A CSIC team has compared the light reflected by the comet—visible from Earth between July and November 2025—with that of one of NASA's primitive meteorites.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "5c4d3d264bf4",
+   "t": "What’s Happening in Space Policy December 20-31, 2026",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-20T16:29:04.000Z",
+   "sum": "Here is SpacePolicyOnline.com’s list of space policy events for the rest of the year, December 20-31, 2026, and any insight we can offer about them. The House is scheduled to […]",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "d99573835e29",
+   "t": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-20T14:24:25.000Z",
+   "sum": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
   {
    "id": "86883d1c7386",
    "t": "Starship Flight 16 set for launch with double catch attempt at Starbase",
@@ -812,30 +846,6 @@
    "who": []
   },
   {
-   "id": "8b93f40c120b",
-   "t": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-   "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-   "site": "NASA",
-   "date": "2026-12-16T13:16:11.000Z",
-   "sum": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "b1c23290e0d8",
-   "t": "NASA’s Hubble Catches an Exploding Star",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-   "site": "NASA",
-   "date": "2026-12-16T13:06:22.000Z",
-   "sum": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "0aa2a9b745a3",
    "t": "Lightning on Venus? Good Question",
    "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
@@ -884,16 +894,6 @@
    "site": "Sky & Telescope",
    "date": "2026-12-15T13:00:00.000Z",
    "sum": "December marks “shadow season” for Jupiter, as we can watch the four Galilean moons cast their shadows on the giant planet. The post Explore the Shadows of Jupiter’s Moons appeared first on Sky & Telescope.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "74c286d264c3",
-   "t": "Trappist-1 System Could Be Plagued By False Positive Biosignatures, Says Paper",
-   "url": "https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper",
-   "site": "Universe Today",
-   "date": "2026-12-15T10:01:00.000Z",
-   "sum": "The quest to find bonafide biosignatures on a planet in the Trappist-1 exoplanetary system could likely be fraught with false positives, says new paper.",
    "desk": "astronomy",
    "who": []
   },

@@ -1,55 +1,7 @@
 {
- "fetched": "2026-12-20T05:11:57.275Z",
+ "fetched": "2026-12-20T21:42:19.593Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-20T20:59:29.000Z",
-   "win": [
-    "2026-12-20T20:45:00.000Z",
-    "2026-12-21T00:45:00.000Z"
-   ],
-   "prec": "Second",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "Starlink Group 15-21",
-   "mtype": "Communications",
-   "orbit": "Low Earth Orbit",
-   "desc": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "pad": "Space Launch Complex 4E",
-   "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "name": "Starship V3 | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-20T21:00:00.000Z",
-   "win": [
-    "2026-12-20T21:00:00.000Z",
-    "2026-12-20T22:15:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Starship V3",
-   "mission": "Starlink Group 31-3 (Starship Flight 16)",
-   "mtype": "Communications",
-   "orbit": "Low Earth Orbit",
-   "desc": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching. The ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the…",
-   "pad": "Orbital Launch Pad 2",
-   "loc": "SpaceX Starbase, TX, USA",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
    "name": "Long March 8A | SatNet LEO Group",
@@ -95,6 +47,30 @@
    "desc": "Details TBD.",
    "pad": "Launch Area 95A",
    "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "name": "Starship V3 | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-21T21:00:00.000Z",
+   "win": [
+    "2026-12-21T21:00:00.000Z",
+    "2026-12-21T22:15:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Starship V3",
+   "mission": "Starlink Group 31-3 (Starship Flight 16)",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching. The ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the…",
+   "pad": "Orbital Launch Pad 2",
+   "loc": "SpaceX Starbase, TX, USA",
    "fail": null,
    "url": null
   },
@@ -171,8 +147,8 @@
    "url": null
   },
   {
-   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net": "2026-12-23T20:02:00.000Z",
    "win": [
     "2026-12-23T20:02:00.000Z",
@@ -185,7 +161,7 @@
    "ptype": "Commercial",
    "country": "US",
    "rocket": "Falcon 9 Block 5",
-   "mission": "Starlink Group 15-19",
+   "mission": "Starlink Group 15-21",
    "mtype": "Communications",
    "orbit": "Low Earth Orbit",
    "desc": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
@@ -311,6 +287,30 @@
    "desc": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
    "pad": "Commercial LC-2",
    "loc": "Wenchang Space Launch Site, People's Republic of China",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "net": "2026-12-30T18:21:00.000Z",
+   "win": [
+    "2026-12-30T18:21:00.000Z",
+    "2026-12-30T22:21:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "Starlink Group 15-19",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "pad": "Space Launch Complex 4E",
+   "loc": "Vandenberg SFB, CA, USA",
    "fail": null,
    "url": null
   },
