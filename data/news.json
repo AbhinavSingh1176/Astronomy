@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T21:42:19.031Z",
+ "fetched": "2026-12-21T05:48:50.582Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,16 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "330990b53c27",
+   "t": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-20T23:40:59.000Z",
+   "sum": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
+   "desk": "launch",
+   "who": []
+  },
   {
    "id": "4fa7518c60f2",
    "t": "New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System",
@@ -833,16 +843,6 @@
    "date": "2026-12-16T15:00:00.000Z",
    "sum": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared first on SpaceNews.",
    "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "af7e9de724f6",
-   "t": "Everyone's pivoting to military space—except this deep space startup",
-   "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-   "site": "Arstechnica",
-   "date": "2026-12-16T14:43:16.000Z",
-   "sum": "Can one build a profitable space company whose primary purpose is space exploration?",
-   "desk": "policy",
    "who": []
   },
   {
