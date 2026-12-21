@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T05:48:50.582Z",
+ "fetched": "2026-12-21T15:37:54.609Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,28 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "b8a32c244cf5",
+   "t": "Ashes of the First Stars, Hidden in Plain Sight",
+   "url": "https://skyandtelescope.org/uncategorized/ashes-of-the-first-stars-hidden-in-plain-sight/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-21T14:00:00.000Z",
+   "sum": "In the glare of a distant quasar lurks what may be the most pristine galaxy ever found. If it has any stars, they formed in strange ways. The post Ashes of the First Stars, Hidden in Plain Sight appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "ecfc55dead75",
+   "t": "ESA to Launch European Crew Capsule Call as Early as February 2027",
+   "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+   "site": "European Spaceflight",
+   "date": "2026-12-21T06:00:03.000Z",
+   "sum": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome on 15 December, member states agreed to reallocate €100 million in previously subscribed funding to support preparatory studies and technology […] The post ESA to Launch European Crew Capsule Call…",
+   "desk": "launch",
+   "who": [
+    "ESA"
+   ]
+  },
   {
    "id": "330990b53c27",
    "t": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
@@ -571,9 +593,9 @@
    "who": []
   },
   {
-   "id": "ffc246fef499",
+   "id": "610c2ccd7f53",
    "t": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-   "url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+   "url": "https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/",
    "site": "NASASpaceflight",
    "date": "2026-12-17T19:47:35.000Z",
    "sum": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com.",
@@ -836,16 +858,6 @@
    "who": []
   },
   {
-   "id": "eca5cf12511e",
-   "t": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-   "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-   "site": "SpaceNews",
-   "date": "2026-12-16T15:00:00.000Z",
-   "sum": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared first on SpaceNews.",
-   "desk": "launch",
-   "who": []
-  },
-  {
    "id": "0aa2a9b745a3",
    "t": "Lightning on Venus? Good Question",
    "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
@@ -980,16 +992,6 @@
    "date": "2026-12-10T09:00:00.000Z",
    "sum": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
    "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "10738703c49c",
-   "t": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
-   "url": "https://www.eso.org/public/news/eso2615/",
-   "site": "ESO",
-   "date": "2026-12-10T08:00:00.000Z",
-   "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
-   "desk": "astronomy",
    "who": []
   }
  ]

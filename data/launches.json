@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T05:48:50.272Z",
+ "fetched": "2026-12-21T15:37:54.878Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -29,12 +29,12 @@
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "name": "Starship V3 | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-21T21:00:00.000Z",
+   "net": "2026-12-21T21:01:35.000Z",
    "win": [
     "2026-12-21T21:00:00.000Z",
     "2026-12-21T22:15:00.000Z"
    ],
-   "prec": "Minute",
+   "prec": "Second",
    "status": "Go",
    "statusName": "Go for Launch",
    "provider": "SpaceX",
