@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T14:13:03.253Z",
+ "fetched": "2026-12-22T23:13:45.933Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -16,145 +16,30 @@
     },
     {
      "name": "DSS25",
-     "az": 231,
-     "el": 56,
-     "up": [],
-     "down": [
-      {
-       "sc": "Mars Reconnaissance Orbiter",
-       "rate": 3000000,
-       "band": "X",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "M01O",
-       "name": "Mars Odyssey",
-       "km": null,
-       "rtlt": null
-      },
-      {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS23",
      "az": 180,
      "el": 90,
      "up": [],
      "down": [],
-     "targets": [
-      {
-       "code": "JNO",
-       "name": "Juno",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS24",
-     "az": 231,
-     "el": 56,
-     "up": [
-      {
-       "sc": "Mars Science Laboratory (Curiosity)",
-       "rate": 0,
-       "band": "X",
-       "power": 18
-      }
-     ],
-     "down": [],
-     "targets": [
-      {
-       "code": "MSL",
-       "name": "Mars Science Laboratory (Curiosity)",
-       "km": null,
-       "rtlt": null
-      }
-     ]
+     "targets": []
     },
     {
      "name": "DSS26",
-     "az": 237,
-     "el": 49,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "PSYC",
-       "name": "Psyche",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mdscc",
-   "name": "Madrid, Spain",
-   "dishes": [
-    {
-     "name": "DSS55",
-     "az": 0,
+     "az": 180,
      "el": 90,
      "up": [],
      "down": [],
      "targets": []
     },
     {
-     "name": "DSS63",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS56",
-     "az": 206,
-     "el": 23,
-     "up": [
-      {
-       "sc": "Advanced Composition Explorer",
-       "rate": 0,
-       "band": "S",
-       "power": 0.2
-      }
-     ],
-     "down": [
-      {
-       "sc": "Advanced Composition Explorer",
-       "rate": 87650,
-       "band": "S",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "ACE",
-       "name": "Advanced Composition Explorer",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS54",
-     "az": 182,
+     "name": "DSS23",
+     "az": 207,
      "el": 29,
      "up": [
       {
        "sc": "SOHO",
        "rate": 0,
        "band": "S",
-       "power": 1.8
+       "power": 0.1
       }
      ],
      "down": [
@@ -162,7 +47,7 @@
        "sc": "SOHO",
        "rate": 245800,
        "band": "S",
-       "power": -110
+       "power": -120
       }
      ],
      "targets": [
@@ -175,9 +60,9 @@
      ]
     },
     {
-     "name": "DSS53",
-     "az": 140,
-     "el": 18,
+     "name": "DSS24",
+     "az": 155,
+     "el": 37,
      "up": [
       {
        "sc": "MMS 4",
@@ -202,57 +87,28 @@
        "rtlt": null
       }
      ]
-    },
-    {
-     "name": "DSS65",
-     "az": 229,
-     "el": 61,
-     "up": [
-      {
-       "sc": "Chandra",
-       "rate": 0,
-       "band": "S",
-       "power": 0.1
-      }
-     ],
-     "down": [
-      {
-       "sc": "Chandra",
-       "rate": 1188000,
-       "band": "S",
-       "power": -110
-      }
-     ],
-     "targets": [
-      {
-       "code": "CHDR",
-       "name": "Chandra",
-       "km": null,
-       "rtlt": null
-      }
-     ]
     }
    ]
   },
   {
-   "id": "cdscc",
-   "name": "Canberra, Australia",
+   "id": "mdscc",
+   "name": "Madrid, Spain",
    "dishes": [
     {
-     "name": "DSS36",
-     "az": 100,
-     "el": 20,
+     "name": "DSS55",
+     "az": 0,
+     "el": 90,
      "up": [],
      "down": [],
      "targets": []
     },
     {
-     "name": "DSS35",
-     "az": 58,
-     "el": 18,
+     "name": "DSS63",
+     "az": 92,
+     "el": 54,
      "up": [
       {
-       "sc": "Juno",
+       "sc": "Europa Clipper",
        "rate": 0,
        "band": "X",
        "power": 18
@@ -260,8 +116,130 @@
      ],
      "down": [
       {
+       "sc": "Europa Clipper",
+       "rate": 50000,
+       "band": "X",
+       "power": -130
+      }
+     ],
+     "targets": [
+      {
+       "code": "EURC",
+       "name": "Europa Clipper",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS53",
+     "az": 100,
+     "el": 57,
+     "up": [
+      {
+       "sc": "Roman Space Telescope",
+       "rate": 0,
+       "band": "S",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "Roman Space Telescope",
+       "rate": 354500,
+       "band": "S",
+       "power": -100
+      }
+     ],
+     "targets": [
+      {
+       "code": "RST",
+       "name": "Roman Space Telescope",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS65",
+     "az": 81,
+     "el": 56,
+     "up": [
+      {
+       "sc": "ESCAPADE Gold",
+       "rate": 0,
+       "band": "S",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "ESCAPADE Gold",
+       "rate": 8000,
+       "band": "X",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "ESCG",
+       "name": "ESCAPADE Gold",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS54",
+     "az": 167,
+     "el": 60,
+     "up": [
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 0,
+       "band": "S",
+       "power": 4.8
+      }
+     ],
+     "down": [
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 40000,
+       "band": "S",
+       "power": -120
+      },
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 28000000,
+       "band": "K",
+       "power": -91
+      }
+     ],
+     "targets": [
+      {
+       "code": "JWST",
+       "name": "James Webb Space Telescope",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS56",
+     "az": 91,
+     "el": 21,
+     "up": [
+      {
        "sc": "Juno",
-       "rate": 22000,
+       "rate": 0,
+       "band": "S",
+       "power": 18
+      }
+     ],
+     "down": [
+      {
+       "sc": "Juno",
+       "rate": 40000,
        "band": "X",
        "power": -130
       }
@@ -274,24 +252,68 @@
        "rtlt": null
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "cdscc",
+   "name": "Canberra, Australia",
+   "dishes": [
     {
      "name": "DSS34",
-     "az": 15,
-     "el": 90,
+     "az": 7,
+     "el": 75,
      "up": [],
      "down": [
       {
-       "sc": "James Webb Space Telescope",
-       "rate": 0,
-       "band": "S",
+       "sc": "Lucy",
+       "rate": 20000,
+       "band": "X",
        "power": -140
       }
      ],
      "targets": [
       {
-       "code": "JWST",
-       "name": "James Webb Space Telescope",
+       "code": "LUCY",
+       "name": "Lucy",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS35",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS43",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS36",
+     "az": 94,
+     "el": 39,
+     "up": [],
+     "down": [
+      {
+       "sc": "Parker Solar Probe",
+       "rate": 80.12,
+       "band": "X",
+       "power": -160
+      }
+     ],
+     "targets": [
+      {
+       "code": "SPP",
+       "name": "Parker Solar Probe",
        "km": null,
        "rtlt": null
       }

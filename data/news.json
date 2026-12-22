@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T14:13:04.106Z",
+ "fetched": "2026-12-22T23:13:46.756Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,154 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "731c28d3469c",
+   "t": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-22T22:59:33.000Z",
+   "sum": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "892ee1f74838",
+   "t": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "site": "NASA",
+   "date": "2026-12-22T22:28:49.000Z",
+   "sum": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "7f39814c48d0",
+   "t": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "site": "NASA",
+   "date": "2026-12-22T21:57:06.000Z",
+   "sum": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "e5db68af2c8f",
+   "t": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
+   "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
+   "site": "Universe Today",
+   "date": "2026-12-22T21:30:00.000Z",
+   "sum": "SpaceX claimed the \"holy grail of rocketry\" after capturing a Starship upper stage as well as a Super Heavy booster. The successful catch of the upper stage by mechanical arms at the company's Texas launch tower marked the first time that all major elements of an orbital launch system have been recovered.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "6c125437135a",
+   "t": "Starship Demonstrates Full Reusability on Flight 16",
+   "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-22T21:09:42.000Z",
+   "sum": "SpaceX’s 16th Starship flight demonstrated full reusability for the first time with both the Booster and Ship returning to the launch tower at Starbase, TX. Segments of other rockets, including […]",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "8df5b18b2ee4",
+   "t": "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission",
+   "url": "https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind",
+   "site": "Universe Today",
+   "date": "2026-12-22T20:58:00.000Z",
+   "sum": "New visuals from NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel, three-dimensional imaging produced by the Southwest Research Institute (SwRI).",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "672bfcba4e54",
+   "t": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "site": "NASA",
+   "date": "2026-12-22T20:29:55.000Z",
+   "sum": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "07f324d3a98d",
+   "t": "NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base",
+   "url": "https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base",
+   "site": "Universe Today",
+   "date": "2026-12-22T20:09:32.000Z",
+   "sum": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "7809ca4c77d2",
+   "t": "Italian startup Space Industries maps growth plans for new factory",
+   "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+   "site": "SpaceNews",
+   "date": "2026-12-22T17:24:28.000Z",
+   "sum": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews.",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "a63d4eb14520",
+   "t": "Space Out in the Large Magellanic Cloud",
+   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "site": "NASA",
+   "date": "2026-12-22T15:57:10.000Z",
+   "sum": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "a386ab1209a6",
+   "t": "Congress is no longer reaffirming the Space Launch System",
+   "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+   "site": "Arstechnica",
+   "date": "2026-12-22T15:22:25.000Z",
+   "sum": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "313b4f433689",
+   "t": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
+   "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+   "site": "SpaceNews",
+   "date": "2026-12-22T15:00:00.000Z",
+   "sum": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "3126c422879f",
+   "t": "Top Skywatching Events for 2027",
+   "url": "https://www.universetoday.com/articles/top-skywatching-events-for-2027",
+   "site": "Universe Today",
+   "date": "2026-12-22T14:45:00.000Z",
+   "sum": "Another exciting year of skywatching is upon us. Every year, we take a look ahead and distill the very best skywatching events coming up in the calendar year worldwide. It’s hard to believe: I’ve been doing this roundup now in one form or another since 2009. Eclipses, planetary action, and the exploits of the Moon as it moves across the sky are sure-fire events, as the clockwork motion of the sky turns overhead.…",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "553304224caa",
    "t": "Have We Found the Earliest Little Red Dot?",
@@ -110,6 +258,18 @@
    "who": []
   },
   {
+   "id": "d4bd4e7e4b58",
+   "t": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
+   "url": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
+   "site": "Universe Today",
+   "date": "2026-12-21T22:30:00.000Z",
+   "sum": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
    "id": "bd01c2ae5899",
    "t": "NASA Awards Contracts to Expand Moon Base Development",
    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
@@ -143,18 +303,6 @@
    "desk": "missions",
    "who": [
     "NASA"
-   ]
-  },
-  {
-   "id": "d4bd4e7e4b58",
-   "t": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
-   "url": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
-   "site": "Universe Today",
-   "date": "2026-12-21T20:35:00.000Z",
-   "sum": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
    ]
   },
   {
@@ -724,40 +872,6 @@
    ]
   },
   {
-   "id": "16e190267dbc",
-   "t": "A Gold View of the Blue Planet",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-   "site": "NASA",
-   "date": "2026-12-18T05:01:00.000Z",
-   "sum": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "5ba9ab79bf52",
-   "t": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
-   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-18T02:17:01.000Z",
-   "sum": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "196fbe7aa7a3",
-   "t": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-   "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-   "site": "NASA",
-   "date": "2026-12-17T23:11:51.000Z",
-   "sum": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "a8c7943fc2de",
    "t": "The Latest Signatory to the Artemis Accords is Kazakhstan",
    "url": "https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
@@ -768,44 +882,12 @@
    "who": []
   },
   {
-   "id": "5cce74658dd3",
-   "t": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
-   "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-17T22:42:01.000Z",
-   "sum": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036 UTC).",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "c33cadaa0039",
-   "t": "Ariane 6 to launch MetOp-SGB1 weather satellite",
-   "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-17T22:29:45.000Z",
-   "sum": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket will launch EUMETSAT’s MetOp-SGB1… The post Ariane 6 to launch MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": []
-  },
-  {
    "id": "19c27d192152",
    "t": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
    "url": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
    "site": "Universe Today",
    "date": "2026-12-17T22:08:52.000Z",
    "sum": "When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to. NASA's OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help. During a slingshot flyby, it captured observations of Earth and its ocean glint from 16 million km away. The data can be used a reference in the HWO mission.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "a24f077cf66c",
-   "t": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-   "site": "NASA",
-   "date": "2026-12-17T22:05:52.000Z",
-   "sum": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
    "desk": "missions",
    "who": [
     "NASA"
@@ -822,26 +904,6 @@
    "who": []
   },
   {
-   "id": "610c2ccd7f53",
-   "t": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-   "url": "https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-17T19:47:35.000Z",
-   "sum": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "f24ce8b102b3",
-   "t": "ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace",
-   "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
-   "site": "European Spaceflight",
-   "date": "2026-12-17T19:31:18.000Z",
-   "sum": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket builder since its founding in 2022. In a 15 December announcement, ArianeGroup confirmed that the appointment would take effect immediately and that Caroline Arnoux, director of Arianespace’s Ariane Business Unit, would serve as the company’s […] The post ArianeGroup…",
-   "desk": "launch",
-   "who": []
-  },
-  {
    "id": "6399099da843",
    "t": "These SMBH Are Really Close Together and Could Merge in 2 Billion Years",
    "url": "https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years",
@@ -852,48 +914,6 @@
    "who": [
     "NASA"
    ]
-  },
-  {
-   "id": "e28cb7e82e41",
-   "t": "The Hubble Probes a Dark Nebula and Finds frEGGs",
-   "url": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
-   "site": "Universe Today",
-   "date": "2026-12-17T15:50:43.000Z",
-   "sum": "We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated. They're called dark nebulae because their thick gas and dust block light. The Hubble examined one part of the dark Northern Coalsack Nebula and found a pair of free-floating Evaporating Gaseous Globules, or frEGGs. frEGGs are dense clumps of gas and dust that are able to withstand the stellar winds and…",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "478045686bed",
-   "t": "A Dead White Dwarf and a Failed Brown Dwarf Make an Unlikely Pair",
-   "url": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair",
-   "site": "Universe Today",
-   "date": "2026-12-16T21:31:23.000Z",
-   "sum": "An amateur astronomer spotted a brightly flaring star in 2019 and alerted astronomers at Warwick University in the UK. They used the Hubble to observe it and determined it was a cataclysmic variable, a binary star with a white dwarf primary and a lower-mass brown dwarf donor star. More detailed work revealed the the system was born with a brown dwarf, rather than with a main sequence star that became a brown dwarf…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "bf7715ea3337",
-   "t": "Could Hungry Martian Microbes Be Breathing in the Red Planet's Thin Air?",
-   "url": "https://www.universetoday.com/articles/could-hungry-martian-microbes-be-breathing-in-the-red-planets-thin-air",
-   "site": "Universe Today",
-   "date": "2026-12-16T20:58:44.000Z",
-   "sum": "Follow the water. That has been the mantra of NASA’s search for life on Mars for decades. Rovers have driven through dried-up lakebeds and river deltas, looking for signs of life. So far, they have effectively found none. But, according to a new hypothesis in a paper available in preprint on arXiv from astrobiologist Jan Špaček, founder of IMPRESS Spaceworks and a researcher at the Foundation for Applied Molecular…",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "a15aa881f834",
-   "t": "A Brief-ish History of METI. Part V: METI as its Own Field of Study",
-   "url": "https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-v-meti-as-its-own-field-of-study",
-   "site": "Universe Today",
-   "date": "2026-12-16T19:17:00.000Z",
-   "sum": "In recent decades, Messaging Extraterrestrial Intelligence (METI) has emerged as a distinct field of study, separate from its sister field, the Search for Extraterrestrial Intelligence (SETI). Numerous experiments were conducted during that time, which reflected the increasingly open and accessible nature of both fields.",
-   "desk": "other",
-   "who": []
   },
   {
    "id": "06baee304db5",
@@ -989,16 +1009,6 @@
     "ESA",
     "JAXA"
    ]
-  },
-  {
-   "id": "3ca53c14e317",
-   "t": "Latest updates: BepiColombo's arrival at Mercury",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-   "site": "ESA",
-   "date": "2026-12-10T09:00:00.000Z",
-   "sum": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-   "desk": "missions",
-   "who": []
   }
  ]
 }
