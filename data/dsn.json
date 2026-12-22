@@ -1,35 +1,11 @@
 {
- "fetched": "2026-12-22T00:43:43.056Z",
+ "fetched": "2026-12-22T14:13:03.253Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
    "id": "gdscc",
    "name": "Goldstone, California",
    "dishes": [
-    {
-     "name": "DSS26",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS24",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS23",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
     {
      "name": "DSS14",
      "az": 0,
@@ -40,11 +16,83 @@
     },
     {
      "name": "DSS25",
-     "az": 0,
+     "az": 231,
+     "el": 56,
+     "up": [],
+     "down": [
+      {
+       "sc": "Mars Reconnaissance Orbiter",
+       "rate": 3000000,
+       "band": "X",
+       "power": -120
+      }
+     ],
+     "targets": [
+      {
+       "code": "M01O",
+       "name": "Mars Odyssey",
+       "km": null,
+       "rtlt": null
+      },
+      {
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS23",
+     "az": 180,
      "el": 90,
      "up": [],
      "down": [],
-     "targets": []
+     "targets": [
+      {
+       "code": "JNO",
+       "name": "Juno",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS24",
+     "az": 231,
+     "el": 56,
+     "up": [
+      {
+       "sc": "Mars Science Laboratory (Curiosity)",
+       "rate": 0,
+       "band": "X",
+       "power": 18
+      }
+     ],
+     "down": [],
+     "targets": [
+      {
+       "code": "MSL",
+       "name": "Mars Science Laboratory (Curiosity)",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS26",
+     "az": 237,
+     "el": 49,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "PSYC",
+       "name": "Psyche",
+       "km": null,
+       "rtlt": null
+      }
+     ]
     }
    ]
   },
@@ -53,79 +101,161 @@
    "name": "Madrid, Spain",
    "dishes": [
     {
-     "name": "DSS65",
-     "az": 258,
-     "el": 54,
-     "up": [
-      {
-       "sc": "Korea Pathfinder Lunar Orbiter",
-       "rate": 0,
-       "band": "S",
-       "power": 0.2
-      }
-     ],
-     "down": [
-      {
-       "sc": "Korea Pathfinder Lunar Orbiter",
-       "rate": 8192,
-       "band": "S",
-       "power": -110
-      },
-      {
-       "sc": "Korea Pathfinder Lunar Orbiter",
-       "rate": 8500000,
-       "band": "X",
-       "power": -93
-      }
-     ],
-     "targets": [
-      {
-       "code": "KPLO",
-       "name": "Korea Pathfinder Lunar Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS56",
-     "az": 133,
-     "el": 74,
-     "up": [
-      {
-       "sc": "Roman Space Telescope",
-       "rate": 0,
-       "band": "S",
-       "power": 0.2
-      }
-     ],
-     "down": [
-      {
-       "sc": "Roman Space Telescope",
-       "rate": 354500,
-       "band": "S",
-       "power": -100
-      }
-     ],
-     "targets": [
-      {
-       "code": "RST",
-       "name": "Roman Space Telescope",
-       "km": null,
-       "rtlt": null
-      }
-     ]
+     "name": "DSS55",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
     },
     {
      "name": "DSS63",
-     "az": 106,
-     "el": 37,
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS56",
+     "az": 206,
+     "el": 23,
+     "up": [
+      {
+       "sc": "Advanced Composition Explorer",
+       "rate": 0,
+       "band": "S",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "Advanced Composition Explorer",
+       "rate": 87650,
+       "band": "S",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "ACE",
+       "name": "Advanced Composition Explorer",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS54",
+     "az": 182,
+     "el": 29,
+     "up": [
+      {
+       "sc": "SOHO",
+       "rate": 0,
+       "band": "S",
+       "power": 1.8
+      }
+     ],
+     "down": [
+      {
+       "sc": "SOHO",
+       "rate": 245800,
+       "band": "S",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "SOHO",
+       "name": "SOHO",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS53",
+     "az": 140,
+     "el": 18,
+     "up": [
+      {
+       "sc": "MMS 4",
+       "rate": 0,
+       "band": "S",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "MMS 4",
+       "rate": 2500000,
+       "band": "S",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "MMS4",
+       "name": "MMS 4",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS65",
+     "az": 229,
+     "el": 61,
+     "up": [
+      {
+       "sc": "Chandra",
+       "rate": 0,
+       "band": "S",
+       "power": 0.1
+      }
+     ],
+     "down": [
+      {
+       "sc": "Chandra",
+       "rate": 1188000,
+       "band": "S",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "CHDR",
+       "name": "Chandra",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdscc",
+   "name": "Canberra, Australia",
+   "dishes": [
+    {
+     "name": "DSS36",
+     "az": 100,
+     "el": 20,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS35",
+     "az": 58,
+     "el": 18,
      "up": [
       {
        "sc": "Juno",
        "rate": 0,
        "band": "X",
-       "power": 17
+       "power": 18
       }
      ],
      "down": [
@@ -146,125 +276,22 @@
      ]
     },
     {
-     "name": "DSS54",
-     "az": 349,
-     "el": 51,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS53",
-     "az": 99,
-     "el": 27,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "MRO",
-       "name": "Mars Reconnaissance Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS55",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    }
-   ]
-  },
-  {
-   "id": "cdscc",
-   "name": "Canberra, Australia",
-   "dishes": [
-    {
      "name": "DSS34",
-     "az": 0,
+     "az": 15,
      "el": 90,
      "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS43",
-     "az": 142,
-     "el": 48,
-     "up": [],
      "down": [
       {
-       "sc": "Voyager 2",
-       "rate": 160,
-       "band": "X",
-       "power": -160
-      }
-     ],
-     "targets": [
-      {
-       "code": "VGR2",
-       "name": "Voyager 2",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS35",
-     "az": 66,
-     "el": 73,
-     "up": [
-      {
-       "sc": "IMAP",
+       "sc": "James Webb Space Telescope",
        "rate": 0,
        "band": "S",
-       "power": 2
-      }
-     ],
-     "down": [
-      {
-       "sc": "IMAP",
-       "rate": 714300,
-       "band": "X",
-       "power": -110
+       "power": -140
       }
      ],
      "targets": [
       {
-       "code": "IMAP",
-       "name": "IMAP",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS36",
-     "az": 82,
-     "el": 46,
-     "up": [
-      {
-       "sc": "SOHO",
-       "rate": 0,
-       "band": "S",
-       "power": 0.1
-      }
-     ],
-     "down": [
-      {
-       "sc": "SOHO",
-       "rate": 245800,
-       "band": "S",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "SOHO",
-       "name": "SOHO",
+       "code": "JWST",
+       "name": "James Webb Space Telescope",
        "km": null,
        "rtlt": null
       }

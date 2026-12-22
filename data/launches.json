@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T00:43:44.076Z",
+ "fetched": "2026-12-22T14:13:04.715Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -99,6 +99,30 @@
    "url": null
   },
   {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-26T05:15:00.000Z",
+   "win": [
+    "2026-12-26T05:15:00.000Z",
+    "2026-12-26T15:00:00.000Z"
+   ],
+   "prec": "Hour",
+   "status": "TBC",
+   "statusName": "To Be Confirmed",
+   "provider": "Rocket Lab",
+   "ptype": "Commercial",
+   "country": "NZ",
+   "rocket": "Electron",
+   "mission": "BlackSky Gen-3 7",
+   "mtype": "Earth Science",
+   "orbit": "Low Earth Orbit",
+   "desc": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "pad": "Unknown Pad",
+   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "fail": null,
+   "url": null
+  },
+  {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-26T09:44:25.000Z",
@@ -148,24 +172,24 @@
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-   "name": "Smart Dragon 3 | Undisclosed payload",
-   "net": "2026-12-27T00:00:00.000Z",
+   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+   "net": "2026-12-27T00:50:00.000Z",
    "win": [
-    "2026-12-27T00:00:00.000Z",
-    "2026-12-27T04:00:00.000Z"
+    "2026-12-27T00:41:00.000Z",
+    "2026-12-27T01:02:00.000Z"
    ],
    "prec": "Hour",
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "provider": "China Rocket Co. Ltd.",
    "ptype": "Commercial",
    "country": "CN",
    "rocket": "Smart Dragon 3",
-   "mission": "Undisclosed payload",
-   "mtype": "Unknown",
-   "orbit": "Unknown",
-   "desc": "Details TBD.",
-   "pad": "Rizhao offshore launch location",
+   "mission": "Geely Constellation Group 07?",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+   "pad": "Haiyang offshore launch location",
    "loc": "Haiyang Oriental Spaceport",
    "fail": null,
    "url": null
@@ -239,30 +263,6 @@
    "desc": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-31T00:00:00.000Z",
-   "win": [
-    "2026-12-31T00:00:00.000Z",
-    "2026-12-31T00:00:00.000Z"
-   ],
-   "prec": "Quarter 4",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "NZ",
-   "rocket": "Electron",
-   "mission": "BlackSky Gen-3 7",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "BlackSky Gen-3 Earth-imaging satellites",
-   "pad": "Unknown Pad",
-   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null
   },
@@ -675,6 +675,30 @@
    "url": null
   },
   {
+   "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+   "name": "H3-22 | JSDF SDA satellite",
+   "net": "2027-02-27T06:50:00.000Z",
+   "win": [
+    "2027-02-27T06:50:00.000Z",
+    "2027-02-27T08:30:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "Mitsubishi Heavy Industries",
+   "ptype": "Commercial",
+   "country": "JP",
+   "rocket": "H3-22",
+   "mission": "JSDF SDA satellite",
+   "mtype": "Government/Top Secret",
+   "orbit": "Geostationary Transfer Orbit",
+   "desc": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+   "pad": "Yoshinobu Launch Complex LP-2",
+   "loc": "Tanegashima Space Center, Japan",
+   "fail": null,
+   "url": null
+  },
+  {
    "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
    "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
    "net": "2027-02-28T00:00:00.000Z",
@@ -767,30 +791,6 @@
    "desc": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
-   "name": "H3-22 | JSDF SDA satellite",
-   "net": "2027-02-28T00:00:00.000Z",
-   "win": [
-    "2027-02-28T00:00:00.000Z",
-    "2027-02-28T00:00:00.000Z"
-   ],
-   "prec": "Month",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "Mitsubishi Heavy Industries",
-   "ptype": "Commercial",
-   "country": "JP",
-   "rocket": "H3-22",
-   "mission": "JSDF SDA satellite",
-   "mtype": "Government/Top Secret",
-   "orbit": "Geostationary Transfer Orbit",
-   "desc": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
-   "pad": "Yoshinobu Launch Complex LP-2",
-   "loc": "Tanegashima Space Center, Japan",
    "fail": null,
    "url": null
   },

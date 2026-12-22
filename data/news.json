@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T00:43:43.685Z",
+ "fetched": "2026-12-22T14:13:04.106Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,82 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "553304224caa",
+   "t": "Have We Found the Earliest Little Red Dot?",
+   "url": "https://skyandtelescope.org/astronomy-news/have-we-found-the-earliest-little-red-dot/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-22T14:00:00.000Z",
+   "sum": "Researchers may have found the highest-redshift \"little red dot\" to date — and this little object could have some big implications. The post Have We Found the Earliest Little Red Dot? appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "97c2df784cd2",
+   "t": "NASA Reflects on Roman’s First Light",
+   "url": "https://www.spacescout.info/2026/12/nasa-reflects-on-romans-first-light/",
+   "site": "Space Scout",
+   "date": "2026-12-22T13:29:25.000Z",
+   "sum": "NASA leadership revealed Roman's first images, showcasing the telescope’s unique strengths.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "9107140830f7",
+   "t": "Why Parasitic Space Aliens Could Be The Real Grinches",
+   "url": "https://www.universetoday.com/articles/why-parasitic-space-aliens-could-be-the-real-grinches",
+   "site": "Universe Today",
+   "date": "2026-12-22T09:17:00.000Z",
+   "sum": "Predatory space aliens could represent a particularly malevolent form of Christmas Grinch if evolutionary biology is a guide.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "b5f97cd085a4",
+   "t": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
+   "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+   "site": "European Spaceflight",
+   "date": "2026-12-22T06:00:50.000Z",
+   "sum": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite indications from the European Space Agency that it would welcome the UK’s participation. In an 18 December written parliamentary answer, Minister for Science, Innovation and Investment Chris McDonald confirmed that the […] The post UK Government Confirms…",
+   "desk": "policy",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "25668e029c2c",
+   "t": "International Space Station down to one coolant loop after failure",
+   "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-22T05:26:53.000Z",
+   "sum": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "44cf0937755e",
+   "t": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
+   "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
+   "site": "Universe Today",
+   "date": "2026-12-22T00:33:48.000Z",
+   "sum": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionization.",
+   "desk": "astronomy",
+   "who": [
+    "CNSA"
+   ]
+  },
+  {
+   "id": "9c6d38979381",
+   "t": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "site": "NASA",
+   "date": "2026-12-21T23:43:48.000Z",
+   "sum": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+   "desk": "missions",
+   "who": []
+  },
   {
    "id": "84fd55425a7e",
    "t": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
@@ -778,63 +854,6 @@
    ]
   },
   {
-   "id": "f02bab97cd28",
-   "t": "Using space to fix the weather forecast with Rei Goffer",
-   "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
-   "site": "SpaceNews",
-   "date": "2026-12-17T18:31:12.000Z",
-   "sum": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews.",
-   "desk": "policy",
-   "who": []
-  },
-  {
-   "id": "c2ad49231e8f",
-   "t": "Northern Coalsack Nebula",
-   "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-   "site": "NASA",
-   "date": "2026-12-17T17:13:58.000Z",
-   "sum": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
-   "desk": "missions",
-   "who": [
-    "NASA",
-    "ESA"
-   ]
-  },
-  {
-   "id": "6647ef55655b",
-   "t": "NASA Updates Exploration Architecture to Align with Space Policy",
-   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-   "site": "NASA",
-   "date": "2026-12-17T16:52:46.000Z",
-   "sum": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "62509a7a4394",
-   "t": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
-   "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
-   "site": "SpaceNews",
-   "date": "2026-12-17T16:00:00.000Z",
-   "sum": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […] The post Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem appeared first on SpaceNews.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "98ab83432229",
-   "t": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
-   "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
-   "site": "SpaceNews",
-   "date": "2026-12-17T15:52:56.000Z",
-   "sum": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission appeared first on SpaceNews.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "e28cb7e82e41",
    "t": "The Hubble Probes a Dark Nebula and Finds frEGGs",
    "url": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
@@ -877,16 +896,6 @@
    "who": []
   },
   {
-   "id": "c00359ea6920",
-   "t": "The Importance of Finding Carbon in a Prestellar Core",
-   "url": "https://www.universetoday.com/articles/the-importance-of-finding-carbon-in-a-prestellar-core",
-   "site": "Universe Today",
-   "date": "2026-12-16T16:37:19.000Z",
-   "sum": "For the first time, scientists have identified the large carbon-ring benzonitrile molecule in the contracting dense core where a new stellar system will be born. It's a proxy for benzene, which is important in the chain of carbon chemistry that eventually leads to carbon on planets like Earth.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "06baee304db5",
    "t": "Solar Telescope Reveals Tiny Whirlpools on the Sun",
    "url": "https://skyandtelescope.org/astronomy-news/solar-telescope-reveals-tiny-whirlpools-on-the-sun/",
@@ -903,16 +912,6 @@
    "site": "NOIRLab",
    "date": "2026-12-16T16:00:00.000Z",
    "sum": "Using the Gemini South telescope in Chile, an international team of astronomers has discovered the most chemically pristine galaxy ever. Named UMP-DLA-1, this galaxy has a chemical composition consisting almost entirely of hydrogen and helium created in the Big Bang. This makes it the first galaxy of a brand-new category that can be probed to study how stars form in such chemically primitive environments.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "0aa2a9b745a3",
-   "t": "Lightning on Venus? Good Question",
-   "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
-   "site": "Universe Today",
-   "date": "2026-12-15T21:07:53.000Z",
-   "sum": "When we think of hellish places in the solar system, the planet Venus comes to mind (along with the moon Io). It's often been called Earth's \"evil twin\" because it extremely high temperatures, volcanism that spews material out from beneath the surface under a heavy, smothering CO2 atmosphere. Not only that, somewhere in all the studies of Venus, scientists detected what they thought was the signature of lightning.…",
    "desk": "astronomy",
    "who": []
   },
@@ -979,16 +978,6 @@
    "who": []
   },
   {
-   "id": "79b319c300a9",
-   "t": "Watch for Lunar Impact Flashes during the Geminid Meteor Shower",
-   "url": "https://skyandtelescope.org/astronomy-news/watch-for-lunar-impact-flashes-during-the-geminid-meteor-shower/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-10T18:50:05.000Z",
-   "sum": "Observers have a chance to make an unusual observation during the 2026 Geminids — look to the Earthshine-lit Moon and see if you can spot a lunar impact flash! The post Watch for Lunar Impact Flashes during the Geminid Meteor Shower appeared first on Sky & Telescope.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "776e1f2f5246",
    "t": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
@@ -1000,6 +989,16 @@
     "ESA",
     "JAXA"
    ]
+  },
+  {
+   "id": "3ca53c14e317",
+   "t": "Latest updates: BepiColombo's arrival at Mercury",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "site": "ESA",
+   "date": "2026-12-10T09:00:00.000Z",
+   "sum": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
+   "desk": "missions",
+   "who": []
   }
  ]
 }
