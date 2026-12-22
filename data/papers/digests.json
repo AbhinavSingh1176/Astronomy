@@ -2,6 +2,105 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-31041",
+   "arxiv": "2612.31041",
+   "t": "ASPIRE z>6.5 Quasar Host Galaxy Sample: Diverse Host Galaxies, the Black Hole-Host Relation, and Multiwavelength Multiscale Analysis",
+   "by": "Jinyi Yang, Feige Wang, Jaclyn B. Champagne and 33 others",
+   "date": "2026-12-18",
+   "added": "2026-12-22",
+   "cat": "astro-ph.GA",
+   "status": "Submitted to ApJ. 23 pages of main text with 14 figures, plus a 12-page appendix. Comments are welcome",
+   "url": "https://arxiv.org/abs/2612.31041",
+   "one": "In addition, the stellar masses of ASPIRE hosts are generally consistent with the constraints based on their average dark matter halo mass.",
+   "q": "Whether the mass relation between black holes (BHs) and host galaxies holds in the early Universe and evolves over time is a long-debated question. In the ASPIRE sample, fifteen (60%) host galaxies are detected, with seven having spectroscopically confirmed close companions.",
+   "how": "We present JWST NIRCam imaging observations of a flux-limited sample including 25 luminous quasars and their hosts at z>6.5, constructed based on the ASPIRE program. The stellar masses estimated based on JWST imaging, ranging from log(M*/M☉)=9.96 to 11.26, are consistent with ALMA constraints based on [CII] emission, while systems with identified close companions show larger discrepancies.",
+   "found": [
+    [
+     "From the abstract",
+     "After accounting for selection effects and measurement uncertainties, ASPIRE quasars lie ~ 0.4 dex above the prediction of a model assuming mild evolution from the local relation."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "dark-matter",
+    "quasar"
+   ],
+   "links": [
+    "canon:rubin-ford-1970"
+   ]
+  },
+  {
+   "id": "2612-29930",
+   "arxiv": "2612.29930",
+   "t": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
+   "by": "Asif Abbas, Eric L Nielsen, Bruce Macintosh and 13 others",
+   "date": "2026-12-18",
+   "added": "2026-12-22",
+   "cat": "astro-ph.EP",
+   "status": "47 pages, 22 figures. Accepted for publication in the Astronomical Journal",
+   "url": "https://arxiv.org/abs/2612.29930",
+   "one": "We conclude that contrast and cadence act as complementary levers: contrast sets the detectable planet sample, while adaptive cadence reduces the follow-up required to turn detections into high-confidence habitable zone classifications and provide orbital constraints for demographic inference.",
+   "q": "The Habitable Worlds Observatory (HWO) aims to obtain reflected-light spectra of ~25 exo-Earths for biosignature searches, requiring both high-contrast direct imaging and precise orbital characterization. Yet a single detection of an exo-Earth candidate does not alone capture whether it remains in the habitable zone for the duration of its orbit, or whether the resulting catalog can support unbiased demographic inference.",
+   "how": "We compare a uniform eight-epoch cadence with an adaptive \"detect-fit-schedule\" strategy, then infer occurrence rates across nine combinations of inner working angle ($0.04'', 0.06'',0.08''$) and contrast floor (10⁻⁹,10⁻¹⁰,10⁻¹¹) using architecture-dependent completeness maps.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "We generate a SAG13-based small planet population (0.5-3.4 R⊕, 0.03-10 yr) around 98 ExEP Tier A/B targets, simulate multi-epoch observations with a 6m class telescope, fit orbital posteriors and infer demographic trends."
+    ],
+    [
+     "From the abstract (2)",
+     "In a controlled post-detection comparison at a contrast floor of 2.5×10⁻¹¹, adaptive scheduling classifies 13 of 24 exo-Earths at 95% confidence by epoch 4, compared to 8 under uniform scheduling."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "biosignature",
+    "habitable-zone",
+    "spectrum"
+   ],
+   "links": []
+  },
+  {
+   "id": "2612-31166",
+   "arxiv": "2612.31166",
+   "t": "Impact of Individual Astrophysical Constraints on Bayesian Inference of Bosonic Dark Matter in Neutron Stars",
+   "by": "Davood Rafiei Karkevandi and Alexander Ayriyan",
+   "date": "2026-12-18",
+   "added": "2026-12-22",
+   "cat": "astro-ph.HE",
+   "status": "",
+   "url": "https://arxiv.org/abs/2612.31166",
+   "one": "For L_sym, DM also reduces the posterior probability of its lowest sampled value for all individual constraints, most notably for GW170817, whereas the opposite trend emerges only in the combined Amsterdam analysis.",
+   "q": "We investigate how individual astrophysical constraints shape the inferred properties of self-interacting bosonic dark matter (DM) in neutron stars and how DM affects the inference of the nuclear symmetry-energy slope L_sym and skewness parameter Qₛₐₜ. Extending our previous Bayesian analysis over a set of covariant density-functional equations of state (EOSs), we separately examine four NICER pulsar mass--radius measurements from the Amsterdam and Maryland/Illinois analyses and the GW170817 tidal-deformability constraint.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The inferred boson mass shows generally similar trends between the two NICER analyses, except for PSR J0437-4715."
+    ],
+    [
+     "From the abstract (2)",
+     "The combined boson-mass posteriors peak at 300--330 MeV, while the self-interaction coupling remains broadly distributed."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "dark-matter",
+    "neutron-star",
+    "pulsar"
+   ],
+   "links": [
+    "canon:rubin-ford-1970"
+   ]
+  },
+  {
    "id": "2612-31088",
    "arxiv": "2612.31088",
    "t": "Carbon dioxide and evidence for water in the hottest known exo-Neptune",

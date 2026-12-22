@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T15:37:54.609Z",
+ "fetched": "2026-12-22T00:43:43.685Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,159 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "84fd55425a7e",
+   "t": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
+   "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-21T22:43:02.000Z",
+   "sum": "The 16th flight of SpaceX’s Starship lifted off almost on time today from Starbase, Texas for a planned 22 hour mission orbiting Earth. Flight 16 is the third Starship to […]",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "8300688f525a",
+   "t": "Samples Suggest that Meteorite IM1 was Part of an Interstellar Object",
+   "url": "https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object",
+   "site": "Universe Today",
+   "date": "2026-12-21T22:31:53.000Z",
+   "sum": "Researchers with the Galileo Project at Harvard University have found unusually large isotopic anomalies in sub-millimeter spherules recovered from the Pacific Ocean near the site of the first reported interstellar meteor, IM1 (CNEOS 2014–01–08). The findings provide evidence for a possible extrasolar origin of differentiated rocky materials recovered on Earth. They open a new avenue for the direct laboratory study…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "bd01c2ae5899",
+   "t": "NASA Awards Contracts to Expand Moon Base Development",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "site": "NASA",
+   "date": "2026-12-21T22:06:50.000Z",
+   "sum": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "902666763456",
+   "t": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "site": "NASA",
+   "date": "2026-12-21T21:27:20.000Z",
+   "sum": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "717fa5069c5d",
+   "t": "NASA Looks Ahead to Moon Base Mission Control",
+   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "site": "NASA",
+   "date": "2026-12-21T21:05:16.000Z",
+   "sum": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "d4bd4e7e4b58",
+   "t": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
+   "url": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
+   "site": "Universe Today",
+   "date": "2026-12-21T20:35:00.000Z",
+   "sum": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "3139b81164b9",
+   "t": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "site": "NASA",
+   "date": "2026-12-21T20:28:21.000Z",
+   "sum": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "7ecca652a1ae",
+   "t": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+   "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+   "site": "NASA",
+   "date": "2026-12-21T20:25:40.000Z",
+   "sum": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "9c60b82d8920",
+   "t": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "site": "NASA",
+   "date": "2026-12-21T19:56:24.000Z",
+   "sum": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
+   "desk": "launch",
+   "who": [
+    "NASA",
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "3c2f37ceabc4",
+   "t": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+   "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+   "site": "Arstechnica",
+   "date": "2026-12-21T19:11:18.000Z",
+   "sum": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "571baccab4b1",
+   "t": "Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule",
+   "url": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule",
+   "site": "Universe Today",
+   "date": "2026-12-21T16:47:34.000Z",
+   "sum": "We’re still getting new news out of Bennu. After the successful return of samples from the asteroid back in September 2023, we’ve reported on a steady stream of research related to those precious 121.6 grams of material. Much of that has focused on ties to astrobiology, and this month there are two more landmark papers reporting on that front - one where researchers found the last piece of the puzzle to make…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "c2511438a581",
+   "t": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "site": "NASA",
+   "date": "2026-12-21T16:36:57.000Z",
+   "sum": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "7d18bd3a050a",
+   "t": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "site": "NASA",
+   "date": "2026-12-21T15:00:28.000Z",
+   "sum": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "b8a32c244cf5",
    "t": "Ashes of the First Stars, Hidden in Plain Sight",
@@ -692,52 +845,6 @@
    "who": []
   },
   {
-   "id": "784046702c74",
-   "t": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
-   "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
-   "site": "European Spaceflight",
-   "date": "2026-12-17T05:50:01.000Z",
-   "sum": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information before resuming. In a 16 December announcement, ICEYE explained that CONSOB had suspended its review for up to 15 calendar days. The company did not […] The post Italian Regulator Suspends Review of…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "f6bcb487265c",
-   "t": "Terra’s Parting Shot",
-   "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-   "site": "NASA",
-   "date": "2026-12-17T05:00:00.000Z",
-   "sum": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "83bfa808aa0d",
-   "t": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-   "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-16T23:45:12.000Z",
-   "sum": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com.",
-   "desk": "missions",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "a0926a337270",
-   "t": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-   "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-   "site": "NASA",
-   "date": "2026-12-16T23:03:19.000Z",
-   "sum": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "478045686bed",
    "t": "A Dead White Dwarf and a Failed Brown Dwarf Make an Unlikely Pair",
    "url": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair",
@@ -746,18 +853,6 @@
    "sum": "An amateur astronomer spotted a brightly flaring star in 2019 and alerted astronomers at Warwick University in the UK. They used the Hubble to observe it and determined it was a cataclysmic variable, a binary star with a white dwarf primary and a lower-mass brown dwarf donor star. More detailed work revealed the the system was born with a brown dwarf, rather than with a main sequence star that became a brown dwarf…",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "3eea6106caa9",
-   "t": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-   "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-   "site": "NASA",
-   "date": "2026-12-16T21:08:26.000Z",
-   "sum": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "bf7715ea3337",
@@ -782,40 +877,6 @@
    "who": []
   },
   {
-   "id": "ef44b5379c10",
-   "t": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-   "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-   "site": "SpaceNews",
-   "date": "2026-12-16T19:02:39.000Z",
-   "sum": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centralized Power Conditioning Unit appeared first on SpaceNews.",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "70e35e507419",
-   "t": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-   "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-   "site": "NASA",
-   "date": "2026-12-16T18:53:01.000Z",
-   "sum": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "1d892bd33be8",
-   "t": "OSIRIS-APEX Sees Earth from a Distance",
-   "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-   "site": "NASA",
-   "date": "2026-12-16T16:45:01.000Z",
-   "sum": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "c00359ea6920",
    "t": "The Importance of Finding Carbon in a Prestellar Core",
    "url": "https://www.universetoday.com/articles/the-importance-of-finding-carbon-in-a-prestellar-core",
@@ -836,18 +897,6 @@
    "who": []
   },
   {
-   "id": "de49e2f61cc0",
-   "t": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-   "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-   "site": "NASA",
-   "date": "2026-12-16T16:00:54.000Z",
-   "sum": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "b3f798a44693",
    "t": "Science Release: Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
    "url": "http://noirlab.edu/public/news/noirlab2632/",
@@ -866,38 +915,6 @@
    "sum": "When we think of hellish places in the solar system, the planet Venus comes to mind (along with the moon Io). It's often been called Earth's \"evil twin\" because it extremely high temperatures, volcanism that spews material out from beneath the surface under a heavy, smothering CO2 atmosphere. Not only that, somewhere in all the studies of Venus, scientists detected what they thought was the signature of lightning.…",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "14340e24f119",
-   "t": "Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor",
-   "url": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor",
-   "site": "Universe Today",
-   "date": "2026-12-15T19:51:38.000Z",
-   "sum": "Enceladus has been a focal point of astrobiological research for years. Its liquid subsurface ocean is one of the most likely spots for life off of Earth in the solar system. But so far we’ve only been able to take a passing glance at it via flybys and remote sensing. To come up with a clearer picture of what we could expect on the seafloor of this icy moon, a new study by Laura Jenkins and her co-authors at the…",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "e04c655cc3ed",
-   "t": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
-   "url": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
-   "site": "Universe Today",
-   "date": "2026-12-15T19:42:00.000Z",
-   "sum": "Nothing seems to spur on astronomical interest more than an out-sized ‘supermoon’ rising. The good news is, we’re currently in the second act of a triple cycle of Full Moons occurring near perigee next week. Perigee marks the Moon’s closest point to Earth in its orbit. This also has the distinction of arriving just after the December Solstice and right before Christmas, meaning the Full Yule Moon will ride high in…",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "43dd7e45c3ec",
-   "t": "Satellites Can Detect AI Data Center Pollution From Space",
-   "url": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
-   "site": "Universe Today",
-   "date": "2026-12-15T18:05:22.000Z",
-   "sum": "Satellite monitoring shows that SpaceX's Colossus 2 AI data center and its natural gas powerplants emitted damaging levels of nitrogen oxides (NOx). These atmospheric pollutants create acid rain and smog, and are recognized causes of respiratory illness. SpaceX is in the process of elimination most of these emissions, but with the overall growth of power-hungry AI data centers, the risk from greater emissions is…",
-   "desk": "other",
-   "who": [
-    "SpaceX"
-   ]
   },
   {
    "id": "38d6327b2708",
@@ -983,16 +1000,6 @@
     "ESA",
     "JAXA"
    ]
-  },
-  {
-   "id": "3ca53c14e317",
-   "t": "Latest updates: BepiColombo's arrival at Mercury",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-   "site": "ESA",
-   "date": "2026-12-10T09:00:00.000Z",
-   "sum": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-   "desk": "missions",
-   "who": []
   }
  ]
 }
