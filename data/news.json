@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23T06:09:46.173Z",
+ "fetched": "2026-12-23T23:06:55.251Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,135 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "a9b53b7639e5",
+   "t": "Humanity now has its first Fully Recoverable Rocket",
+   "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-23T22:36:15.000Z",
+   "sum": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "03a8489fe0da",
+   "t": "Could Life Have Ever Existed on Venus?",
+   "url": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus",
+   "site": "Universe Today",
+   "date": "2026-12-23T22:22:50.000Z",
+   "sum": "The three most likely places in the inner solar system for life to have formed are Venus, Earth, and Mars. Of the three, only Earth won the life sweepstakes (that we know of). Mars doesn't appear to have any life right now and the jury's still out on whether it had any in the past. Venus doesn't look at all like a habitable planet, thanks to its superheated surface and poisonous clouds. However, scientists still…",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "76fee9df9c38",
+   "t": "S&T's Finland Adventure Had All the Trimmings — Auroras, New Friends... even Santa Claus!",
+   "url": "https://skyandtelescope.org/astronomy-news/sts-finland-adventure-had-all-the-trimmings-auroras-new-friends-even-santa-claus/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-23T21:01:06.000Z",
+   "sum": "We had a wonderful time. I share experiences of our recent Sky & Telescope visit to Finnish Lapland to view the northern lights. The post S&T's Finland Adventure Had All the Trimmings — Auroras, New Friends... even Santa Claus! appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "70d1a57d32e9",
+   "t": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "site": "Arstechnica",
+   "date": "2026-12-23T21:00:50.000Z",
+   "sum": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "de6b8425b9d5",
+   "t": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
+   "url": "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry",
+   "site": "Universe Today",
+   "date": "2026-12-23T19:44:19.000Z",
+   "sum": "We recently reported on some new findings on the astrobiological context of Bennu. Not to be left out by its asteroidal cousin, Ryugu has some new astrobiological context too. A new paper from Japanese researchers Takahiro Kawai, Keisuke Fukushi, and Yoshio Takahashi, published in Nature Communications, highlights that Ryugu’s water was fresher and more alkaline than originally predicted.",
+   "desk": "astronomy",
+   "who": [
+    "JAXA"
+   ]
+  },
+  {
+   "id": "27a856e3cb63",
+   "t": "Starship Achieves Primary Goal with First Fully Recovered Flight",
+   "url": "https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/",
+   "site": "Space Scout",
+   "date": "2026-12-23T19:01:10.000Z",
+   "sum": "Starship is on track to operate routinely as a platform for Starlink missions in 2027.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "3697408abb7c",
+   "t": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "site": "NASA",
+   "date": "2026-12-23T17:00:09.000Z",
+   "sum": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "8599d398195c",
+   "t": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "site": "NASA",
+   "date": "2026-12-23T16:02:41.000Z",
+   "sum": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "9a7fbc32d1b1",
+   "t": "Christmas in Low Earth Orbit",
+   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "site": "NASA",
+   "date": "2026-12-23T15:53:02.000Z",
+   "sum": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "bc6bfb93b51f",
+   "t": "Starship’s triumph in Texas this week is a victory for NASA, too",
+   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+   "site": "Arstechnica",
+   "date": "2026-12-23T15:34:47.000Z",
+   "sum": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+   "desk": "launch",
+   "who": [
+    "NASA",
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "a0f85c74a17a",
+   "t": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
+   "url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
+   "site": "Universe Today",
+   "date": "2026-12-23T15:11:54.000Z",
+   "sum": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced Concepts (NIAC) Phase II funding, managed by Kenneth Carpenter of NASA’s Goddard Space Flight…",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "3482454a0d9b",
    "t": "PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests",
@@ -755,78 +884,6 @@
    "who": []
   },
   {
-   "id": "8c0fade8e935",
-   "t": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
-   "site": "NASA",
-   "date": "2026-12-18T15:22:33.000Z",
-   "sum": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ…",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "36f06751314b",
-   "t": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
-   "site": "NASA",
-   "date": "2026-12-18T15:22:12.000Z",
-   "sum": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "bbcde4987de7",
-   "t": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
-   "site": "NASA",
-   "date": "2026-12-18T15:21:17.000Z",
-   "sum": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "0b77da38c143",
-   "t": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
-   "site": "NASA",
-   "date": "2026-12-18T15:20:37.000Z",
-   "sum": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "1f4e26dfb2f0",
-   "t": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
-   "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
-   "site": "NASA",
-   "date": "2026-12-18T15:19:55.000Z",
-   "sum": "Robert Hinshaw NASA Ames Research Center MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to cellular degeneration akin to accelerated aging due in large part to radiation-induced […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "1acf41aa9e2c",
-   "t": "Exploring Venus with Electrolysis (EVE)",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/",
-   "site": "NASA",
-   "date": "2026-12-18T15:17:31.000Z",
-   "sum": "Michael HechtPlanetary Science Institute In Phase I studies of Exploring Venus with Electrolysis (EVE), we demonstrated the viability of using solid oxide electrolysis (SOE) to replenish buoyant gases in a Venus balloon as they leak from pinholes in the balloon envelope, and reversal of that process to provide nightside power with a solid oxide fuel […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "db21f7924c4e",
-   "t": "A Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI)",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/",
-   "site": "NASA",
-   "date": "2026-12-18T15:16:46.000Z",
-   "sum": "Kenneth CarpenterNASA Goddard Space Flight Center The Artemis-enabled Stellar Imager (AeSI) represents a transformative opportunity to advance astrophysical imaging through the unique advantages of a lunar-based UV/optical interferometer. Building on the findings of our NIAC Phase I study, this proposal seeks to address key technical and scientific challenges required to realize AeSI and refine the […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
    "id": "df3da431c954",
    "t": "Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers",
    "url": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
@@ -882,40 +939,6 @@
    "sum": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords, expanding the coalition of nations working alongside the U.S. to advance the goal of lunar exploration and development in a safe and transparent way.",
    "desk": "missions",
    "who": []
-  },
-  {
-   "id": "19c27d192152",
-   "t": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
-   "url": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
-   "site": "Universe Today",
-   "date": "2026-12-17T22:08:52.000Z",
-   "sum": "When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to. NASA's OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help. During a slingshot flyby, it captured observations of Earth and its ocean glint from 16 million km away. The data can be used a reference in the HWO mission.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "60acdd43aee3",
-   "t": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
-   "url": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
-   "site": "Universe Today",
-   "date": "2026-12-17T20:39:47.000Z",
-   "sum": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They’re often depicted that way in videos, and for the bigger examples of them in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned Two-meter…",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "6399099da843",
-   "t": "These SMBH Are Really Close Together and Could Merge in 2 Billion Years",
-   "url": "https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years",
-   "site": "Universe Today",
-   "date": "2026-12-17T18:43:50.000Z",
-   "sum": "After years of observations, astronomers working with NASA's Chandra X-ray Observatory have confirmed something that was only hinted at. They've found a pair of SMBH of about 10 million solar masses each that are only about 570 light years apart. They were observed when the Universe was only about 2 billion years old.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "06baee304db5",
@@ -998,19 +1021,6 @@
    "sum": "After peering deep into the star-forming region of Orion, astronomers have found three potential moons orbiting another world. The post Did Astronomers Just Find Three Exomoons? appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "776e1f2f5246",
-   "t": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-   "site": "ESA",
-   "date": "2026-12-10T09:40:00.000Z",
-   "sum": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
-   "desk": "missions",
-   "who": [
-    "ESA",
-    "JAXA"
-   ]
   }
  ]
 }

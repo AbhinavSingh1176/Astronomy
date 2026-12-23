@@ -1,16 +1,16 @@
 {
- "fetched": "2026-12-23T13:57:05.238Z",
+ "fetched": "2026-12-23T23:06:54.317Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-23T20:02:00.000Z",
+   "net": "2026-12-23T23:08:47.000Z",
    "win": [
     "2026-12-23T20:02:00.000Z",
     "2026-12-24T00:02:00.000Z"
    ],
-   "prec": "Minute",
+   "prec": "Second",
    "status": "Go",
    "statusName": "Go for Launch",
    "provider": "SpaceX",
@@ -51,30 +51,6 @@
    "url": null
   },
   {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-26T05:15:00.000Z",
-   "win": [
-    "2026-12-26T05:15:00.000Z",
-    "2026-12-26T15:00:00.000Z"
-   ],
-   "prec": "Hour",
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "NZ",
-   "rocket": "Electron",
-   "mission": "BlackSky Gen-3 7",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "pad": "Unknown Pad",
-   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "fail": null,
-   "url": null
-  },
-  {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "name": "Long March 4B | Undisclosed payload",
    "net": "2026-12-26T11:40:00.000Z",
@@ -95,6 +71,30 @@
    "desc": "Details TBD.",
    "pad": "Launch Area 94 (SLS-2 / 603)",
    "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-26T12:45:00.000Z",
+   "win": [
+    "2026-12-26T12:45:00.000Z",
+    "2026-12-26T15:00:00.000Z"
+   ],
+   "prec": "Hour",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "Rocket Lab",
+   "ptype": "Commercial",
+   "country": "NZ",
+   "rocket": "Electron",
+   "mission": "BlackSky Gen-3 7",
+   "mtype": "Earth Science",
+   "orbit": "Low Earth Orbit",
+   "desc": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "pad": "Unknown Pad",
+   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null
   },
@@ -147,26 +147,26 @@
    "url": null
   },
   {
-   "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
-   "name": "Long March 12 | SatNet LEO Group",
-   "net": "2026-12-28T20:00:00.000Z",
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-28T09:44:25.000Z",
    "win": [
-    "2026-12-28T20:00:00.000Z",
-    "2026-12-28T23:00:00.000Z"
+    "2026-12-28T09:44:25.000Z",
+    "2026-12-28T09:44:25.000Z"
    ],
-   "prec": "Hour",
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "ptype": "Government",
-   "country": "CN",
-   "rocket": "Long March 12",
-   "mission": "SatNet LEO Group",
-   "mtype": "Communications",
+   "prec": "Second",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "Avio S.p.A",
+   "ptype": "Commercial",
+   "country": "GF",
+   "rocket": "Vega-C",
+   "mission": "IRIDE 1",
+   "mtype": "Earth Science",
    "orbit": "Low Earth Orbit",
-   "desc": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
-   "pad": "Commercial LC-2",
-   "loc": "Wenchang Space Launch Site, People's Republic of China",
+   "desc": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "loc": "Guiana Space Centre, French Guiana",
    "fail": null,
    "url": null
   },
@@ -195,8 +195,8 @@
    "url": null
   },
   {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "name": "Vega-C | IRIDE 1",
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "name": "Soyuz 2.1b Fregat | Kosmos (EKS 7/Tundra 7?)",
    "net": "2026-12-31T00:00:00.000Z",
    "win": [
     "2026-12-31T00:00:00.000Z",
@@ -205,40 +205,16 @@
    "prec": "Month",
    "status": "TBD",
    "statusName": "To Be Determined",
-   "provider": "Avio S.p.A",
-   "ptype": "Commercial",
-   "country": "GF",
-   "rocket": "Vega-C",
-   "mission": "IRIDE 1",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "loc": "Guiana Space Centre, French Guiana",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-   "name": "Long March 12A | Flight 2",
-   "net": "2026-12-31T00:00:00.000Z",
-   "win": [
-    "2026-12-31T00:00:00.000Z",
-    "2026-12-31T00:00:00.000Z"
-   ],
-   "prec": "Year",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "China Aerospace Science and Technology Corporation",
+   "provider": "Russian Space Forces",
    "ptype": "Government",
-   "country": "CN",
-   "rocket": "Long March 12A",
-   "mission": "Flight 2",
-   "mtype": "Test Flight",
-   "orbit": "Low Earth Orbit",
-   "desc": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
-   "pad": "Long March 12 series Pad",
-   "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "country": "RU",
+   "rocket": "Soyuz 2.1b Fregat",
+   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "mtype": "Government/Top Secret",
+   "orbit": "Elliptical Orbit",
+   "desc": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "pad": "Unknown Pad",
+   "loc": "Plesetsk Cosmodrome, Russian Federation",
    "fail": null,
    "url": null
   },
@@ -287,6 +263,30 @@
    "desc": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring. The Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
    "pad": "Yoshinobu Launch Complex LP-2",
    "loc": "Tanegashima Space Center, Japan",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+   "name": "Long March 12 | SatNet LEO Group",
+   "net": "2027-01-16T14:00:00.000Z",
+   "win": [
+    "2027-01-16T14:00:00.000Z",
+    "2027-01-16T18:00:00.000Z"
+   ],
+   "prec": "Hour",
+   "status": "TBC",
+   "statusName": "To Be Confirmed",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "ptype": "Government",
+   "country": "CN",
+   "rocket": "Long March 12",
+   "mission": "SatNet LEO Group",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
+   "pad": "Commercial LC-2",
+   "loc": "Wenchang Space Launch Site, People's Republic of China",
    "fail": null,
    "url": null
   },
@@ -989,30 +989,6 @@
    "url": null
   },
   {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "name": "Soyuz 2.1b Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-22T21:00:00.000Z",
-   "win": [
-    "2026-12-22T21:00:00.000Z",
-    "2026-12-23T09:00:00.000Z"
-   ],
-   "prec": "Day",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "Russian Space Forces",
-   "ptype": "Government",
-   "country": "RU",
-   "rocket": "Soyuz 2.1b Fregat",
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
-   "mtype": "Government/Top Secret",
-   "orbit": "Elliptical Orbit",
-   "desc": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-   "pad": "Unknown Pad",
-   "loc": "Plesetsk Cosmodrome, Russian Federation",
-   "fail": null,
-   "url": null
-  },
-  {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "name": "Starship V3 | Starlink Group 31-3 (Starship Flight 16)",
    "net": "2026-12-21T21:13:57.000Z",
@@ -1441,6 +1417,30 @@
    "desc": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation…",
    "pad": "Space Launch Complex 40",
    "loc": "Cape Canaveral SFS, FL, USA",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+   "name": "Soyuz 2.1b | 16 x Rassvet-3",
+   "net": "2026-12-03T03:22:00.000Z",
+   "win": [
+    "2026-12-03T03:22:00.000Z",
+    "2026-12-03T03:22:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Success",
+   "statusName": "Launch Successful",
+   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+   "ptype": "Government",
+   "country": "RU",
+   "rocket": "Soyuz 2.1b",
+   "mission": "16 x Rassvet-3",
+   "mtype": "Communications",
+   "orbit": "Polar Orbit",
+   "desc": "Note: Payload identities uncertain. Batch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
+   "pad": "43/4 (43R)",
+   "loc": "Plesetsk Cosmodrome, Russian Federation",
    "fail": null,
    "url": null
   }
