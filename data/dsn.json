@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23T06:09:44.846Z",
+ "fetched": "2026-12-23T13:57:03.843Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -15,50 +15,69 @@
      "targets": []
     },
     {
-     "name": "DSS26",
-     "az": 126,
-     "el": 77,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "KPLO",
-       "name": "Korea Pathfinder Lunar Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS25",
-     "az": 0,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": []
-    },
-    {
-     "name": "DSS24",
-     "az": 180,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "JWST",
-       "name": "James Webb Space Telescope",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
      "name": "DSS23",
-     "az": 180,
-     "el": 90,
+     "az": 244,
+     "el": 51,
      "up": [
       {
        "sc": "Juno",
+       "rate": 0,
+       "band": "S",
+       "power": 18
+      }
+     ],
+     "down": [
+      {
+       "sc": "Juno",
+       "rate": 40000,
+       "band": "X",
+       "power": -130
+      }
+     ],
+     "targets": [
+      {
+       "code": "JNO",
+       "name": "Juno",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS24",
+     "az": 227,
+     "el": 58,
+     "up": [
+      {
+       "sc": "Mars Science Laboratory (Curiosity)",
+       "rate": 0,
+       "band": "X",
+       "power": 18
+      }
+     ],
+     "down": [],
+     "targets": [
+      {
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": null,
+       "rtlt": null
+      },
+      {
+       "code": "MSL",
+       "name": "Mars Science Laboratory (Curiosity)",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS26",
+     "az": 134,
+     "el": 19,
+     "up": [
+      {
+       "sc": "Lucy",
        "rate": 0,
        "band": "X",
        "power": 18
@@ -66,16 +85,16 @@
      ],
      "down": [
       {
-       "sc": "Juno",
-       "rate": 0,
+       "sc": "Lucy",
+       "rate": 20000,
        "band": "X",
-       "power": -150
+       "power": -140
       }
      ],
      "targets": [
       {
-       "code": "JNO",
-       "name": "Juno",
+       "code": "LUCY",
+       "name": "Lucy",
        "km": null,
        "rtlt": null
       }
@@ -88,21 +107,6 @@
    "name": "Madrid, Spain",
    "dishes": [
     {
-     "name": "DSS56",
-     "az": 90,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "JNO",
-       "name": "Juno",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
      "name": "DSS55",
      "az": 0,
      "el": 90,
@@ -112,57 +116,36 @@
     },
     {
      "name": "DSS54",
-     "az": 262,
-     "el": 46,
-     "up": [
-      {
-       "sc": "MMX",
-       "rate": 0,
-       "band": "X",
-       "power": 20
-      }
-     ],
-     "down": [
-      {
-       "sc": "MMX",
-       "rate": 52430,
-       "band": "X",
-       "power": -130
-      }
-     ],
-     "targets": [
-      {
-       "code": "MMX",
-       "name": "MMX",
-       "km": null,
-       "rtlt": null
-      }
-     ]
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
     },
     {
      "name": "DSS65",
-     "az": 141,
-     "el": 26,
+     "az": 178,
+     "el": 29,
      "up": [
       {
-       "sc": "STEREO A",
+       "sc": "SOHO",
        "rate": 0,
-       "band": "X",
-       "power": 9.5
+       "band": "S",
+       "power": 0.1
       }
      ],
      "down": [
       {
-       "sc": "STEREO A",
-       "rate": 480000,
-       "band": "X",
-       "power": -120
+       "sc": "SOHO",
+       "rate": 245800,
+       "band": "S",
+       "power": -100
       }
      ],
      "targets": [
       {
-       "code": "STA",
-       "name": "STEREO A",
+       "code": "SOHO",
+       "name": "SOHO",
        "km": null,
        "rtlt": null
       }
@@ -170,21 +153,63 @@
     },
     {
      "name": "DSS63",
-     "az": 88,
-     "el": 16,
-     "up": [],
+     "az": 188,
+     "el": 29,
+     "up": [
+      {
+       "sc": "New Horizons",
+       "rate": 0,
+       "band": "X",
+       "power": 18
+      }
+     ],
      "down": [
       {
-       "sc": "Voyager 1",
-       "rate": 160,
+       "sc": "New Horizons",
+       "rate": 0,
        "band": "X",
        "power": -160
+      },
+      {
+       "sc": "New Horizons",
+       "rate": 631.3,
+       "band": "X",
+       "power": -150
       }
      ],
      "targets": [
       {
-       "code": "VGR1",
-       "name": "Voyager 1",
+       "code": "NHPC",
+       "name": "New Horizons",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS56",
+     "az": 203,
+     "el": 24,
+     "up": [
+      {
+       "sc": "Advanced Composition Explorer",
+       "rate": 0,
+       "band": "X",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "Advanced Composition Explorer",
+       "rate": 87650,
+       "band": "S",
+       "power": -110
+      }
+     ],
+     "targets": [
+      {
+       "code": "ACE",
+       "name": "Advanced Composition Explorer",
        "km": null,
        "rtlt": null
       }
@@ -192,14 +217,14 @@
     },
     {
      "name": "DSS53",
-     "az": 132,
-     "el": 13,
+     "az": 142,
+     "el": 29,
      "up": [],
      "down": [],
      "targets": [
       {
-       "code": "LUCY",
-       "name": "Lucy",
+       "code": "ORX",
+       "name": "OSIRIS-REx",
        "km": null,
        "rtlt": null
       }
@@ -213,28 +238,34 @@
    "dishes": [
     {
      "name": "DSS36",
-     "az": 274,
-     "el": 49,
+     "az": 349,
+     "el": 42,
      "up": [
       {
-       "sc": "Parker Solar Probe",
+       "sc": "James Webb Space Telescope",
        "rate": 0,
-       "band": "S",
-       "power": 18
+       "band": "X",
+       "power": 0.1
       }
      ],
      "down": [
       {
-       "sc": "Parker Solar Probe",
-       "rate": 80.12,
-       "band": "X",
-       "power": -160
+       "sc": "James Webb Space Telescope",
+       "rate": 40000,
+       "band": "S",
+       "power": -120
+      },
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 28000000,
+       "band": "K",
+       "power": -91
       }
      ],
      "targets": [
       {
-       "code": "SPP",
-       "name": "Parker Solar Probe",
+       "code": "JWST",
+       "name": "James Webb Space Telescope",
        "km": null,
        "rtlt": null
       }
@@ -242,50 +273,14 @@
     },
     {
      "name": "DSS34",
-     "az": 287,
-     "el": 56,
-     "up": [
-      {
-       "sc": "SOHO",
-       "rate": 0,
-       "band": "S",
-       "power": 1.8
-      }
-     ],
-     "down": [
-      {
-       "sc": "SOHO",
-       "rate": 245800,
-       "band": "S",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "SOHO",
-       "name": "SOHO",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS43",
-     "az": 209,
-     "el": 59,
+     "az": 354,
+     "el": 26,
      "up": [],
-     "down": [
-      {
-       "sc": "Voyager 2",
-       "rate": 160,
-       "band": "X",
-       "power": -160
-      }
-     ],
+     "down": [],
      "targets": [
       {
-       "code": "VGR2",
-       "name": "Voyager 2",
+       "code": "LRO",
+       "name": "Lunar Reconnaissance Orbiter",
        "km": null,
        "rtlt": null
       }
@@ -293,28 +288,20 @@
     },
     {
      "name": "DSS35",
-     "az": 257,
-     "el": 36,
-     "up": [
-      {
-       "sc": "Space Weather Follow On-Lagrange 1",
-       "rate": 0,
-       "band": "S",
-       "power": 0.1
-      }
-     ],
-     "down": [
-      {
-       "sc": "Space Weather Follow On-Lagrange 1",
-       "rate": 0,
-       "band": "S",
-       "power": -120
-      }
-     ],
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
      "targets": [
       {
-       "code": "SWFO",
-       "name": "Space Weather Follow On-Lagrange 1",
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
+       "km": null,
+       "rtlt": null
+      },
+      {
+       "code": "MEX",
+       "name": "Mars Express",
        "km": null,
        "rtlt": null
       }

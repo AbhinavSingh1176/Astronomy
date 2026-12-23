@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23T06:09:46.446Z",
+ "fetched": "2026-12-23T13:57:05.238Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -973,8 +973,8 @@
     "2026-12-23T05:16:00.000Z"
    ],
    "prec": "Minute",
-   "status": "In Flight",
-   "statusName": "Launch in Flight",
+   "status": "Success",
+   "statusName": "Launch Successful",
    "provider": "Rocket Lab",
    "ptype": "Commercial",
    "country": "NZ",
