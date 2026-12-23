@@ -2,6 +2,107 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-33435",
+   "arxiv": "2612.33435",
+   "t": "Gaia's Eleven: A 1.31-Day Black Hole Binary and Ten Further Dormant Black Holes discovered through Joint Astrometric and Spectroscopic Modeling of Gaia DR4",
+   "by": "Wassim Tenachi, Rodrigo Ibata, Salvatore Ferrone and Anirudh Shankar",
+   "date": "2026-12-20",
+   "added": "2026-12-23",
+   "cat": "astro-ph.GA",
+   "status": "Submitted to A&A, 14 pages, 7 figures, 2 tables",
+   "url": "https://arxiv.org/abs/2612.33435",
+   "one": "With stringent selection criteria, we identify a single new system, Gaia DR4 4477619404565816448 (BH27), which we dub Djoua.",
+   "q": "Gaia is beginning to reveal a population of dormant black holes in the Milky Way through the orbital motion of their luminous companions. These systems offer a unique window into the final stages of massive-star evolution and the dynamical processes operating in dense stellar environments.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Yet could the most extreme systems, whose stars swing by hundreds of mathrmkm s⁻¹ from one visit to the next, be precisely those that the Gaia pipeline discards?"
+    ],
+    [
+     "From the abstract (2)",
+     "We searched the Gaia DR4 epoch data directly, analysing the astrometry of 77 million stars and re-measuring radial velocities from the individual epoch spectra of 40 million stars, irrespective of their published velocity validity flags."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "spectrum"
+   ],
+   "links": [
+    "obj:milky-way",
+    "canon:gaia-2016"
+   ]
+  },
+  {
+   "id": "2612-32351",
+   "arxiv": "2612.32351",
+   "t": "Gravitational Waves, Neutrinos and Light Curves of Black Hole Supernovae",
+   "by": "Oliver Eggenberger Andersen, Evan O'Connor, Shuai Zha and Haakon Andresen",
+   "date": "2026-12-19",
+   "added": "2026-12-23",
+   "cat": "astro-ph.HE",
+   "status": "27 pages, 16 figures, 1 table",
+   "url": "https://arxiv.org/abs/2612.32351",
+   "one": "It imprints on the neutrinos, modulating the IceCube count rate by up to 2%, with an expected single-trial significance of 4.5σ for a source at 3.5 kpc without flavor conversion.",
+   "q": "Multidimensional core-collapse simulations that follow the explosion for several seconds increasingly find black hole supernovae (BHSNe), in which the proto-neutron star (PNS) collapses to a black hole (BH) while the explosion is still developing. The progenitors span 20-60 M☉, form a BH 0.75-4.7 s after bounce, and explode with energies of 2×10⁴⁹-3×10⁵¹ erg.",
+   "how": "We present the gravitational wave, neutrino and light-curve signatures of 18 BHSNe simulated in two-dimensional axisymmetry.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The models up to 45 M☉ resemble Type IIP supernovae, eject up to 0.15 M☉ of ⁵⁶Ni, and show no clear sign of the BH, although some eject so little oxygen that nebular spectra would underestimate their progenitor mass."
+    ],
+    [
+     "From the abstract (2)",
+     "We follow the PNS oscillations up to 10 kHz in the gravitational waves, PNS radius and central density."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-wave",
+    "neutrino",
+    "neutron-star"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-32162",
+   "arxiv": "2612.32162",
+   "t": "phenomxpy: A Python implementation of the IMRPhenomT waveform models for CPU and GPU",
+   "by": "Cecilio García-Quirós",
+   "date": "2026-12-19",
+   "added": "2026-12-23",
+   "cat": "gr-qc",
+   "status": "Published in JOSS 2026",
+   "url": "https://arxiv.org/abs/2612.32162",
+   "one": "The package was built for, and first used in, the first GPU-accelerated Bayesian parameter estimation of massive black-hole binaries for the Laser Interferometer Space Antenna (LISA) that includes higher harmonics, spin precession and the full time-domain response of the instrument.…",
+   "q": "When two black holes orbit each other and merge, they emit gravitational waves: small ripples in spacetime that detectors on Earth and, in the coming decade, in space can measure. To find these signals in noisy data and to work out the masses and spins of the black holes that produced them, scientists compare the data with millions of theoretical predictions of the signal, called waveforms.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract",
+     "Version 2.3.0 of `phenomxpy`, described here, covers the quasi-circular IMRPhenomT models."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-wave"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
    "id": "2612-31041",
    "arxiv": "2612.31041",
    "t": "ASPIRE z>6.5 Quasar Host Galaxy Sample: Diverse Host Galaxies, the Black Hole-Host Relation, and Multiwavelength Multiscale Analysis",

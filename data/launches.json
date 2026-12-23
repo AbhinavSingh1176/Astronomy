@@ -1,31 +1,7 @@
 {
- "fetched": "2026-12-22T23:13:46.272Z",
+ "fetched": "2026-12-23T06:09:46.446Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T04:45:00.000Z",
-   "win": [
-    "2026-12-23T04:45:00.000Z",
-    "2026-12-23T04:45:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "NZ",
-   "rocket": "Electron",
-   "mission": "LOX'd & Loaded (LOXSAT 1)",
-   "mtype": "Technology",
-   "orbit": "Low Earth Orbit",
-   "desc": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use…",
-   "pad": "Rocket Lab Launch Complex 1B",
-   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -961,9 +937,57 @@
    "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "304b8810-9c89-47ee-a21a-05559fcf14af",
+   "name": "Eris Block 1 | Flight Two",
+   "net": "2027-03-31T00:00:00.000Z",
+   "win": [
+    "2027-03-31T00:00:00.000Z",
+    "2027-03-31T00:00:00.000Z"
+   ],
+   "prec": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "Gilmour Space Technologies",
+   "ptype": "Private",
+   "country": "AU",
+   "rocket": "Eris Block 1",
+   "mission": "Flight Two",
+   "mtype": "Test Flight",
+   "orbit": "Low Earth Orbit",
+   "desc": "Second test flight of Gilmour Space's orbital launch vehicle Eris.",
+   "pad": "Eris Pad",
+   "loc": "Bowen Orbital Spaceport",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
+  {
+   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+   "net": "2026-12-23T05:16:00.000Z",
+   "win": [
+    "2026-12-23T05:16:00.000Z",
+    "2026-12-23T05:16:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "In Flight",
+   "statusName": "Launch in Flight",
+   "provider": "Rocket Lab",
+   "ptype": "Commercial",
+   "country": "NZ",
+   "rocket": "Electron",
+   "mission": "LOX'd & Loaded (LOXSAT 1)",
+   "mtype": "Technology",
+   "orbit": "Low Earth Orbit",
+   "desc": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use…",
+   "pad": "Rocket Lab Launch Complex 1B",
+   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "fail": null,
+   "url": null
+  },
   {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
    "name": "Soyuz 2.1b Fregat | Kosmos (EKS 7/Tundra 7?)",
@@ -1417,30 +1441,6 @@
    "desc": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation…",
    "pad": "Space Launch Complex 40",
    "loc": "Cape Canaveral SFS, FL, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-   "name": "Soyuz 2.1b | 16 x Rassvet-3",
-   "net": "2026-12-03T03:22:00.000Z",
-   "win": [
-    "2026-12-03T03:22:00.000Z",
-    "2026-12-03T03:22:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-   "ptype": "Government",
-   "country": "RU",
-   "rocket": "Soyuz 2.1b",
-   "mission": "16 x Rassvet-3",
-   "mtype": "Communications",
-   "orbit": "Polar Orbit",
-   "desc": "Note: Payload identities uncertain. Batch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
-   "pad": "43/4 (43R)",
-   "loc": "Plesetsk Cosmodrome, Russian Federation",
    "fail": null,
    "url": null
   }

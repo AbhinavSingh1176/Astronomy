@@ -1,7 +1,19 @@
 {
- "fetched": "2026-12-20T12:28:59.358Z",
+ "fetched": "2026-12-23T06:09:44.660Z",
  "source": "NASA Astronomy Picture of the Day (science.nasa.gov/apod)",
  "days": [
+  {
+   "date": "2026-12-23",
+   "title": "The Missing Corpse in SNR G156.2+5.7",
+   "text": "What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio. When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required almost 400 hours of exposure. Glowing hydrogen creates the red asymmetric bubble, while wisps of ionized oxygen are seen in blue. This SNR’s unusually faint radio signature suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was discovered by ROSAT in X-rays. Massive stars have powerful winds that carve out bubbles in interstellar material, like the proposed cavity. Such a star would have exploded in a core-collapse supernova, leaving behind a neutron star or black hole. Neither has been found. Was the central object expelled? Does this mean SNR G156.2+5.7 comes from a different type of supernova? Or is there a missing, faint corpse lurking in its center? Tomorrow's picture: lit up like a tree",
+   "media": "image",
+   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
+   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
+   "thumb": null,
+   "credit": "Beman Astrophotography",
+   "by": "Beman Astrophotography",
+   "page": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
+  },
   {
    "date": "2026-12-20",
    "title": "Solstice: A Year of California Sunsets",
@@ -157,18 +169,6 @@
    "credit": "David Cruz",
    "by": "David Cruz",
    "page": "https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Swirls and Colors on Jupiter from Juno",
-   "text": "What creates the colors in Jupiter's clouds? No one is sure. The thick atmosphere of Jupiter is mostly hydrogen and helium, elements which are colorless at the low temperatures of the Jovian cloud tops. Which trace molecules provide the colors remains a topic of research, although small amounts of ammonium hydrosulfide are one leading candidate. What is clear from the featured color-enhanced image -- and many similar images -- is that lighter clouds are typically higher up than darker ones. Pictured, light clouds swirl around reddish regions toward the lower right, while they appear to cover over some darker domains on the upper right. The featured image was taken by the robotic Juno spacecraft in 2018 during its 14th low pass over Jupiter. Juno continues in its looping elliptical orbit, swooping near the huge planet every 33 days and exploring a slightly different sector each time around. Tomorrow's picture: emerging darkness",
-   "media": "image",
-   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/JupiterSwirls_JunoBrealey_3709.jpg?w=2048&h=2048&fit=clip",
-   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/JupiterSwirls_JunoBrealey_3709.jpg",
-   "thumb": null,
-   "credit": null,
-   "by": "NASA, Juno, SwRI, MSSS; Processing & License: Matt Brealey, Seán Doran",
-   "page": "https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/"
   }
  ]
 }
