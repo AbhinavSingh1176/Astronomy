@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23T23:06:55.251Z",
+ "fetched": "2026-12-24T06:16:21.085Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,48 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "f5ad8d1517c4",
+   "t": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
+   "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
+   "site": "European Spaceflight",
+   "date": "2026-12-24T06:00:24.000Z",
+   "sum": "French Space Minister Philippe Baptiste has expressed surprise at ArianeGroup’s abrupt removal of MaiaSpace CEO Yohann Leroy, cautioning against burdening the rocket builder with overly complex corporate processes. Speaking during an 18 December French-language appearance on BFM Business, Baptiste stressed that the ArianeGroup subsidiary’s ability to operate with the agility of a startup was central […] The post…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "ac9190ff2e16",
+   "t": "NASA orders emergency spacewalks to replace space station cooling system pump",
+   "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-24T01:34:58.000Z",
+   "sum": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "04b66daa4e99",
+   "t": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
+   "url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
+   "site": "Universe Today",
+   "date": "2026-12-24T01:28:18.000Z",
+   "sum": "Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be deficient in Dark Matter. The finding offers new clues into how these unusual galaxies may have formed.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "904a9c6ad9d2",
+   "t": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "site": "NASA",
+   "date": "2026-12-23T22:42:08.000Z",
+   "sum": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+   "desk": "missions",
+   "who": []
+  },
   {
    "id": "a9b53b7639e5",
    "t": "Humanity now has its first Fully Recoverable Rocket",
@@ -139,6 +181,16 @@
    "who": [
     "NASA"
    ]
+  },
+  {
+   "id": "3ca53c14e317",
+   "t": "Latest updates: BepiColombo's arrival at Mercury",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "site": "ESA",
+   "date": "2026-12-23T09:00:00.000Z",
+   "sum": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
+   "desk": "missions",
+   "who": []
   },
   {
    "id": "3482454a0d9b",
@@ -844,46 +896,6 @@
    ]
   },
   {
-   "id": "9d876c240ddd",
-   "t": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-   "site": "NASA",
-   "date": "2026-12-18T15:27:54.000Z",
-   "sum": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "fd7e4a67240a",
-   "t": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-   "site": "NASA",
-   "date": "2026-12-18T15:26:35.000Z",
-   "sum": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "630e495de361",
-   "t": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-   "site": "NASA",
-   "date": "2026-12-18T15:23:15.000Z",
-   "sum": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "153c48c22695",
-   "t": "LEAP: Legged Exploration Across the Plume",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-   "site": "NASA",
-   "date": "2026-12-18T15:22:51.000Z",
-   "sum": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
-   "desk": "other",
-   "who": []
-  },
-  {
    "id": "df3da431c954",
    "t": "Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers",
    "url": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
@@ -927,16 +939,6 @@
    "site": "Sky & Telescope",
    "date": "2026-12-18T10:07:00.000Z",
    "sum": "The first-quarter Moon passes Saturn in the evening sky. Orion climbs; Sirius flashes. And in coming days the Moon, Jupiter, Mars, and Regulus will line up late at night. The post This Week's Sky at a Glance, December 18 – 27 appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "a8c7943fc2de",
-   "t": "The Latest Signatory to the Artemis Accords is Kazakhstan",
-   "url": "https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
-   "site": "Universe Today",
-   "date": "2026-12-17T22:45:19.000Z",
-   "sum": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords, expanding the coalition of nations working alongside the U.S. to advance the goal of lunar exploration and development in a safe and transparent way.",
    "desk": "missions",
    "who": []
   },

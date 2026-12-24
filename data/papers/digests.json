@@ -2,6 +2,101 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-36375",
+   "arxiv": "2612.36375",
+   "t": "Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background",
+   "by": "Harsh Mehta, Mohit Raj Sah and Suvodip Mukherjee",
+   "date": "2026-12-22",
+   "added": "2026-12-24",
+   "cat": "astro-ph.CO",
+   "status": "12 pages, 4 Figures",
+   "url": "https://arxiv.org/abs/2612.36375",
+   "one": "This provides the first such multi-messenger view of the high-redshift pop-III stellar population and provides a new avenue for such joint studies in the future by combining both electromagnetic and gravitational wave observations.",
+   "q": "Discoveries of numerous bright UV-luminous galaxies at high redshifts in the Universe from the James Webb Space Telescope (JWST) have provided hints towards possible scenarios of early first-generation stars (called Pop-III). Though direct evidence of Pop-III stars is difficult to obtain observationally at high redshifts, a potential independent window to discover their existence is through the remnant black holes from these stars in the stochastic gravitational wave background (SGWB) accessible from LIGO-Virgo-KAGRA (LVK) observations.",
+   "how": "We make the first joint inference of the signature of Pop-III stars produced at high redshifts in the Universe by using observations from JWST and LVK data from the third, and the first part of the fourth observing runs, and impose the first upper limit on the binary black hole (BBH) merger rate of approximately 790~Gpc⁻³ yr⁻¹ at a reference redshift of z=1 at the 95% C.I., for different astrophysical delay time distributions and mass models.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-wave",
+    "parsec",
+    "redshift"
+   ],
+   "links": [
+    "obj:jwst",
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-36003",
+   "arxiv": "2612.36003",
+   "t": "Constraining the Quasar Luminosity Function at \\(z\\sim5-6\\) with ML-assisted Selection in DESI DR1",
+   "by": "Guangping Ye, Huanian Zhang, Qingwen Wu and 2 others",
+   "date": "2026-12-21",
+   "added": "2026-12-24",
+   "cat": "astro-ph.GA",
+   "status": "18 pages, 9 figures and 2 tables in the main text, accepted",
+   "url": "https://arxiv.org/abs/2612.36003",
+   "one": "Finally, the z~6 quasars exhibit a broader distribution of rest-frame EW(Lyα+N V) than their z~5 counterparts, highlighting the spectral diversity of high-redshift quasars and its implications for quasar selection and completeness modeling.",
+   "q": "The quasar luminosity function (QLF) at z ≳ 5 provides key constraints on the demographics and growth of supermassive black holes in the early Universe, as well as their potential contribution to cosmic reionization. We select quasar candidates by combining the Ye24-flux machine-learning classifier with the full set of DESI targeting criteria presented in Yang23, followed by photometric-artifact screening.",
+   "how": "We present rest-frame ultraviolet (UV) QLF measurements in two redshift intervals, 5.0 ≤ z ≤ 5.4 and 5.7 ≤ z ≤ 6.3, based on spectroscopy from the Dark Energy Spectroscopic Instrument (DESI) Data Release 1. We account for photometric selection incompleteness through forward modeling with the QUEST quasar simulator and correct for spectroscopic incompleteness using the DESI observing strategy.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "At z~5.2, our QLF measurements are broadly consistent with previous determinations over 4.7 ≤ z ≤ 5.4."
+    ],
+    [
+     "From the abstract (2)",
+     "At z~6, our measurements fall within the range of previous estimates, although two intermediate-luminosity bins yield space densities approximately 1.5-2 times higher than those reported in some previous color-selected studies."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "dark-energy",
+    "quasar",
+    "redshift"
+   ],
+   "links": [
+    "canon:schmidt-1963"
+   ]
+  },
+  {
+   "id": "2612-35886",
+   "arxiv": "2612.35886",
+   "t": "Molecular escape from sub-Neptune atmospheres constrained by JWST and He I 10830 A",
+   "by": "Anna Ruth Taylor, Tommi T. Koskinen, Chenliang Huang and Panayotis Lavvas",
+   "date": "2026-12-21",
+   "added": "2026-12-24",
+   "cat": "astro-ph.EP",
+   "status": "Accepted for publication in A&A",
+   "url": "https://arxiv.org/abs/2612.35886",
+   "one": "We find that increasing metallicity can drive escape in opposite directions, depending on the thermospheric energy balance.",
+   "q": "Sub-Neptunes orbiting M dwarfs are increasingly found to host metal-enriched, water-bearing atmospheres, in which molecules can survive to the low pressures where an escaping wind is launched. Lower boundary conditions are set from self-consistent photochemical models of the lower and middle atmosphere at metallicities of 2000x solar (GJ 1214b) and 200x solar (GJ 3470b and GJ 3090b), consistent with JWST and ground-based constraints.",
+   "how": "We present hydrodynamic escape simulations for three M-dwarf sub-Neptunes, GJ 1214b, GJ 3470b, and GJ 3090b, which include an updated ion-molecule water chemistry network and infrared radiative cooling from H2O, OH, OH+, and H3O+.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "For GJ 3470b and GJ 3090b, higher metallicity increases the net radiative heating and slightly increases the mass-loss rate and the He I 10830 A signal."
+    ],
+    [
+     "From the abstract (2)",
+     "For GJ 1214b, molecular cooling and mean molecular weight weaken escape, and diffusive separation of helium, which does not occur on the other two planets, drives the predicted He I depth to near zero."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [],
+   "links": [
+    "obj:neptune"
+   ]
+  },
+  {
    "id": "2612-33435",
    "arxiv": "2612.33435",
    "t": "Gaia's Eleven: A 1.31-Day Black Hole Binary and Ten Further Dormant Black Holes discovered through Joint Astrometric and Spectroscopic Modeling of Gaia DR4",
