@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T06:16:21.085Z",
+ "fetched": "2026-12-24T13:59:35.231Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,28 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "8a7f4ec0d8d7",
+   "t": "Emergency spacewalk begins to replace failed space station coolant pump",
+   "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-24T13:35:32.000Z",
+   "sum": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two coolant loops that are used to keep the lab's electronics from overheating.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "678f81bc44e4",
+   "t": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "site": "NASA",
+   "date": "2026-12-24T10:00:00.000Z",
+   "sum": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "f5ad8d1517c4",
    "t": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
@@ -870,30 +892,6 @@
    "sum": "The stark difference between the near and far sides of the Moon could be due to a bad case of Earthburn. The post Earthshine May Have Given the Moon Its Mottled Face appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "f2024043651c",
-   "t": "EIC: Earth Science Technology Office",
-   "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-   "site": "NASA",
-   "date": "2026-12-18T16:00:00.000Z",
-   "sum": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "a2882a89d3af",
-   "t": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-   "site": "NASA",
-   "date": "2026-12-18T15:42:24.000Z",
-   "sum": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "df3da431c954",
