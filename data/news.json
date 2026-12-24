@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T13:59:35.231Z",
+ "fetched": "2026-12-24T23:01:25.108Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,18 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "20aefc8f5a17",
+   "t": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+   "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-24T20:30:53.000Z",
+   "sum": "To cap off 2026, a year that has seen significant changes to NASA’s human exploration… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "8a7f4ec0d8d7",
    "t": "Emergency spacewalk begins to replace failed space station coolant pump",
@@ -872,18 +884,6 @@
    ]
   },
   {
-   "id": "ed5c71733373",
-   "t": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "site": "NASA",
-   "date": "2026-12-18T16:56:28.000Z",
-   "sum": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "2b8368e8442c",
    "t": "Earthshine May Have Given the Moon Its Mottled Face",
    "url": "https://skyandtelescope.org/astronomy-news/earthshine-may-have-given-the-moon-its-mottled-face/",
@@ -929,16 +929,6 @@
    "who": [
     "ESO"
    ]
-  },
-  {
-   "id": "bde159f32207",
-   "t": "This Week's Sky at a Glance, December 18 – 27",
-   "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-18T10:07:00.000Z",
-   "sum": "The first-quarter Moon passes Saturn in the evening sky. Orion climbs; Sirius flashes. And in coming days the Moon, Jupiter, Mars, and Regulus will line up late at night. The post This Week's Sky at a Glance, December 18 – 27 appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": []
   },
   {
    "id": "06baee304db5",
@@ -1020,6 +1010,16 @@
    "date": "2026-12-11T18:05:09.000Z",
    "sum": "After peering deep into the star-forming region of Orion, astronomers have found three potential moons orbiting another world. The post Did Astronomers Just Find Three Exomoons? appeared first on Sky & Telescope.",
    "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "230caab1f397",
+   "t": "This Week's Sky at a Glance, December 11 – 20",
+   "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-11T09:59:00.000Z",
+   "sum": "It's Geminid meteor weekend. The Summer Triangle and wintry Sirius are visible at the same time on opposite sides of the sky... if your timing is right. Jupiter and Mars rise in late evening and shine high by dawn. The post This Week's Sky at a Glance, December 11 – 20 appeared first on Sky & Telescope.",
+   "desk": "missions",
    "who": []
   }
  ]

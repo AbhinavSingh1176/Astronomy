@@ -1,31 +1,7 @@
 {
- "fetched": "2026-12-24T06:16:20.692Z",
+ "fetched": "2026-12-24T23:01:24.549Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-   "name": "Long March 2C | Undisclosed payload",
-   "net": "2026-12-24T14:25:00.000Z",
-   "win": [
-    "2026-12-24T14:21:00.000Z",
-    "2026-12-24T14:46:00.000Z"
-   ],
-   "prec": "Hour",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "ptype": "Government",
-   "country": "CN",
-   "rocket": "Long March 2C",
-   "mission": "Undisclosed payload",
-   "mtype": "Unknown",
-   "orbit": "Unknown",
-   "desc": "Details TBD.",
-   "pad": "Launch Complex 3 (LC-3/LA-1)",
-   "loc": "Xichang Satellite Launch Center, People's Republic of China",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "name": "Long March 4B | Undisclosed payload",
@@ -47,30 +23,6 @@
    "desc": "Details TBD.",
    "pad": "Launch Area 94 (SLS-2 / 603)",
    "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-26T12:45:00.000Z",
-   "win": [
-    "2026-12-26T12:45:00.000Z",
-    "2026-12-26T15:00:00.000Z"
-   ],
-   "prec": "Hour",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "NZ",
-   "rocket": "Electron",
-   "mission": "BlackSky Gen-3 7",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "pad": "Unknown Pad",
-   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null
   },
@@ -123,26 +75,26 @@
    "url": null
   },
   {
-   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-28T01:48:00.000Z",
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-27T12:15:00.000Z",
    "win": [
-    "2026-12-28T01:48:00.000Z",
-    "2026-12-28T05:48:00.000Z"
+    "2026-12-27T12:15:00.000Z",
+    "2026-12-27T15:00:00.000Z"
    ],
-   "prec": "Minute",
+   "prec": "Hour",
    "status": "Go",
    "statusName": "Go for Launch",
-   "provider": "SpaceX",
+   "provider": "Rocket Lab",
    "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "USSF-494",
-   "mtype": "Government/Top Secret",
+   "country": "NZ",
+   "rocket": "Electron",
+   "mission": "BlackSky Gen-3 7",
+   "mtype": "Earth Science",
    "orbit": "Low Earth Orbit",
-   "desc": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space…",
-   "pad": "Space Launch Complex 4E",
-   "loc": "Vandenberg SFB, CA, USA",
+   "desc": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "pad": "Unknown Pad",
+   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null
   },
@@ -171,12 +123,12 @@
    "url": null
   },
   {
-   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2026-12-30T18:21:00.000Z",
+   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2026-12-30T01:20:00.000Z",
    "win": [
-    "2026-12-30T18:21:00.000Z",
-    "2026-12-30T22:21:00.000Z"
+    "2026-12-30T01:20:00.000Z",
+    "2026-12-30T05:20:00.000Z"
    ],
    "prec": "Minute",
    "status": "Go",
@@ -185,10 +137,10 @@
    "ptype": "Commercial",
    "country": "US",
    "rocket": "Falcon 9 Block 5",
-   "mission": "Starlink Group 15-19",
-   "mtype": "Communications",
+   "mission": "USSF-494",
+   "mtype": "Government/Top Secret",
    "orbit": "Low Earth Orbit",
-   "desc": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "desc": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space…",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
    "fail": null,
@@ -219,24 +171,24 @@
    "url": null
   },
   {
-   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-   "name": "Falcon 9 Block 5 | NROL-195",
-   "net": "2027-01-03T08:50:00.000Z",
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "net": "2027-01-02T17:38:00.000Z",
    "win": [
-    "2027-01-03T08:50:00.000Z",
-    "2027-01-03T12:50:00.000Z"
+    "2027-01-02T17:38:00.000Z",
+    "2027-01-02T21:38:00.000Z"
    ],
    "prec": "Minute",
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "provider": "SpaceX",
    "ptype": "Commercial",
    "country": "US",
    "rocket": "Falcon 9 Block 5",
-   "mission": "NROL-195",
-   "mtype": "Government/Top Secret",
+   "mission": "Starlink Group 15-19",
+   "mtype": "Communications",
    "orbit": "Low Earth Orbit",
-   "desc": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "desc": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
    "fail": null,
@@ -455,6 +407,30 @@
    "desc": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month.",
    "pad": "Space Launch Complex 40",
    "loc": "Cape Canaveral SFS, FL, USA",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+   "name": "Falcon 9 Block 5 | NROL-195",
+   "net": "2027-01-31T00:00:00.000Z",
+   "win": [
+    "2027-01-31T00:00:00.000Z",
+    "2027-01-31T00:00:00.000Z"
+   ],
+   "prec": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "NROL-195",
+   "mtype": "Government/Top Secret",
+   "orbit": "Low Earth Orbit",
+   "desc": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "pad": "Space Launch Complex 4E",
+   "loc": "Vandenberg SFB, CA, USA",
    "fail": null,
    "url": null
   },
@@ -961,9 +937,57 @@
    "loc": "Bowen Orbital Spaceport",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "9bfa0324-db74-444f-8dc3-1c7d373ca659",
+   "name": "Falcon 9 Block 5 | 5x Astranis MicroGEO",
+   "net": "2027-03-31T00:00:00.000Z",
+   "win": [
+    "2027-03-31T00:00:00.000Z",
+    "2027-03-31T00:00:00.000Z"
+   ],
+   "prec": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "5x Astranis MicroGEO",
+   "mtype": "Communications",
+   "orbit": "Geostationary Transfer Orbit",
+   "desc": "Five Astranis MicroGEO communications satellite to be inserted in a custom geostationary orbit, from where they conduct on-orbit maneuvers to reach their individual slots. The 5 satellites include: * Apco 1 & Apco 2 (Mexico) * Thaicom-9 (Thailand) * 1x for Chunghwa Telecom (Taiwan) * 1x for MB Group (Oman)",
+   "pad": "Unknown Pad",
+   "loc": "Cape Canaveral SFS, FL, USA",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
+  {
+   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+   "name": "Long March 2C | Yaogan 51-01 to 03",
+   "net": "2026-12-24T14:27:00.000Z",
+   "win": [
+    "2026-12-24T14:21:00.000Z",
+    "2026-12-24T14:46:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Success",
+   "statusName": "Launch Successful",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "ptype": "Government",
+   "country": "CN",
+   "rocket": "Long March 2C",
+   "mission": "Yaogan 51-01 to 03",
+   "mtype": "Government/Top Secret",
+   "orbit": "Low Earth Orbit",
+   "desc": "3 Chinese military “remote sensing” satellite of unknown purposes.",
+   "pad": "Launch Complex 3 (LC-3/LA-1)",
+   "loc": "Xichang Satellite Launch Center, People's Republic of China",
+   "fail": null,
+   "url": null
+  },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -1417,30 +1441,6 @@
    "desc": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation…",
    "pad": "Space Launch Complex 40",
    "loc": "Cape Canaveral SFS, FL, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-   "name": "Soyuz 2.1b | 16 x Rassvet-3",
-   "net": "2026-12-03T03:22:00.000Z",
-   "win": [
-    "2026-12-03T03:22:00.000Z",
-    "2026-12-03T03:22:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-   "ptype": "Government",
-   "country": "RU",
-   "rocket": "Soyuz 2.1b",
-   "mission": "16 x Rassvet-3",
-   "mtype": "Communications",
-   "orbit": "Polar Orbit",
-   "desc": "Note: Payload identities uncertain. Batch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
-   "pad": "43/4 (43R)",
-   "loc": "Plesetsk Cosmodrome, Russian Federation",
    "fail": null,
    "url": null
   }
