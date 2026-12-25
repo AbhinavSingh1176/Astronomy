@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T06:16:12.900Z",
+ "fetched": "2026-12-25T13:57:26.372Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -15,94 +15,14 @@
      "targets": []
     },
     {
-     "name": "DSS26",
-     "az": 95,
-     "el": 52,
-     "up": [
-      {
-       "sc": "Lunar Reconnaissance Orbiter",
-       "rate": 0,
-       "band": "X",
-       "power": 0.2
-      }
-     ],
-     "down": [
-      {
-       "sc": "Lunar Reconnaissance Orbiter",
-       "rate": 146400,
-       "band": "S",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "LRO",
-       "name": "Lunar Reconnaissance Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS25",
-     "az": 180,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "MMX",
-       "name": "MMX",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS23",
-     "az": 95,
-     "el": 52,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "KPLO",
-       "name": "Korea Pathfinder Lunar Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
      "name": "DSS24",
-     "az": 180,
-     "el": 90,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "JWST",
-       "name": "James Webb Space Telescope",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mdscc",
-   "name": "Madrid, Spain",
-   "dishes": [
-    {
-     "name": "DSS53",
-     "az": 220,
-     "el": 55,
+     "az": 229,
+     "el": 57,
      "up": [
       {
        "sc": "Mars Reconnaissance Orbiter",
        "rate": 0,
-       "band": "S",
+       "band": "X",
        "power": 5
       }
      ],
@@ -111,7 +31,7 @@
        "sc": "Mars Reconnaissance Orbiter",
        "rate": 3000000,
        "band": "X",
-       "power": -110
+       "power": -120
       }
      ],
      "targets": [
@@ -124,6 +44,71 @@
      ]
     },
     {
+     "name": "DSS23",
+     "az": 136,
+     "el": 20,
+     "up": [
+      {
+       "sc": "Lucy",
+       "rate": 0,
+       "band": "S",
+       "power": 18
+      }
+     ],
+     "down": [
+      {
+       "sc": "Lucy",
+       "rate": 20000,
+       "band": "X",
+       "power": -140
+      }
+     ],
+     "targets": [
+      {
+       "code": "LUCY",
+       "name": "Lucy",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS25",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "CAPS",
+       "name": "CAPSTONE",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS26",
+     "az": 180,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "MSL",
+       "name": "Mars Science Laboratory (Curiosity)",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mdscc",
+   "name": "Madrid, Spain",
+   "dishes": [
+    {
      "name": "DSS55",
      "az": 0,
      "el": 90,
@@ -133,8 +118,8 @@
     },
     {
      "name": "DSS63",
-     "az": 90,
-     "el": 19,
+     "az": 242,
+     "el": 45,
      "up": [],
      "down": [
       {
@@ -154,86 +139,14 @@
      ]
     },
     {
-     "name": "DSS54",
-     "az": 142,
-     "el": 26,
-     "up": [
-      {
-       "sc": "STEREO A",
-       "rate": 0,
-       "band": "X",
-       "power": 10
-      }
-     ],
-     "down": [
-      {
-       "sc": "STEREO A",
-       "rate": 480000,
-       "band": "X",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "STA",
-       "name": "STEREO A",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS56",
-     "az": 135,
-     "el": 14,
-     "up": [],
-     "down": [],
-     "targets": [
-      {
-       "code": "LUCY",
-       "name": "Lucy",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cdscc",
-   "name": "Canberra, Australia",
-   "dishes": [
-    {
-     "name": "DSS43",
-     "az": 211,
-     "el": 58,
-     "up": [],
-     "down": [
-      {
-       "sc": "Voyager 2",
-       "rate": 160,
-       "band": "X",
-       "power": -160
-      }
-     ],
-     "targets": [
-      {
-       "code": "VGR2",
-       "name": "Voyager 2",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS36",
-     "az": 287,
-     "el": 55,
+     "name": "DSS65",
+     "az": 178,
+     "el": 29,
      "up": [
       {
        "sc": "SOHO",
        "rate": 0,
-       "band": "X",
+       "band": "S",
        "power": 0.1
       }
      ],
@@ -255,12 +168,97 @@
      ]
     },
     {
-     "name": "DSS35",
-     "az": 253,
-     "el": 31,
+     "name": "DSS53",
+     "az": 203,
+     "el": 24,
      "up": [
       {
-       "sc": "Carruthers Geocorona Observatory",
+       "sc": "Advanced Composition Explorer",
+       "rate": 0,
+       "band": "X",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "Advanced Composition Explorer",
+       "rate": 87650,
+       "band": "S",
+       "power": -120
+      }
+     ],
+     "targets": [
+      {
+       "code": "ACE",
+       "name": "Advanced Composition Explorer",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS56",
+     "az": 218,
+     "el": 20,
+     "up": [
+      {
+       "sc": "WIND",
+       "rate": 0,
+       "band": "X",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "WIND",
+       "rate": 6400,
+       "band": "S",
+       "power": -130
+      },
+      {
+       "sc": "WIND",
+       "rate": 73510,
+       "band": "S",
+       "power": -130
+      }
+     ],
+     "targets": [
+      {
+       "code": "WIND",
+       "name": "WIND",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdscc",
+   "name": "Canberra, Australia",
+   "dishes": [
+    {
+     "name": "DSS43",
+     "az": 26,
+     "el": 25,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "KPLO",
+       "name": "Korea Pathfinder Lunar Orbiter",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS36",
+     "az": 347,
+     "el": 42,
+     "up": [
+      {
+       "sc": "James Webb Space Telescope",
        "rate": 0,
        "band": "S",
        "power": 0.1
@@ -268,16 +266,22 @@
      ],
      "down": [
       {
-       "sc": "Carruthers Geocorona Observatory",
-       "rate": 1000000,
+       "sc": "James Webb Space Telescope",
+       "rate": 40000,
        "band": "S",
-       "power": -110
+       "power": -120
+      },
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 28000000,
+       "band": "K",
+       "power": -92
       }
      ],
      "targets": [
       {
-       "code": "CGO",
-       "name": "Carruthers Geocorona Observatory",
+       "code": "JWST",
+       "name": "James Webb Space Telescope",
        "km": null,
        "rtlt": null
       }
@@ -285,28 +289,14 @@
     },
     {
      "name": "DSS34",
-     "az": 208,
-     "el": 74,
-     "up": [
-      {
-       "sc": "MMS 1",
-       "rate": 0,
-       "band": "S",
-       "power": 0.2
-      }
-     ],
-     "down": [
-      {
-       "sc": "MMS 1",
-       "rate": 2500000,
-       "band": "S",
-       "power": -110
-      }
-     ],
+     "az": 15,
+     "el": 90,
+     "up": [],
+     "down": [],
      "targets": [
       {
-       "code": "MMS1",
-       "name": "MMS 1",
+       "code": "LRO",
+       "name": "Lunar Reconnaissance Orbiter",
        "km": null,
        "rtlt": null
       }

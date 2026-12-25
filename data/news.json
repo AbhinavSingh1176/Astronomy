@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T06:16:13.715Z",
+ "fetched": "2026-12-25T13:57:26.789Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,16 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "a8435c18c019",
+   "t": "How to Start with Your New Telescope",
+   "url": "https://skyandtelescope.org/astronomy-news/how-to-start-with-your-new-telescope/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-25T10:03:00.000Z",
+   "sum": "How to start sky exploring with that new telescope. How to set it up right, key things to know — and great cosmic immensities you can start finding tonight. The post How to Start with Your New Telescope appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "bde159f32207",
    "t": "This Week's Sky at a Glance, December 25 – January 3",
@@ -997,16 +1007,6 @@
    "site": "Sky & Telescope",
    "date": "2026-12-11T20:25:11.000Z",
    "sum": "With the Moon out of view, the Geminids take center stage this weekend. The post Geminid Meteor Shower — Terrific Timing for the Year's Richest Display appeared first on Sky & Telescope.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "f0c3bc827676",
-   "t": "Did Astronomers Just Find Three Exomoons?",
-   "url": "https://skyandtelescope.org/astronomy-news/did-astronomers-just-find-three-exomoons/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-11T18:05:09.000Z",
-   "sum": "After peering deep into the star-forming region of Orion, astronomers have found three potential moons orbiting another world. The post Did Astronomers Just Find Three Exomoons? appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
   },
