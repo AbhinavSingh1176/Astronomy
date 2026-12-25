@@ -2,6 +2,97 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-40348",
+   "arxiv": "2612.40348",
+   "t": "Evidence for a Prograde-spinning Neutron Star in HMXB 4U1538-522 Revealed by Fluorescent Iron Line Timing",
+   "by": "Takuto Narita, Yujirou Saitou, Teruaki Enoto and 4 others",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "cat": "astro-ph.HE",
+   "status": "8 pages, 5 figures,. Published in The Astrophysical Journal Letters, 1014:L8 (8pp), 2027 January 1",
+   "url": "https://arxiv.org/abs/2612.40348",
+   "one": "Here, we report clear evidence for a \"prograde\" spinning NS in the HMXB 4U1538-522.",
+   "q": "Strong pulsar kicks during supernova explosions in binary systems are thought to produce a fraction of retrograde-spinning neutron stars (NSs) in high-mass X-ray binaries (HMXBs) with wider orbital separations. However, it is usually difficult to measure the spin direction of an NS, prograde or retrograde, relative to the orbital motion.",
+   "how": "We performed spin- and orbital-phase-resolved spectral analyses using archival NuSTAR, NICER, and Suzaku data, deriving a spin-folded profile for the pulsating Fe Kα fluorescence emission line with a period of approximately 526.5 s. We then calculated the time lag of the Fe Kα line relative to the pulsed X-ray continuum using cross-correlation analysis as a function of the 3.7-day orbital phase.",
+   "found": [
+    [
+     "From the abstract",
+     "Assuming that the Fe Kα emission originates from material preferentially distributed toward the companion star, irradiated by the X-ray pulsar, the phase lag can be modeled analytically based on two factors: the light-crossing time within the binary system ( ≲ 57 sec) and the rotating NS lighthouse lag (~0-520 sec)."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "neutron-star",
+    "pulsar",
+    "supernova"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
+   "id": "2612-40859",
+   "arxiv": "2612.40859",
+   "t": "Radio Pulsar Navigation Systems: System Architecture and Design Considerations",
+   "by": "Raj Thilak Rajan, Jasmina Lazendic-Galloway, Richard Heusdens and Mark J. Bentum",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "cat": "eess.SP",
+   "status": "11 pages, 4 figures, 5 tables. Accepted for publication in the 2027 IEEE Aerospace Conference",
+   "url": "https://arxiv.org/abs/2612.40859",
+   "one": "For an example vehicle-mounted array of 8 m², the brightest pulsars yield a range error of approximately 1-2 km within one hour, which can bound inertial navigation drift along the line of sight or discipline the on-board clock, whereas a…",
+   "q": "Accurate navigation and timing on Earth and in near-Earth space rely primarily on global navigation satellite systems (GNSS), whose signals are degraded in obstructed environments, vulnerable to jamming and spoofing, and unavailable in deep space. Pulsars, i.e., pulsating neutron stars, offer a complementary solution as natural beacons: the times of arrival (TOAs) of pulses from several pulsars with known timing models yield the position, velocity and clock offset of the receiver.",
+   "how": "We present a receiver architecture, from antenna to navigation filter, and relate its subsystems to the radiometer equation.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "neutron-star",
+    "pulsar"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
+   "id": "2612-37734",
+   "arxiv": "2612.37734",
+   "t": "An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An M_UV=-22.5 Galaxy Candidate at z ≈ 10",
+   "by": "Thomas Harvey, Anna de Graaff, Rohan P. Naidu and 14 others",
+   "date": "2026-12-22",
+   "added": "2026-12-25",
+   "cat": "astro-ph.GA",
+   "status": "10 pages, 5 figures. Submitted to A&A. Comments welcome",
+   "url": "https://arxiv.org/abs/2612.37734",
+   "one": "We identify one candidate, Roman-EDFS-z10, at zₚₕₒₜ=9.97±0.16 with M_UV=-22.5, which is also independently detected in Euclid DR1 J_E and H_E.",
+   "q": "The James Webb Space Telescope has found surprisingly luminous galaxies at z ≳ 10 that exceed many pre-launch empirical and model expectations. Whether even more extreme early galaxies exist is unclear, as the modest survey volumes probed by JWST are limited to M_UV ≳ -22 galaxies.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Here we exploit the wide-area imaging capabilities of the Roman Space Telescope to search for ultra-luminous z>8.5 galaxies in the public commissioning images covering 0.66 deg² of the Euclid Deep Field South."
+    ],
+    [
+     "From the abstract (2)",
+     "Roman-EDFS-z10 is marginally spatially resolved (r_e,maj ≈ 400 pc) and we infer a star formation rate of approximately 30 M☉yr⁻¹, possibly pointing to a strong starburst."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "reionisation"
+   ],
+   "links": [
+    "obj:jwst",
+    "obj:gn-z11",
+    "canon:carniani-2024"
+   ]
+  },
+  {
    "id": "2612-36375",
    "arxiv": "2612.36375",
    "t": "Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background",

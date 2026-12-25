@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T23:01:25.108Z",
+ "fetched": "2026-12-25T06:16:13.715Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,16 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "bde159f32207",
+   "t": "This Week's Sky at a Glance, December 25 – January 3",
+   "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-24T23:57:00.000Z",
+   "sum": "The waning gibbous Moon shines with Jupiter late Saturday evening into Sunday morning, the night of December 26-27. The next night, it's Mars's turn to accompany the Moon. The post This Week's Sky at a Glance, December 25 – January 3 appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": []
+  },
   {
    "id": "20aefc8f5a17",
    "t": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
@@ -872,18 +882,6 @@
    "who": []
   },
   {
-   "id": "721a690e87ab",
-   "t": "Space Station Festivities",
-   "url": "https://www.nasa.gov/image-article/space-station-festivities/",
-   "site": "NASA",
-   "date": "2026-12-18T17:10:13.000Z",
-   "sum": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "2b8368e8442c",
    "t": "Earthshine May Have Given the Moon Its Mottled Face",
    "url": "https://skyandtelescope.org/astronomy-news/earthshine-may-have-given-the-moon-its-mottled-face/",
@@ -1013,14 +1011,17 @@
    "who": []
   },
   {
-   "id": "230caab1f397",
-   "t": "This Week's Sky at a Glance, December 11 – 20",
-   "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-11T09:59:00.000Z",
-   "sum": "It's Geminid meteor weekend. The Summer Triangle and wintry Sirius are visible at the same time on opposite sides of the sky... if your timing is right. Jupiter and Mars rise in late evening and shine high by dawn. The post This Week's Sky at a Glance, December 11 – 20 appeared first on Sky & Telescope.",
+   "id": "776e1f2f5246",
+   "t": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+   "site": "ESA",
+   "date": "2026-12-10T09:40:00.000Z",
+   "sum": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
    "desk": "missions",
-   "who": []
+   "who": [
+    "ESA",
+    "JAXA"
+   ]
   }
  ]
 }
