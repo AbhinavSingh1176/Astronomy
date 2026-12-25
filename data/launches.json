@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T23:01:24.549Z",
+ "fetched": "2026-12-25T23:00:17.487Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -29,12 +29,12 @@
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T19:18:00.000Z",
+   "net": "2026-12-26T20:00:00.000Z",
    "win": [
     "2026-12-26T19:18:00.000Z",
     "2026-12-26T23:18:00.000Z"
    ],
-   "prec": "Minute",
+   "prec": "Second",
    "status": "Go",
    "statusName": "Go for Launch",
    "provider": "SpaceX",

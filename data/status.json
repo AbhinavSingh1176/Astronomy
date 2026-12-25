@@ -2,44 +2,42 @@
  "sources": {
   "arxiv": {
    "ok": true,
-   "at": "2026-12-25T13:58:34.020Z",
+   "at": "2026-12-25T23:00:54.488Z",
    "n": 250,
    "file": "data/papers/arxiv.json",
    "source": "arXiv"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-25T13:58:34.020Z",
+   "at": "2026-12-25T23:00:54.488Z",
    "n": 90,
    "file": "data/news.json",
    "source": "Spaceflight News API and agency feeds"
   },
   "launches": {
-   "ok": false,
-   "at": "2026-12-25T06:17:09.407Z",
+   "ok": true,
+   "at": "2026-12-25T23:00:54.488Z",
    "n": 60,
    "file": "data/launches.json",
-   "source": "Launch Library 2",
-   "tried": "2026-12-25T13:58:34.020Z",
-   "error": "This operation was aborted"
+   "source": "Launch Library 2"
   },
   "spaceweather": {
    "ok": true,
-   "at": "2026-12-25T13:58:34.020Z",
+   "at": "2026-12-25T23:00:54.489Z",
    "n": 5,
    "file": "data/spaceweather.json",
    "source": "NOAA SWPC"
   },
   "tle": {
    "ok": true,
-   "at": "2026-12-25T13:58:34.020Z",
+   "at": "2026-12-25T23:00:54.489Z",
    "n": 12,
    "file": "data/tle.json",
    "source": "CelesTrak"
   },
   "neo": {
    "ok": true,
-   "at": "2026-12-25T13:58:34.020Z",
+   "at": "2026-12-25T23:00:54.489Z",
    "n": 30,
    "file": "data/neo.json",
    "source": "NASA/JPL CNEOS"
@@ -50,23 +48,23 @@
    "n": 14,
    "file": "data/apod.json",
    "source": "NASA APOD",
-   "tried": "2026-12-25T13:58:34.020Z",
-   "error": "page: no date; API: This operation was aborted"
+   "tried": "2026-12-25T23:00:54.489Z",
+   "error": "page: no date; API: HTTP 503"
   },
   "dsn": {
    "ok": true,
-   "at": "2026-12-25T13:58:34.020Z",
+   "at": "2026-12-25T23:00:54.489Z",
    "n": 13,
    "file": "data/dsn.json",
    "source": "NASA DSN Now"
   },
   "gallery": {
    "ok": true,
-   "at": "2026-12-25T13:58:34.020Z",
+   "at": "2026-12-25T23:00:54.489Z",
    "n": 81,
    "file": "data/gallery.json",
    "source": "NASA Image and Video Library"
   }
  },
- "run": "2026-12-25T13:58:34.020Z"
+ "run": "2026-12-25T23:00:54.489Z"
 }
