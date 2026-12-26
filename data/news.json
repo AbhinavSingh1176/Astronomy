@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26T13:18:19.482Z",
+ "fetched": "2026-12-26T21:57:30.661Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,28 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "cbc314ecdb56",
+   "t": "The Rise of Sociology: Lessons for Lunar Living and Hibernation Research",
+   "url": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
+   "site": "Universe Today",
+   "date": "2026-12-26T18:09:37.000Z",
+   "sum": "Astrosociology is an emerging field that examines the human side of space exploration, extending beyond technical and biomedical considerations to encompass the psychological, social, and overall well-being of astronauts.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "6e43a8875207",
+   "t": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-26T16:07:23.000Z",
+   "sum": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
   {
    "id": "a8435c18c019",
    "t": "How to Start with Your New Telescope",
@@ -858,18 +880,6 @@
    ]
   },
   {
-   "id": "49192e3bcbb2",
-   "t": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-   "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "site": "NASA",
-   "date": "2026-12-18T20:21:49.000Z",
-   "sum": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "e48df8282b62",
    "t": "Galaxy Groups Seem to Hasten the End of Star Formation",
    "url": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation",
@@ -888,18 +898,6 @@
    "sum": "The stark difference between the near and far sides of the Moon could be due to a bad case of Earthburn. The post Earthshine May Have Given the Moon Its Mottled Face appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "df3da431c954",
-   "t": "Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers",
-   "url": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
-   "site": "Universe Today",
-   "date": "2026-12-18T14:38:07.000Z",
-   "sum": "Communicating to a probe in deep space usually requires a massive radio dish like those that make up NASA’s Deep Space Network (DSN). While those have proven reliable workhorses for decades, they have one major disadvantage – they’re slow. Optical communications (i.e. lasers) offer much faster link speeds, but have their own disadvantage - they’re very weak when traveling multiple AU from their spacecraft back to…",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "e724e6ec5c6f",
