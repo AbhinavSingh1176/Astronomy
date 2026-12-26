@@ -2,6 +2,96 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-40685",
+   "arxiv": "2612.40685",
+   "t": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
+   "by": "Francesco Amadori, Paolo Giacobbe, Matteo Brogi and 13 others",
+   "date": "2026-12-24",
+   "added": "2026-12-26",
+   "cat": "astro-ph.EP",
+   "status": "29 pages, 14 figures, 5 tables. Published in the Open Journal of Astrophysics",
+   "url": "https://arxiv.org/abs/2612.40685",
+   "one": "GUIBRUSHR is designed with a modular architecture intended to facilitate extension to current and upcoming instruments such as ANDES@ELT and ARIEL.",
+   "q": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds.",
+   "how": "Here we present and validate GUIBRUSHR (Graphic User Interface for Bayesian Retrieval Using Spectroscopy at High Resolution), a module-based tool aimed at unifying data analysis and atmospheric retrievals, including HR-specific steps such as telluric line removal and cross-correlation function analysis.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "spectrum"
+   ],
+   "links": [
+    "canon:mayor-queloz-1995"
+   ]
+  },
+  {
+   "id": "2612-40514",
+   "arxiv": "2612.40514",
+   "t": "Nonzero phase shift of evanescent acoustic waves in the lower solar atmosphere",
+   "by": "Hirdesh Kumar, S. P. Rajaguru and Brajesh Kumar",
+   "date": "2026-12-24",
+   "added": "2026-12-26",
+   "cat": "astro-ph.SR",
+   "status": "8 pages, 7 Figures, Published in Astronomy & Astrophysics, Abstract is shortened. Published in Astronomy & Astrophysics, 714, A357 (2026)",
+   "url": "https://arxiv.org/abs/2612.40514",
+   "one": "We detect nonzero phase shifts for acoustic waves in the photospheric evanescent frequency range, corresponding to phase travel times of approximately 1 s.",
+   "q": "The phase behavior of acoustic waves in the lower solar atmosphere provides important information about wave propagation. Previous studies have reported nonzero phase shifts in the evanescent frequency range and possible sign reversals near 3.0 mHz, but their observational robustness and physical interpretation remain uncertain.",
+   "how": "Multi-height line-of-sight velocities are inferred using the bisector method applied to photospheric Fe I 6173 A and chromospheric Halpha 6563 A observations from the Swedish Solar Telescope (SST).",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Unlike previous studies, we find no sign reversal in the phase shift or travel time near 3 mHz in the Fe I observations."
+    ],
+    [
+     "From the abstract (2)",
+     "The phase shifts between velocities inferred from the Fe I and Halpha lines decrease in the 6-8 mHz range."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "h-alpha"
+   ],
+   "links": []
+  },
+  {
+   "id": "2612-40166",
+   "arxiv": "2612.40166",
+   "t": "Exploring the transverse scale of scattering screens through scintillation of pulsars in globular clusters",
+   "by": "Qiuyi He, Xun Shi, Yuanshang Huang and 4 others",
+   "date": "2026-12-24",
+   "added": "2026-12-26",
+   "cat": "astro-ph.GA",
+   "status": "19 pages, 5 figures, 5 tables. Accepted for publication in ApJS on December 21, 2026",
+   "url": "https://arxiv.org/abs/2612.40166",
+   "one": "By utilizing small-angular-separation pulsar systems to constrain scattering screens, we establish dense pulsar arrays as powerful multi-sightline probes for resolving the transverse spatial structure of the ISM.",
+   "q": "Secondary spectrum analysis of pulsar scintillation is a powerful tool for probing the line-of-sight (LoS) positions and effective velocities of scattering screens in the interstellar medium (ISM). Single LoS observations cannot adequately measure the transverse physical scales of scintillation screens, a constraint essential for revealing the physical nature of the screens.",
+   "how": "Exploiting the dense LoS distribution of globular cluster pulsars, we present a systematic scintillation study of M5, M13, and M15 using observational data from the Five-hundred-meter Aperture Spherical radio Telescope (FAST).",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The highly consistent scintillation arc curvatures among four M5 pulsars indicate a common foreground scattering screen with a transverse angular extent of $> 49''$, while their prominent bandwidth variations reveal a severe transverse gradient in electron density fluctuations on sub-parsec scales."
+    ],
+    [
+     "From the abstract (2)",
+     "For M13, two-dimensional autocovariance analysis reveals dual scintillation modes, allowing us to constrain the transverse angular scale of the medium responsible for large-bandwidth scintillation to ≳ 12'' (potentially $> 30''$) and that for the small-bandwidth mode to ≳ 93''."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "globular-cluster",
+    "pulsar",
+    "spectrum"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
    "id": "2612-40348",
    "arxiv": "2612.40348",
    "t": "Evidence for a Prograde-spinning Neutron Star in HMXB 4U1538-522 Revealed by Fluorescent Iron Line Timing",

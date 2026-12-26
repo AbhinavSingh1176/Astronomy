@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T13:57:26.789Z",
+ "fetched": "2026-12-26T06:03:29.835Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -870,18 +870,6 @@
    ]
   },
   {
-   "id": "51ed0d5ecf9a",
-   "t": "NASA Takes Quantum Communications to Skies",
-   "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-   "site": "NASA",
-   "date": "2026-12-18T19:22:10.000Z",
-   "sum": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "e48df8282b62",
    "t": "Galaxy Groups Seem to Hasten the End of Star Formation",
    "url": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation",
@@ -1022,6 +1010,16 @@
     "ESA",
     "JAXA"
    ]
+  },
+  {
+   "id": "10738703c49c",
+   "t": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+   "url": "https://www.eso.org/public/news/eso2615/",
+   "site": "ESO",
+   "date": "2026-12-10T08:00:00.000Z",
+   "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
+   "desk": "astronomy",
+   "who": []
   }
  ]
 }
