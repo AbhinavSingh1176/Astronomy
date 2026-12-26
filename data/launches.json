@@ -1,31 +1,7 @@
 {
- "fetched": "2026-12-25T23:00:17.487Z",
+ "fetched": "2026-12-26T13:18:32.785Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-   "name": "Long March 4B | Undisclosed payload",
-   "net": "2026-12-26T11:40:00.000Z",
-   "win": [
-    "2026-12-26T11:32:00.000Z",
-    "2026-12-26T11:54:00.000Z"
-   ],
-   "prec": "Hour",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "ptype": "Government",
-   "country": "CN",
-   "rocket": "Long March 4B",
-   "mission": "Undisclosed payload",
-   "mtype": "Unknown",
-   "orbit": "Unknown",
-   "desc": "Details TBD.",
-   "pad": "Launch Area 94 (SLS-2 / 603)",
-   "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -143,30 +119,6 @@
    "desc": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space…",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "name": "Soyuz 2.1b Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-31T00:00:00.000Z",
-   "win": [
-    "2026-12-31T00:00:00.000Z",
-    "2026-12-31T00:00:00.000Z"
-   ],
-   "prec": "Month",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "Russian Space Forces",
-   "ptype": "Government",
-   "country": "RU",
-   "rocket": "Soyuz 2.1b Fregat",
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
-   "mtype": "Government/Top Secret",
-   "orbit": "Elliptical Orbit",
-   "desc": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-   "pad": "Unknown Pad",
-   "loc": "Plesetsk Cosmodrome, Russian Federation",
    "fail": null,
    "url": null
   },
@@ -483,30 +435,6 @@
    "url": null
   },
   {
-   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "name": "Falcon Heavy | Griffin Mission One",
-   "net": "2027-01-31T00:00:00.000Z",
-   "win": [
-    "2027-01-31T00:00:00.000Z",
-    "2027-01-31T00:00:00.000Z"
-   ],
-   "prec": "Month",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon Heavy",
-   "mission": "Griffin Mission One",
-   "mtype": "Lunar Exploration",
-   "orbit": "Lunar Orbit",
-   "desc": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-   "pad": "Launch Complex 39A",
-   "loc": "Kennedy Space Center, FL, USA",
-   "fail": null,
-   "url": null
-  },
-  {
    "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
    "name": "SSLV | AayulSAT-1A & others",
    "net": "2027-01-31T00:00:00.000Z",
@@ -747,6 +675,30 @@
    "url": null
   },
   {
+   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "name": "Falcon Heavy | Griffin Mission One",
+   "net": "2027-02-28T00:00:00.000Z",
+   "win": [
+    "2027-02-28T00:00:00.000Z",
+    "2027-02-28T00:00:00.000Z"
+   ],
+   "prec": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon Heavy",
+   "mission": "Griffin Mission One",
+   "mtype": "Lunar Exploration",
+   "orbit": "Lunar Orbit",
+   "desc": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
+   "pad": "Launch Complex 39A",
+   "loc": "Kennedy Space Center, FL, USA",
+   "fail": null,
+   "url": null
+  },
+  {
    "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
    "name": "New Glenn | Raven-1",
    "net": "2027-02-28T00:00:00.000Z",
@@ -961,9 +913,105 @@
    "loc": "Cape Canaveral SFS, FL, USA",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "11b218b1-5e40-4b9d-854e-50320299239d",
+   "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
+   "net": "2027-03-31T00:00:00.000Z",
+   "win": [
+    "2027-03-31T00:00:00.000Z",
+    "2027-03-31T00:00:00.000Z"
+   ],
+   "prec": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "BlueBird 14-16 (Block 2 #9-11)",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2…",
+   "pad": "Space Launch Complex 40",
+   "loc": "Cape Canaveral SFS, FL, USA",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "e61d353c-db55-4a57-8184-0fab187231e6",
+   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+   "net": "2027-03-31T00:00:00.000Z",
+   "win": [
+    "2027-03-31T00:00:00.000Z",
+    "2027-03-31T00:00:00.000Z"
+   ],
+   "prec": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "Globalstar 2-R Mission 2 (x 9)",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "The Globalstar global mobile communications network offers global, digital real time voice, data and fax services via its Low Earth Orbit satellite constellation. The constellation operates in a 1410 km orbit inclined at 52 degrees. In early 2022, Globalstar contracted with MDA for the construction of 17 new 2nd generation refresh satellites to replenish the existing constellation. Rocket Lab is sub-contracted to…",
+   "pad": "Space Launch Complex 40",
+   "loc": "Cape Canaveral SFS, FL, USA",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
+  {
+   "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+   "name": "Long March 4B | Yaogan 56-04 to 09",
+   "net": "2026-12-26T11:40:00.000Z",
+   "win": [
+    "2026-12-26T11:32:00.000Z",
+    "2026-12-26T11:54:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Success",
+   "statusName": "Launch Successful",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "ptype": "Government",
+   "country": "CN",
+   "rocket": "Long March 4B",
+   "mission": "Yaogan 56-04 to 09",
+   "mtype": "Government/Top Secret",
+   "orbit": "Low Earth Orbit",
+   "desc": "6 Chinese military “remote sensing” satellite of unknown purposes.",
+   "pad": "Launch Area 94 (SLS-2 / 603)",
+   "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "name": "Soyuz 2.1b Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-26T05:30:00.000Z",
+   "win": [
+    "2026-12-25T21:00:00.000Z",
+    "2026-12-26T09:00:00.000Z"
+   ],
+   "prec": "Hour",
+   "status": "Success",
+   "statusName": "Launch Successful",
+   "provider": "Russian Space Forces",
+   "ptype": "Government",
+   "country": "RU",
+   "rocket": "Soyuz 2.1b Fregat",
+   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "mtype": "Government/Top Secret",
+   "orbit": "Elliptical Orbit",
+   "desc": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "pad": "43/4 (43R)",
+   "loc": "Plesetsk Cosmodrome, Russian Federation",
+   "fail": null,
+   "url": null
+  },
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
    "name": "Long March 2C | Yaogan 51-01 to 03",
@@ -1393,54 +1441,6 @@
    "desc": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-05T21:00:00.000Z",
-   "win": [
-    "2026-12-05T19:48:00.000Z",
-    "2026-12-05T23:48:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "NROL-132",
-   "mtype": "Government/Top Secret",
-   "orbit": "Low Earth Orbit",
-   "desc": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-   "pad": "Space Launch Complex 4E",
-   "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-   "name": "Falcon 9 Block 5 | CHORUS",
-   "net": "2026-12-04T12:55:00.000Z",
-   "win": [
-    "2026-12-04T12:55:00.000Z",
-    "2026-12-04T13:24:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "CHORUS",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation…",
-   "pad": "Space Launch Complex 40",
-   "loc": "Cape Canaveral SFS, FL, USA",
    "fail": null,
    "url": null
   }

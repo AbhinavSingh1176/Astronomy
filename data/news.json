@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-26T06:03:29.835Z",
+ "fetched": "2026-12-26T13:18:19.482Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
   "ESA": 15,
   "ESO": 10,
-  "NASA": 10,
+  "NASA": "failed",
   "NOIRLab": 10,
   "Universe Today": 20,
   "Sky & Telescope": 10
