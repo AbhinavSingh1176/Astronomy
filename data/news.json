@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T05:54:25.945Z",
+ "fetched": "2026-12-27T13:29:07.198Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,18 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "f8a1b1ad0336",
+   "t": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
+   "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
+   "site": "Universe Today",
+   "date": "2026-12-27T13:11:16.000Z",
+   "sum": "We’ve been reporting on the various efforts to plan and execute a sample return mission from Venus for a number of years now. Supporters of that concept received some great news recently, as the “Venus Atmosphere and Cloud Particle Sample Return for Astrobiology” concept that underpins one of those projects received a NASA Innovative Advanced Concepts (NIAC) Phase II award earlier this month.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "ba3fadc67b73",
    "t": "Anatomy of a Mission Concept I: Venus Phantom",
@@ -529,6 +541,16 @@
    ]
   },
   {
+   "id": "bde29d3c9850",
+   "t": "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand",
+   "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/",
+   "site": "European Spaceflight",
+   "date": "2026-12-22T06:00:46.000Z",
+   "sum": "ArianeGroup is expanding its production capacity for ammonium perchlorate, a key component of solid rocket propellant, by 60% at its facility in Toulouse. A spokesperson for the company said that an anticipated increase in the launch cadence of Europe’s Ariane 6 and Vega C rockets was one of the main drivers behind the expansion. In […] The post ArianeGroup Expands Toulouse Facility to Meet Growing European Launch…",
+   "desk": "launch",
+   "who": []
+  },
+  {
    "id": "25668e029c2c",
    "t": "International Space Station down to one coolant loop after failure",
    "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
@@ -814,16 +836,6 @@
    ]
   },
   {
-   "id": "a7263804d96a",
-   "t": "Future Moon Bases Could Look Like Ancient Pyramids",
-   "url": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids",
-   "site": "Universe Today",
-   "date": "2026-12-19T12:33:01.000Z",
-   "sum": "Popular media depictions of future lunar habitats show pristine metallic walls—sometimes they’re even painted white, which is a great visual contrast with the blackness of space behind them. Unfortunately, despite the awesome aesthetics, these lunar habitats suffer from one major flaw—you’d have to ship them from Earth, and that’s really really expensive. Space exploration experts know this, and have long focused on…",
-   "desk": "other",
-   "who": []
-  },
-  {
    "id": "041997da8579",
    "t": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
    "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
@@ -866,30 +878,6 @@
    "sum": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
    "desk": "other",
    "who": []
-  },
-  {
-   "id": "ad3cfad87fc2",
-   "t": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-   "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-   "site": "NASA",
-   "date": "2026-12-18T23:22:21.000Z",
-   "sum": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "9a01ab93c87e",
-   "t": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
-   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-18T22:46:37.000Z",
-   "sum": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled during a window that opens at 3:53 a.m. EST (0853 UTC).",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
   },
   {
    "id": "2b8368e8442c",
@@ -1018,6 +1006,16 @@
    "site": "ESO",
    "date": "2026-12-10T08:00:00.000Z",
    "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "e7cbc4cc7459",
+   "t": "First images from Roman space telescope unveiled",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+   "site": "ESA",
+   "date": "2026-12-08T08:00:00.000Z",
+   "sum": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
    "desk": "astronomy",
    "who": []
   }

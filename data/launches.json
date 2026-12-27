@@ -1,31 +1,7 @@
 {
- "fetched": "2026-12-27T05:54:24.294Z",
+ "fetched": "2026-12-27T13:29:06.507Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-27T12:15:00.000Z",
-   "win": [
-    "2026-12-27T12:15:00.000Z",
-    "2026-12-27T15:00:00.000Z"
-   ],
-   "prec": "Hour",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "Rocket Lab",
-   "ptype": "Commercial",
-   "country": "NZ",
-   "rocket": "Electron",
-   "mission": "BlackSky Gen-3 7",
-   "mtype": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "desc": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "pad": "Unknown Pad",
-   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "name": "Vega-C | IRIDE 1",
@@ -961,9 +937,57 @@
    "loc": "Cape Canaveral SFS, FL, USA",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "90232cff-15ff-4755-8a56-4ed544767665",
+   "name": "PSLV XL | EOS-10 (Oceansat-3A)",
+   "net": "2027-03-31T00:00:00.000Z",
+   "win": [
+    "2027-03-31T00:00:00.000Z",
+    "2027-03-31T00:00:00.000Z"
+   ],
+   "prec": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "Indian Space Research Organization",
+   "ptype": "Government",
+   "country": "IN",
+   "rocket": "PSLV XL",
+   "mission": "EOS-10 (Oceansat-3A)",
+   "mtype": "Earth Science",
+   "orbit": "Sun-Synchronous Orbit",
+   "desc": "Oceansat-3A is a part of ISRO's Oceansat program. Its main purpose is ocean observation, which includes gathering ocean color data, sea surface temperature measurements and wind vector data.",
+   "pad": "Satish Dhawan Space Centre First Launch Pad",
+   "loc": "Satish Dhawan Space Centre, India",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
+  {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-27T12:45:00.000Z",
+   "win": [
+    "2026-12-27T12:15:00.000Z",
+    "2026-12-27T15:00:00.000Z"
+   ],
+   "prec": "Hour",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "Rocket Lab",
+   "ptype": "Commercial",
+   "country": "NZ",
+   "rocket": "Electron",
+   "mission": "BlackSky Gen-3 7",
+   "mtype": "Earth Science",
+   "orbit": "Low Earth Orbit",
+   "desc": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "pad": "Unknown Pad",
+   "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "fail": null,
+   "url": null
+  },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
    "name": "Smart Dragon 3 | Geely Constellation Group 07",
@@ -1417,30 +1441,6 @@
    "desc": "Note: Payload identities and Kosmos designation uncertain. 4 classified satellites for the Russian military, presumably for optical reconnaissance purposes.",
    "pad": "35/1",
    "loc": "Plesetsk Cosmodrome, Russian Federation",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-   "name": "Long March 4B | Gaofen 7-02",
-   "net": "2026-12-11T03:11:00.000Z",
-   "win": [
-    "2026-12-11T03:03:00.000Z",
-    "2026-12-11T03:31:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "ptype": "Government",
-   "country": "CN",
-   "rocket": "Long March 4B",
-   "mission": "Gaofen 7-02",
-   "mtype": "Earth Science",
-   "orbit": "Sun-Synchronous Orbit",
-   "desc": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
-   "pad": "Launch Complex 9",
-   "loc": "Taiyuan Satellite Launch Center, People's Republic of China",
    "fail": null,
    "url": null
   }
