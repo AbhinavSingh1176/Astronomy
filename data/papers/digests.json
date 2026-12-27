@@ -148,6 +148,82 @@
    ]
   },
   {
+   "id": "2612-38160",
+   "arxiv": "2612.38160",
+   "t": "3D MHD Simulations of Rotating and Magnetized Core-Collapse Supernovae with the GPU-Accelerated GAMER Code",
+   "by": "He-Feng Hsieh, Inhyeok Song, Hsi-Yu Schive and Kuo-Chuan Pan",
+   "date": "2026-12-23",
+   "added": "2026-12-27",
+   "cat": "astro-ph.HE",
+   "status": "26 pages, 21 figures, 1 table. Published in The Astrophysical Journal",
+   "url": "https://arxiv.org/abs/2612.38160",
+   "one": "The source code used in this work is publicly available at https://github.com/gamer-project/gamer.",
+   "q": "We systematically investigate the effects of rotation (Ω₀ = 0, 0.5, and 1.0 rad s⁻¹), magnetic field strength (B₀ = 0 to 3 ×10¹¹ G), and resolution on the postbounce evolution. Our highest-resolution models achieve a resolution of ~250 m in the proto-neutron star (PNS) and gain region within 150 km.",
+   "how": "We present 17 three-dimensional magnetohydrodynamic core-collapse supernova (CCSN) simulations of a 40M☉ progenitor using the GPU-accelerated GAMER code.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Magnetized models exhibit substantial magnetic-field amplification, reaching ≳ 10¹⁶ G near the PNS, largely independent of the initial conditions."
+    ],
+    [
+     "From the abstract (2)",
+     "A persistent local maximum in the radial magnetic-field profile develops at ~10-40 km, fed by inward advection of amplified flux from the gain region, and migrates inward as the PNS contracts."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "neutron-star",
+    "supernova"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-37842",
+   "arxiv": "2612.37842",
+   "t": "Phase Transition Dynamics in The Gaseous Halo I: Conditions for Sustaining a Hot Multi-Phase Medium",
+   "by": "Izumi Seno, Shu-ichiro Inutsuka and Jiro Shimoda",
+   "date": "2026-12-22",
+   "added": "2026-12-27",
+   "cat": "astro-ph.GA",
+   "status": "Accepted to the publication of Monthly Notices of the Royal Astronomical Society, 14 pages, 9 figures",
+   "url": "https://arxiv.org/abs/2612.37842",
+   "one": "Our criterion dictates whether condensed clouds can survive their infall to fuel disk star formation or evaporate to quench gas accretion.",
+   "q": "The formation of the multi-phase structure of the circumgalactic medium is crucial for regulating the net mass accretion rate onto the Galactic disk, which subsequently fuels star formation. We propose a new survival criterion for a multi-phase halo structure.",
+   "how": "In this study, we investigate the phase transition dynamics of the gaseous halo by focusing on the non-linear dynamics of thermal instability and determine the conditions for multi-phase structure using two-dimensional hydrodynamic simulations.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "accretion-disc"
+   ],
+   "links": []
+  },
+  {
+   "id": "2612-37688",
+   "arxiv": "2612.37688",
+   "t": "A Multi-Layer Model for Alfvén Wave Transmission in the Solar Atmosphere",
+   "by": "Kyoung-Sun Lee, Jongchul Chae and Soosang Kang",
+   "date": "2026-12-22",
+   "added": "2026-12-27",
+   "cat": "astro-ph.SR",
+   "status": "22 pages, 6 figures, Accepted for publication in Solar Physics",
+   "url": "https://arxiv.org/abs/2612.37688",
+   "one": "Applying the model to FAL-C (quiet Sun) and FAL-P (plage) atmospheric profiles, we find that the transmission is governed mainly by the cutoff-related structure and the effective dimensionless Alfvénic thickness of the atmosphere.",
+   "q": "By making use of the Alfvén wave solution in a medium with constant gradient Aflvén speed, we implement a multi-layer model to describe Alfvén wave propagation through a stratified solar atmosphere in which both density and magnetic field strength vary arbitrarily with height. An arbitrary Alfvén speed profile is approximated piecewise by constant gradient layers, with the wave variables matched across interfaces, allowing frequency-dependent transmission to be computed for realistic atmospheric structures.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [],
+   "links": []
+  },
+  {
    "id": "2612-37734",
    "arxiv": "2612.37734",
    "t": "An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An M_UV=-22.5 Galaxy Candidate at z ≈ 10",

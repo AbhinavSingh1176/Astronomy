@@ -1,16 +1,38 @@
 {
- "fetched": "2026-12-26T21:57:30.661Z",
+ "fetched": "2026-12-27T05:54:25.945Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
   "ESA": 15,
   "ESO": 10,
-  "NASA": "failed",
+  "NASA": 10,
   "NOIRLab": 10,
   "Universe Today": 20,
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "ba3fadc67b73",
+   "t": "Anatomy of a Mission Concept I: Venus Phantom",
+   "url": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
+   "site": "Universe Today",
+   "date": "2026-12-27T04:52:00.000Z",
+   "sum": "Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of our place in the cosmos. In this series, we aim to highlight recent mission concepts that might be several years, or even decades, from becoming a reality. Through this series, you have the opportunity to learn how the motivation and process behind mission concepts that…",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "8d059d82161e",
+   "t": "A Crucial Building Block for Life Just Turned Up in Titan’s Clouds",
+   "url": "https://www.universetoday.com/articles/a-crucial-building-block-for-life-just-turned-up-in-titans-clouds",
+   "site": "Universe Today",
+   "date": "2026-12-26T22:58:36.000Z",
+   "sum": "There are occasional times when reporting on astrobiology when we get to write about chemical names that are exceptionally hard to pronounce. Today is one of those days, as a team of researchers led by Alexander Thelen of Caltech and NASA’s Goddard Space Flight Center published a recent article in The Astrophysical Journal Letters that details how they found methanimine (CH2NH) high in Titan’s atmosphere.",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "cbc314ecdb56",
    "t": "The Rise of Sociology: Lessons for Lunar Living and Hibernation Research",
@@ -846,16 +868,6 @@
    "who": []
   },
   {
-   "id": "42e01cc8acc6",
-   "t": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
-   "url": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
-   "site": "Universe Today",
-   "date": "2026-12-19T01:21:05.000Z",
-   "sum": "One day, far in the future, the Andromeda Galaxy is going to collide with our home, the Milky Way. It's one of the four horsemen of existential dread for many astronomy lovers, alongside the Sun’s predicted swallowing of the Earth, the eventual Heat Death of the Universe, and the chance of vacuum decay. But unlike those other eventualities, galactic collisions with the Milky Way have happened before, and a new study…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "ad3cfad87fc2",
    "t": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
    "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
@@ -878,16 +890,6 @@
    "who": [
     "SpaceX"
    ]
-  },
-  {
-   "id": "e48df8282b62",
-   "t": "Galaxy Groups Seem to Hasten the End of Star Formation",
-   "url": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation",
-   "site": "Universe Today",
-   "date": "2026-12-18T17:28:26.000Z",
-   "sum": "Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups. This suggests that early interactions between galaxies caused the quenching. Interactions could've triggered an early burst of star formation that used up a quenched galaxy's gas. New research shows a strong correlation between quenched galaxies having close neighbouring galaxies, but the cause isn't proven yet.",
-   "desk": "astronomy",
-   "who": []
   },
   {
    "id": "2b8368e8442c",

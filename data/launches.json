@@ -1,55 +1,7 @@
 {
- "fetched": "2026-12-26T21:57:26.873Z",
+ "fetched": "2026-12-27T05:54:24.294Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T22:28:02.000Z",
-   "win": [
-    "2026-12-26T19:18:00.000Z",
-    "2026-12-26T23:18:00.000Z"
-   ],
-   "prec": "Second",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "Starlink Group 15-21",
-   "mtype": "Communications",
-   "orbit": "Low Earth Orbit",
-   "desc": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "pad": "Space Launch Complex 4E",
-   "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-   "net": "2026-12-27T00:50:00.000Z",
-   "win": [
-    "2026-12-27T00:41:00.000Z",
-    "2026-12-27T01:02:00.000Z"
-   ],
-   "prec": "Hour",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "China Rocket Co. Ltd.",
-   "ptype": "Commercial",
-   "country": "CN",
-   "rocket": "Smart Dragon 3",
-   "mission": "Geely Constellation Group 07?",
-   "mtype": "Communications",
-   "orbit": "Low Earth Orbit",
-   "desc": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
-   "pad": "Haiyang offshore launch location",
-   "loc": "Haiyang Oriental Spaceport",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
    "name": "Electron | BlackSky Gen-3 7",
@@ -961,9 +913,105 @@
    "loc": "Cape Canaveral SFS, FL, USA",
    "fail": null,
    "url": null
+  },
+  {
+   "id": "98ec4234-8c4e-4365-b6c5-6b89da53f8dd",
+   "name": "New Glenn | Blue Moon Pathfinder",
+   "net": "2027-03-31T00:00:00.000Z",
+   "win": [
+    "2027-03-31T00:00:00.000Z",
+    "2027-03-31T00:00:00.000Z"
+   ],
+   "prec": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "Blue Origin",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "New Glenn",
+   "mission": "Blue Moon Pathfinder",
+   "mtype": "Robotic Exploration",
+   "orbit": "Low Earth Orbit",
+   "desc": "First flight of Blue Origin's Blue Moon MK1 lunar lander, MK1-SN001 \"Endurance\".",
+   "pad": "Launch Complex 36A",
+   "loc": "Cape Canaveral SFS, FL, USA",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "260a062e-ddff-410f-a17a-cc3241a5df47",
+   "name": "Nova | AstroForge Autonomy-1 (Demo Flight)",
+   "net": "2027-03-31T00:00:00.000Z",
+   "win": [
+    "2027-03-31T00:00:00.000Z",
+    "2027-03-31T00:00:00.000Z"
+   ],
+   "prec": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "provider": "Stoke Space",
+   "ptype": "Private",
+   "country": "US",
+   "rocket": "Nova",
+   "mission": "AstroForge Autonomy-1 (Demo Flight)",
+   "mtype": "Test Flight",
+   "orbit": "Low Earth Orbit",
+   "desc": "First launch of Stoke Space’s Nova launch vehicle. Asteroid mining technologies company AstroForge's Autonomy-1 will fly on this launch. Autonomy-1 will be the first full-scale flight demonstration of AstroForge's own spacecraft artificial intelligence model, Solo. The spacecraft will be tested for functionality in orbit without being commanded from the ground, and will transmit telemetry and science data back to…",
+   "pad": "Space Launch Complex 14",
+   "loc": "Cape Canaveral SFS, FL, USA",
+   "fail": null,
+   "url": null
   }
  ],
  "recent": [
+  {
+   "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+   "name": "Smart Dragon 3 | Geely Constellation Group 07",
+   "net": "2026-12-27T00:51:00.000Z",
+   "win": [
+    "2026-12-27T00:41:00.000Z",
+    "2026-12-27T01:02:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Success",
+   "statusName": "Launch Successful",
+   "provider": "China Rocket Co. Ltd.",
+   "ptype": "Commercial",
+   "country": "CN",
+   "rocket": "Smart Dragon 3",
+   "mission": "Geely Constellation Group 07",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+   "pad": "Haiyang offshore launch location",
+   "loc": "Haiyang Oriental Spaceport",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "net": "2026-12-26T22:28:02.000Z",
+   "win": [
+    "2026-12-26T19:18:00.000Z",
+    "2026-12-26T23:18:00.000Z"
+   ],
+   "prec": "Second",
+   "status": "Success",
+   "statusName": "Launch Successful",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "Starlink Group 15-21",
+   "mtype": "Communications",
+   "orbit": "Low Earth Orbit",
+   "desc": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "pad": "Space Launch Complex 4E",
+   "loc": "Vandenberg SFB, CA, USA",
+   "fail": null,
+   "url": null
+  },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "name": "Long March 4B | Yaogan 56-04 to 09",
@@ -1393,54 +1441,6 @@
    "desc": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
    "pad": "Launch Complex 9",
    "loc": "Taiyuan Satellite Launch Center, People's Republic of China",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-   "name": "Long March 4B | Yaogan 56-22 to 27",
-   "net": "2026-12-09T23:27:00.000Z",
-   "win": [
-    "2026-12-09T23:19:00.000Z",
-    "2026-12-09T23:41:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "ptype": "Government",
-   "country": "CN",
-   "rocket": "Long March 4B",
-   "mission": "Yaogan 56-22 to 27",
-   "mtype": "Government/Top Secret",
-   "orbit": "Low Earth Orbit",
-   "desc": "6 Chinese military “remote sensing” satellite of unknown purposes.",
-   "pad": "Launch Area 94 (SLS-2 / 603)",
-   "loc": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-   "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-07T15:50:00.000Z",
-   "win": [
-    "2026-12-07T15:50:00.000Z",
-    "2026-12-07T15:50:00.000Z"
-   ],
-   "prec": "Minute",
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "OneWeb 21",
-   "mtype": "Communications",
-   "orbit": "Polar Orbit",
-   "desc": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-   "pad": "Space Launch Complex 4E",
-   "loc": "Vandenberg SFB, CA, USA",
    "fail": null,
    "url": null
   }
