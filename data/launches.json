@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T13:29:06.507Z",
+ "fetched": "2026-12-27T22:23:37.244Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -966,24 +966,24 @@
  "recent": [
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-27T12:45:00.000Z",
+   "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
+   "net": "2026-12-27T13:56:00.000Z",
    "win": [
     "2026-12-27T12:15:00.000Z",
     "2026-12-27T15:00:00.000Z"
    ],
-   "prec": "Hour",
-   "status": "Go",
-   "statusName": "Go for Launch",
+   "prec": "Minute",
+   "status": "Success",
+   "statusName": "Launch Successful",
    "provider": "Rocket Lab",
    "ptype": "Commercial",
    "country": "NZ",
    "rocket": "Electron",
-   "mission": "BlackSky Gen-3 7",
+   "mission": "The Fast And The Curious (BlackSky Gen-3 7)",
    "mtype": "Earth Science",
    "orbit": "Low Earth Orbit",
-   "desc": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "pad": "Unknown Pad",
+   "desc": "Note: Payload and customer identities were not publicly announced. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "pad": "Rocket Lab Launch Complex 1A",
    "loc": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "fail": null,
    "url": null

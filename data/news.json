@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T13:29:07.198Z",
+ "fetched": "2026-12-27T22:23:37.897Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,38 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "63356a9aab5a",
+   "t": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+   "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-27T21:16:14.000Z",
+   "sum": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "57947eb5a35b",
+   "t": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+   "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-27T20:55:45.000Z",
+   "sum": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "34904e3f0749",
+   "t": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-27T16:17:55.000Z",
+   "sum": "Here is SpacePolicy Online.com’s list of space policy events for the week plus a day of December 27, 2026-January 3, 2027 and any insight we can offer about them. The […]",
+   "desk": "policy",
+   "who": []
+  },
   {
    "id": "f8a1b1ad0336",
    "t": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
@@ -858,28 +890,6 @@
    "who": []
   },
   {
-   "id": "d44634337fd0",
-   "t": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
-   "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-19T04:14:01.000Z",
-   "sum": "This evening the Senate passed the NASA Authorization Act of 2026, sending it to the President for approval. The bill endorses NASA’s plan to return astronauts to the Moon before […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "5e09d106f59b",
-   "t": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-   "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-   "site": "NASA",
-   "date": "2026-12-19T03:21:02.000Z",
-   "sum": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
-   "desk": "other",
-   "who": []
-  },
-  {
    "id": "2b8368e8442c",
    "t": "Earthshine May Have Given the Moon Its Mottled Face",
    "url": "https://skyandtelescope.org/astronomy-news/earthshine-may-have-given-the-moon-its-mottled-face/",
@@ -1006,16 +1016,6 @@
    "site": "ESO",
    "date": "2026-12-10T08:00:00.000Z",
    "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "e7cbc4cc7459",
-   "t": "First images from Roman space telescope unveiled",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
-   "site": "ESA",
-   "date": "2026-12-08T08:00:00.000Z",
-   "sum": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
    "desk": "astronomy",
    "who": []
   }
