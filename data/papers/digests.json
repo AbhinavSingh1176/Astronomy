@@ -2,6 +2,39 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-41350",
+   "arxiv": "2612.41350",
+   "t": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",
+   "by": "S. Shahaf, K. El-Badry, H. -W. Rix and 10 others",
+   "date": "2026-12-24",
+   "added": "2026-12-28",
+   "cat": "astro-ph.SR",
+   "status": "15 pages, 9 figures, 5 tables. To be submitted to A&A. Comments welcome",
+   "url": "https://arxiv.org/abs/2612.41350",
+   "one": "We show that Gaia epoch images can recover the relative motion of close companions even when blending compromises their catalog astrometry.",
+   "q": "Gaia astrometry has revealed dormant black holes in binaries with a luminous star. A distant tertiary can constrain the mass loss and natal kick associated with black-hole formation.",
+   "how": "We combine these measurements with the orbit of the primary and a resolved Euclid VIS image to determine the relative motion of the tertiary.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "We test whether a faint star 358 mas from a dormant black-hole binary found in Gaia DR4 is bound to it, and measure its properties."
+    ],
+    [
+     "From the abstract (2)",
+     "The star is about 3.6 mag fainter than the luminous primary in the Gaia catalog."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole"
+   ],
+   "links": [
+    "canon:gaia-2016"
+   ]
+  },
+  {
    "id": "2612-40685",
    "arxiv": "2612.40685",
    "t": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
@@ -148,6 +181,40 @@
    ]
   },
   {
+   "id": "2612-39276",
+   "arxiv": "2612.39276",
+   "t": "Finite-temperature superfluid fraction of neutrons in the crystalline inner crust of neutron stars",
+   "by": "Hasan Hüseyin Sömek",
+   "date": "2026-12-23",
+   "added": "2026-12-28",
+   "cat": "astro-ph.HE",
+   "status": "18 pages, 8 figures, 2 tables",
+   "url": "https://arxiv.org/abs/2612.39276",
+   "one": "Integrated over the inner crust, the thermal loss of the superfluid moment of inertia is below 10⁻⁴ at 10⁸ K and up to 16% at 10⁹ K, depending on the critical temperature at the bottom of the crust.",
+   "q": "The unbound neutrons in the inner crust of a neutron star form a superfluid that has to flow through a crystal lattice of nuclear clusters. Bragg scattering by the lattice reduces the superfluid density, which enters the angular momentum budget of pulsar glitches and the thermal evolution of the star.",
+   "how": "Here we extend them to finite temperature for two layers of the inner crust, n_b = 0.030 and 0.055~fm⁻³, using the mean field of the Oyamatsu model and BCS pairing with a uniform gap.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "It was recently realized that the interband response of the paired neutrons raises the superfluid fraction from less than 10% to more than 90% of the unbound neutrons."
+    ],
+    [
+     "From the abstract (2)",
+     "The superfluid fraction of a layer stays within 1% of its zero-temperature value up to about a quarter of the critical temperature and vanishes linearly at T_c."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "neutron-star",
+    "pulsar"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
    "id": "2612-38160",
    "arxiv": "2612.38160",
    "t": "3D MHD Simulations of Rotating and Magnetized Core-Collapse Supernovae with the GPU-Accelerated GAMER Code",
@@ -179,6 +246,32 @@
    ],
    "links": [
     "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-37208",
+   "arxiv": "2612.37208",
+   "t": "Magnetic star-planet interaction in the young exoplanet system DS Tucanae Ab",
+   "by": "Leonardo A. Dos Santos, Andrés Presa, James E. Owen and 12 others",
+   "date": "2026-12-22",
+   "added": "2026-12-28",
+   "cat": "astro-ph.EP",
+   "status": "38 pages, 14 figures, to be published in Nature Astronomy",
+   "url": "https://arxiv.org/abs/2612.37208",
+   "one": "We find that this signal cannot be explained by stellar wind and radiation pressure only, and we suggest that the extended planetary exosphere is being shaped by interactions with the magnetized wind of the host star, extracting a stellar surface…",
+   "q": "Atmospheric escape is thought to be an important ingredient in the evolution of exoplanets, particularly during the early life of close-in sub-Neptunes, the most abundant population of known worlds. However, determining all the physical processes driving atmospheric mass-loss is limited by the lack of observational constraints.",
+   "how": "Here we observe the 45 Myr-old, transiting Neptune-sized exoplanet DS Tucanae Ab with the Hubble Space Telescope and report significant absorption in the stellar Lyman-α line about four hours before mid-transit and again immediately after transit egress, with Doppler velocities between +100 and +400 km s⁻¹ in the stellar rest frame.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "radial-velocity",
+    "transit"
+   ],
+   "links": [
+    "obj:neptune",
+    "canon:mayor-queloz-1995"
    ]
   },
   {

@@ -1,7 +1,19 @@
 {
- "fetched": "2026-12-26T06:03:28.881Z",
+ "fetched": "2026-12-28T06:49:23.194Z",
  "source": "NASA Astronomy Picture of the Day (science.nasa.gov/apod)",
  "days": [
+  {
+   "date": "2026-12-28",
+   "title": "Moon Corona, Halo, and Arcs over Manitoba",
+   "text": "Yes, but could you get to work on time if the Moon looked like this? As the photographer was preparing to drive to work, refraction, reflection, and even diffraction of moonlight from millions of falling ice crystals turned the familiar icon of our Moon into a menagerie of other-worldly halos and arcs. The featured scene was captured with three combined exposures in 2020 on a cold winter morning in Manitoba, Canada. The colorful rings are a corona caused by diffraction by small drops of water or ice near the direction of the Moon. Outside of that, a 22-degree halo was created by moonlight refracting through six-sided cylindrical ice crystals. To the sides are moon dogs, caused by light refracting through thin, flat, six-sided ice platelets as they flittered toward the ground. Visible at the top and bottom of the 22-degree halo are upper and lower tangent arcs, created by moonlight refracting through nearly horizontal hexagon al ice cylinders. A few minutes later, from a field just off the road to work, the halo and arcs had disappeared, the sky had returned to normal -- with the exception of a single faint moon dog. Jigsaw Challenge: Astronomy Puzzle of the Day Tomorrow's picture: more moons",
+   "media": "image",
+   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
+   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
+   "thumb": null,
+   "credit": null,
+   "by": "Brent Mckean",
+   "page": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+  },
   {
    "date": "2026-12-26",
    "title": "Starry Night by Jean-François Millet",
@@ -157,18 +169,6 @@
    "credit": "Zubuyer Kaolin",
    "by": "Zubuyer Kaolin",
    "page": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Apollo 17 VIP Site Anaglyph",
-   "text": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans orbited overhead. The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last to walk (or drive) on the Moon. Tomorrow's picture: dark cloud",
-   "media": "image",
-   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg?w=2014&h=2048&fit=clip",
-   "hd": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg",
-   "thumb": null,
-   "credit": null,
-   "by": "Gene Cernan, Apollo 17, NASA; Anaglyph by Erik van Meijgaarden",
-   "page": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
   }
  ]
 }

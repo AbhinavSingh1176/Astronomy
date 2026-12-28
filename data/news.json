@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T22:23:37.897Z",
+ "fetched": "2026-12-28T06:49:24.030Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,60 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "224fce973c0c",
+   "t": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
+   "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
+   "site": "European Spaceflight",
+   "date": "2026-12-28T06:30:54.000Z",
+   "sum": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December article, European Spaceflight examined questions surrounding the project’s financing and technical feasibility. In the following written interview with European Spaceflight, AERTH Space Solutions managing director Rodrigo Gomar […] The post…",
+   "desk": "policy",
+   "who": []
+  },
+  {
+   "id": "0ef8fb451a04",
+   "t": "Counting Down to 2027: Four",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+   "site": "NASA",
+   "date": "2026-12-28T05:01:00.000Z",
+   "sum": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "73525c6a9757",
+   "t": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+   "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-28T04:44:00.000Z",
+   "sum": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "86c267b302c4",
+   "t": "Alien Rings Could Be Brighter Than Their Own Planets",
+   "url": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets",
+   "site": "Universe Today",
+   "date": "2026-12-28T03:17:08.000Z",
+   "sum": "NASA’s Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, specifically searching for exoplanet biosignatures, is providing researchers with a plethora of scientific opportunities. This includes using HWO to identify exomoons and exorings, as discussed in a theme of studies published in July 2024 and May 2026 titled “Exomoons and Exorings with…",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "83f37a37a7cd",
+   "t": "Young Star System PDS 70 Mirrors Our Early Solar System",
+   "url": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+   "site": "Universe Today",
+   "date": "2026-12-27T22:49:33.000Z",
+   "sum": "Our solar system features a somewhat uniform architecture of smaller, rocky (terrestrial) planets orbiting close to our Sun and larger, gas giant planets orbiting farther out. However, this architecture was almost instantly challenged when the first confirmed exoplanet orbiting a Sun-like star, 51 Pegasi b, was discovered in 1995. What was remarkable about this discovery was it featured a Jupiter-sized exoplanet…",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "63356a9aab5a",
    "t": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -832,62 +886,6 @@
    "who": [
     "SpaceX"
    ]
-  },
-  {
-   "id": "86883d1c7386",
-   "t": "Starship Flight 16 set for launch with double catch attempt at Starbase",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-20T04:17:49.000Z",
-   "sum": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "f0249e13ba5d",
-   "t": "An Ancient Star With Puzzling Chemical Fingerprints",
-   "url": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints",
-   "site": "Universe Today",
-   "date": "2026-12-19T15:12:48.000Z",
-   "sum": "DESI 1917 is may be as old as 13 billion years. It's one of the lowest iron stars ever detected, yet is enhanced with other heavy elements. The puzzling star may have the chemical fingerprints from the Universe's first stars, the hypothetical Population 3 stars, which exploded as supernovae.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "6d1501f86730",
-   "t": "NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes",
-   "url": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes",
-   "site": "Universe Today",
-   "date": "2026-12-19T12:41:52.000Z",
-   "sum": "Despite potentially being one of the most hazardous things to come at us from space, we’ve long had trouble tracking solar storms. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit the Earth, largely because they only had the equivalent of a relatively blurry, small window to look through. Now, a new paper from Craig DeForest of the Southwest Research Institute…",
-   "desk": "other",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "041997da8579",
-   "t": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-19T06:01:22.000Z",
-   "sum": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster… The post Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "be0b42cda081",
-   "t": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
-   "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/",
-   "site": "European Spaceflight",
-   "date": "2026-12-19T06:00:22.000Z",
-   "sum": "The extent of the UK Government’s ownership of SaxaVord Spaceport has been revealed for the first time, almost two months after it completed a £30 million equity investment in the facility. Speaking before the Scottish Affairs Committee on 9 December, Secretary of State for Scotland Douglas Alexander revealed the approximate size of the government’s stake […] The post UK Government’s Ownership Stake in SaxaVord…",
-   "desk": "other",
-   "who": []
   },
   {
    "id": "2b8368e8442c",
