@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T06:49:24.030Z",
+ "fetched": "2026-12-28T22:35:28.642Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,70 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "7a31939b71a3",
+   "t": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "site": "NASA",
+   "date": "2026-12-28T20:58:44.000Z",
+   "sum": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "fef7f983a779",
+   "t": "Avio’s Vega C launches all-Italian radar constellation",
+   "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-28T16:38:40.000Z",
+   "sum": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "1f716324e265",
+   "t": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "site": "NASA",
+   "date": "2026-12-28T15:25:51.000Z",
+   "sum": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "bece170f3a83",
+   "t": "Webb Telescope Brings Hidden Stars to Light",
+   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "site": "NASA",
+   "date": "2026-12-28T15:13:01.000Z",
+   "sum": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "de6ea62352d8",
+   "t": "Avio Completes Third and Final Vega C Mission of 2026",
+   "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+   "site": "European Spaceflight",
+   "date": "2026-12-28T15:02:43.000Z",
+   "sum": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place five days later than originally planned following delays to an Ariane 6 mission. The Vega C rocket lifted off from the […] The post Avio Completes Third and Final Vega C Mission of…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "f7a3ca8d8dd4",
+   "t": "Viewing Saturn: The Planet, Rings and Moons",
+   "url": "https://skyandtelescope.org/stargazing-and-observing/viewing-saturn-the-planet-rings-and-moons/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-28T13:00:00.000Z",
+   "sum": "Viewing Saturn is an old favorite for every telescope user. Here's a guide to seeing all that you can see on the ringed planet. The post Viewing Saturn: The Planet, Rings and Moons appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "224fce973c0c",
    "t": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
@@ -832,28 +896,6 @@
    "who": []
   },
   {
-   "id": "ecfc55dead75",
-   "t": "ESA to Launch European Crew Capsule Call as Early as February 2027",
-   "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
-   "site": "European Spaceflight",
-   "date": "2026-12-21T06:00:03.000Z",
-   "sum": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome on 15 December, member states agreed to reallocate €100 million in previously subscribed funding to support preparatory studies and technology […] The post ESA to Launch European Crew Capsule Call…",
-   "desk": "launch",
-   "who": [
-    "ESA"
-   ]
-  },
-  {
-   "id": "330990b53c27",
-   "t": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
-   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-20T23:40:59.000Z",
-   "sum": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
-   "desk": "launch",
-   "who": []
-  },
-  {
    "id": "4fa7518c60f2",
    "t": "New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System",
    "url": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system",
@@ -863,28 +905,6 @@
    "desk": "astronomy",
    "who": [
     "NASA"
-   ]
-  },
-  {
-   "id": "5c4d3d264bf4",
-   "t": "What’s Happening in Space Policy December 20-31, 2026",
-   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-20T16:29:04.000Z",
-   "sum": "Here is SpacePolicyOnline.com’s list of space policy events for the rest of the year, December 20-31, 2026, and any insight we can offer about them. The House is scheduled to […]",
-   "desk": "policy",
-   "who": []
-  },
-  {
-   "id": "d99573835e29",
-   "t": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-20T14:24:25.000Z",
-   "sum": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
    ]
   },
   {
@@ -985,16 +1005,6 @@
    "who": []
   },
   {
-   "id": "88202fa1624e",
-   "t": "Geminid Meteor Shower — Terrific Timing for the Year's Richest Display",
-   "url": "https://skyandtelescope.org/astronomy-news/geminid-joy-terrific-timing-for-years-richest-meteor-shower/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-11T20:25:11.000Z",
-   "sum": "With the Moon out of view, the Geminids take center stage this weekend. The post Geminid Meteor Shower — Terrific Timing for the Year's Richest Display appeared first on Sky & Telescope.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "776e1f2f5246",
    "t": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
@@ -1006,16 +1016,6 @@
     "ESA",
     "JAXA"
    ]
-  },
-  {
-   "id": "10738703c49c",
-   "t": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
-   "url": "https://www.eso.org/public/news/eso2615/",
-   "site": "ESO",
-   "date": "2026-12-10T08:00:00.000Z",
-   "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
-   "desk": "astronomy",
-   "who": []
   }
  ]
 }
