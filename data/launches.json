@@ -1,16 +1,16 @@
 {
- "fetched": "2026-12-29T07:17:29.412Z",
+ "fetched": "2026-12-29T20:03:55.450Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-30T01:20:00.000Z",
+   "net": "2026-12-30T01:28:11.000Z",
    "win": [
     "2026-12-30T01:20:00.000Z",
     "2026-12-30T05:20:00.000Z"
    ],
-   "prec": "Minute",
+   "prec": "Second",
    "status": "Go",
    "statusName": "Go for Launch",
    "provider": "SpaceX",
@@ -107,8 +107,8 @@
     "2027-01-19T19:35:00.000Z"
    ],
    "prec": "Minute",
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "provider": "United Launch Alliance",
    "ptype": "Commercial",
    "country": "US",

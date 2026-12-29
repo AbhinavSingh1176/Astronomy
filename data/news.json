@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T07:17:30.372Z",
+ "fetched": "2026-12-29T20:03:55.627Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,94 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "dd3e91a5b999",
+   "t": "SLS for Artemis III Heads to Pad for Testing",
+   "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/",
+   "site": "Space Scout",
+   "date": "2026-12-29T18:21:04.000Z",
+   "sum": "The familiar orange rocket left the Vehicle Assembly Building early Monday morning, and is now preparing for fueling tests in early January.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "c0a1cad4a4dd",
+   "t": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-29T17:56:06.000Z",
+   "sum": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "07d555318952",
+   "t": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-29T17:03:20.000Z",
+   "sum": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com.",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "7f944f5ff2eb",
+   "t": "Dramatic, Colorful Scene in Orion A",
+   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "site": "NASA",
+   "date": "2026-12-29T15:23:02.000Z",
+   "sum": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+   "desk": "astronomy",
+   "who": [
+    "ESA"
+   ]
+  },
+  {
+   "id": "6b0460d18606",
+   "t": "Meet the Moons of Mars: Phobos and Deimos",
+   "url": "https://skyandtelescope.org/stargazing-and-observing/celestial-objects-to-watch/meet-the-moons/meet-the-moons-of-mars-phobos-and-deimos/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-29T14:00:00.000Z",
+   "sum": "With a telescope, you can spot Phobos and Deimos as they orbit Mars. The space potatoes raise intriguing questions about moon formation. The post Meet the Moons of Mars: Phobos and Deimos appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "7bcd035c548f",
+   "t": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
+   "url": "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
+   "site": "Universe Today",
+   "date": "2026-12-29T13:39:01.000Z",
+   "sum": "We’re beginning to ramp up the human exploration component of our move out into the wider solar system. But there are plenty of unmapped hazards that stand in the way of crewed missions on both the Moon and Mars. To map those out, and protect the lives of the astronauts, NASA plans to send robot scouts first, and a presentation by Shaun Ryan, a system safety engineer at NASA’s Jet Propulsion Laboratory (JPL),…",
+   "desk": "launch",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "14d93671ff1f",
+   "t": "Why E.T. Might Use Galactic Stellar Beacons To Attract Attention",
+   "url": "https://www.universetoday.com/articles/why-et-might-use-galactic-stellar-beacons-to-attract-attention",
+   "site": "Universe Today",
+   "date": "2026-12-29T10:09:41.000Z",
+   "sum": "When searching for extraterrestrial intelligence, a civilization that felt particularly isolated might simply use a stellar beacon as a last-ditch effort to attract as much attention as possible. Or so says the author of a new independent paper.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "75a87bdbf790",
+   "t": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
+   "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+   "site": "European Spaceflight",
+   "date": "2026-12-29T07:57:26.000Z",
+   "sum": "The local council responsible for Scotland’s Western Isles has selected a preferred bidder to operate its Spaceport 1 suborbital launch facility. It has also launched a call for the final phase of the spaceport’s construction. Spaceport 1 is Scotland’s third commercial vertical launch site project, following Sutherland Spaceport in Melness and SaxaVord Spaceport on the […] The post Scotland Reaches Milestone in…",
+   "desk": "launch",
+   "who": []
+  },
   {
    "id": "9dbf9ecb5c63",
    "t": "Counting Down to 2027: Three",
@@ -699,16 +787,6 @@
    "who": []
   },
   {
-   "id": "3126c422879f",
-   "t": "Top Skywatching Events for 2027",
-   "url": "https://www.universetoday.com/articles/top-skywatching-events-for-2027",
-   "site": "Universe Today",
-   "date": "2026-12-22T14:45:00.000Z",
-   "sum": "Another exciting year of skywatching is upon us. Every year, we take a look ahead and distill the very best skywatching events coming up in the calendar year worldwide. It’s hard to believe: I’ve been doing this roundup now in one form or another since 2009. Eclipses, planetary action, and the exploits of the Moon as it moves across the sky are sure-fire events, as the clockwork motion of the sky turns overhead.…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "553304224caa",
    "t": "Have We Found the Earliest Little Red Dot?",
    "url": "https://skyandtelescope.org/astronomy-news/have-we-found-the-earliest-little-red-dot/",
@@ -729,16 +807,6 @@
    "who": [
     "NASA"
    ]
-  },
-  {
-   "id": "9107140830f7",
-   "t": "Why Parasitic Space Aliens Could Be The Real Grinches",
-   "url": "https://www.universetoday.com/articles/why-parasitic-space-aliens-could-be-the-real-grinches",
-   "site": "Universe Today",
-   "date": "2026-12-22T09:17:00.000Z",
-   "sum": "Predatory space aliens could represent a particularly malevolent form of Christmas Grinch if evolutionary biology is a guide.",
-   "desk": "other",
-   "who": []
   },
   {
    "id": "b5f97cd085a4",
@@ -819,67 +887,6 @@
    ]
   },
   {
-   "id": "717fa5069c5d",
-   "t": "NASA Looks Ahead to Moon Base Mission Control",
-   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "site": "NASA",
-   "date": "2026-12-21T21:05:16.000Z",
-   "sum": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "3139b81164b9",
-   "t": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-   "site": "NASA",
-   "date": "2026-12-21T20:28:21.000Z",
-   "sum": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "7ecca652a1ae",
-   "t": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-   "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-   "site": "NASA",
-   "date": "2026-12-21T20:25:40.000Z",
-   "sum": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "9c60b82d8920",
-   "t": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-   "site": "NASA",
-   "date": "2026-12-21T19:56:24.000Z",
-   "sum": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
-   "desk": "launch",
-   "who": [
-    "NASA",
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "3c2f37ceabc4",
-   "t": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-   "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-   "site": "Arstechnica",
-   "date": "2026-12-21T19:11:18.000Z",
-   "sum": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "b8a32c244cf5",
    "t": "Ashes of the First Stars, Hidden in Plain Sight",
    "url": "https://skyandtelescope.org/uncategorized/ashes-of-the-first-stars-hidden-in-plain-sight/",
@@ -953,18 +960,6 @@
    "sum": "December marks “shadow season” for Jupiter, as we can watch the four Galilean moons cast their shadows on the giant planet. The post Explore the Shadows of Jupiter’s Moons appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "7998fb62c3d4",
-   "t": "Mars Odyssey Comes to an End",
-   "url": "https://skyandtelescope.org/astronomy-news/mars-odyssey-comes-to-an-end/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-14T21:11:31.000Z",
-   "sum": "NASA’s longest-running mission at the Red Planet — the Mars Odyssey orbiter — has closed out its operations. The post Mars Odyssey Comes to an End appeared first on Sky & Telescope.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "74b6d1800b94",
