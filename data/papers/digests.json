@@ -2,6 +2,107 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-44364",
+   "arxiv": "2612.44364",
+   "t": "Revisiting the Dual-quasar Classification of J0841+4825: Correlated Gaia DR4 Variability and Line-dependent Flux Ratios from JWST",
+   "by": "Yu Tao",
+   "date": "2026-12-28",
+   "added": "2026-12-29",
+   "cat": "astro-ph.GA",
+   "status": "9 pages, 4 figures, 1 table. Submitted to ApJL",
+   "url": "https://arxiv.org/abs/2612.44364",
+   "one": "The Gaia sampling leaves the time delay unresolved, and the JWST/NIRCam images do not establish the presence of a deflector.",
+   "q": "The two components of the z=2.95 quasar J0841+4825 are separated by 0.458 arcsec, corresponding to 3.5 kpc if they form a physical pair. Over 13 visits spanning five years, the two light curves track each other closely (r=0.945).",
+   "how": "We use Gaia Data Release 4 epoch images to test whether they vary independently.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The fainter component varies by 0.47 mag, while the standard deviation of the magnitude difference is only 0.050 mag."
+    ],
+    [
+     "From the abstract (2)",
+     "In archival JWST/NIRSpec spectra, the A/B flux ratio falls from 1.63-1.86 in the continuum to 1.00-1.17 in the cores of four broad emission lines."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "arcsecond",
+    "parsec",
+    "quasar"
+   ],
+   "links": [
+    "canon:gaia-2016"
+   ]
+  },
+  {
+   "id": "2612-43910",
+   "arxiv": "2612.43910",
+   "t": "Reconstructing Solar Gravity between Mars and Jupiter with Gaia DR4 Asteroid Orbits",
+   "by": "Leandros Perivolaropoulos",
+   "date": "2026-12-27",
+   "added": "2026-12-29",
+   "cat": "astro-ph.EP",
+   "status": "26 pages, 7 figures, 9 tables. Ancillary files include numerical results and two Python examples. Full data and code are available at https://doi.org/10.5281/zenodo.25684819",
+   "url": "https://arxiv.org/abs/2612.43910",
+   "one": "The two constraints become equally stringent when a second Gaussian with the same center and twice the width contributes only 4.4% of the peak gravitational excess.",
+   "q": "We define the fractional gravitational excess as the difference between the inferred inward solar acceleration and its Newtonian prediction, divided by the latter. A constant fractional excess would be indistinguishable from a change in the solar gravitational parameter.",
+   "how": "We test solar gravity between Mars and Jupiter using 183,497 astrometric positions of 3,437 asteroids from Gaia Data Release 4.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The fractional excess at 2.7 astronomical units (AU) minus the mean excess at 2.3 and 3.1 AU is (-0.22 ±3.69)×10⁻¹⁰ (one formal standard error), consistent with the inverse-square law."
+    ],
+    [
+     "From the abstract (2)",
+     "For a Gaussian fractional excess centered at 2.7 AU with standard deviation 0.20 AU, our formal 95% upper limit on the magnitude of the additional acceleration at the center is 3.12×10⁻¹³ m s⁻²."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [],
+   "links": [
+    "obj:mars",
+    "obj:jupiter",
+    "canon:gaia-2016"
+   ]
+  },
+  {
+   "id": "2612-41239",
+   "arxiv": "2612.41239",
+   "t": "Twelve long-period black hole binaries from Gaia DR4 and archival astrometry",
+   "by": "Kareem El-Badry, Hans-Walter Rix, Samuel Whitebook and 17 others",
+   "date": "2026-12-24",
+   "added": "2026-12-29",
+   "cat": "astro-ph.SR",
+   "status": "42 pages, 19 figures, 53+ Gaia BHs. Happy holidays",
+   "url": "https://arxiv.org/abs/2612.41239",
+   "one": "Using archival astrometry, mostly from ground-based surveys, we detect the motion predicted by Gaia in nine systems at high significance and tighten orbital constraints on the remaining three.",
+   "q": "The systems' orbital periods span 4.5--26 yr, with 10 exceeding the 5.5 yr baseline of DR4. Our joint fits yield 3σ lower limits of 3.2--18.9 M☉ on the masses of the unseen companions.",
+   "how": "We combine Gaia DR4 epoch astrometry with archival imaging to identify 12 dormant black holes (BHs) in long-period binaries, 11 of which are new discoveries.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "With Gaia alone, these limits exceed 3 M☉ for only six systems."
+    ],
+    [
+     "From the abstract (2)",
+     "The sample includes a hierarchical triple and two red giants at ≃ 9 kpc."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole"
+   ],
+   "links": [
+    "canon:gaia-2016"
+   ]
+  },
+  {
    "id": "2612-41350",
    "arxiv": "2612.41350",
    "t": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",

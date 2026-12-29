@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T22:35:28.642Z",
+ "fetched": "2026-12-29T07:17:30.372Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,68 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "9dbf9ecb5c63",
+   "t": "Counting Down to 2027: Three",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "site": "NASA",
+   "date": "2026-12-29T05:00:00.000Z",
+   "sum": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "58182798afd1",
+   "t": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
+   "url": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
+   "site": "Universe Today",
+   "date": "2026-12-29T04:28:29.000Z",
+   "sum": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we’ve been able to detect them around other stars. A new paper by lead author Aislyn Bell at Johns Hopkins University using the Transiting Exoplanet Survey Satellite (TESS) has officially doubled the number of transiting…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "dc6cc54ba988",
+   "t": "How White Dwarf Magnetism Could Power Alien Habitability",
+   "url": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
+   "site": "Universe Today",
+   "date": "2026-12-29T02:55:43.000Z",
+   "sum": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet orbiting within a star’s habitable zone, that region where temperatures are just right for liquid water to exist, was sufficient for life to emerge. However, recent decades have challenged our understanding of what makes a planet potentially habitable for life as we know…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "f408e79a578f",
+   "t": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
+   "url": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
+   "site": "Universe Today",
+   "date": "2026-12-29T01:59:00.000Z",
+   "sum": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, generally greenish-gray. Zero in on it with a telescope, and individual stars poke out. Look at it with Hubble Space Telescope, and oddly shaped circumstellar disks show up around…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "9b9839d9ac81",
+   "t": "The STASH Hibernation Experiment Enters Phase II Development",
+   "url": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development",
+   "site": "Universe Today",
+   "date": "2026-12-28T23:29:56.000Z",
+   "sum": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "c9e1b1514840",
+   "t": "NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development",
+   "url": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
+   "site": "Universe Today",
+   "date": "2026-12-28T23:28:33.000Z",
+   "sum": "The Hybrid Observatory for Earthlike Exoplanets (HOEE), a starshade that will work with ground-based telescopes to find Earth-like exoplanets, has been selected for NIAC 2026 Phase II development.",
+   "desk": "astronomy",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "7a31939b71a3",
    "t": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
@@ -711,18 +773,6 @@
    "who": []
   },
   {
-   "id": "44cf0937755e",
-   "t": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
-   "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
-   "site": "Universe Today",
-   "date": "2026-12-22T00:33:48.000Z",
-   "sum": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionization.",
-   "desk": "astronomy",
-   "who": [
-    "CNSA"
-   ]
-  },
-  {
    "id": "9c6d38979381",
    "t": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
@@ -739,28 +789,6 @@
    "site": "SpacePolicyOnline.com",
    "date": "2026-12-21T22:43:02.000Z",
    "sum": "The 16th flight of SpaceX’s Starship lifted off almost on time today from Starbase, Texas for a planned 22 hour mission orbiting Earth. Flight 16 is the third Starship to […]",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "8300688f525a",
-   "t": "Samples Suggest that Meteorite IM1 was Part of an Interstellar Object",
-   "url": "https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object",
-   "site": "Universe Today",
-   "date": "2026-12-21T22:31:53.000Z",
-   "sum": "Researchers with the Galileo Project at Harvard University have found unusually large isotopic anomalies in sub-millimeter spherules recovered from the Pacific Ocean near the site of the first reported interstellar meteor, IM1 (CNEOS 2014–01–08). The findings provide evidence for a possible extrasolar origin of differentiated rocky materials recovered on Earth. They open a new avenue for the direct laboratory study…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "d4bd4e7e4b58",
-   "t": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
-   "url": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
-   "site": "Universe Today",
-   "date": "2026-12-21T22:30:00.000Z",
-   "sum": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
    "desk": "launch",
    "who": [
     "SpaceX"
@@ -852,40 +880,6 @@
    ]
   },
   {
-   "id": "571baccab4b1",
-   "t": "Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule",
-   "url": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule",
-   "site": "Universe Today",
-   "date": "2026-12-21T16:47:34.000Z",
-   "sum": "We’re still getting new news out of Bennu. After the successful return of samples from the asteroid back in September 2023, we’ve reported on a steady stream of research related to those precious 121.6 grams of material. Much of that has focused on ties to astrobiology, and this month there are two more landmark papers reporting on that front - one where researchers found the last piece of the puzzle to make…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "c2511438a581",
-   "t": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "site": "NASA",
-   "date": "2026-12-21T16:36:57.000Z",
-   "sum": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "7d18bd3a050a",
-   "t": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-   "site": "NASA",
-   "date": "2026-12-21T15:00:28.000Z",
-   "sum": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "b8a32c244cf5",
    "t": "Ashes of the First Stars, Hidden in Plain Sight",
    "url": "https://skyandtelescope.org/uncategorized/ashes-of-the-first-stars-hidden-in-plain-sight/",
@@ -894,18 +888,6 @@
    "sum": "In the glare of a distant quasar lurks what may be the most pristine galaxy ever found. If it has any stars, they formed in strange ways. The post Ashes of the First Stars, Hidden in Plain Sight appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "4fa7518c60f2",
-   "t": "New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System",
-   "url": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system",
-   "site": "Universe Today",
-   "date": "2026-12-20T20:24:02.000Z",
-   "sum": "A CSIC team has compared the light reflected by the comet—visible from Earth between July and November 2025—with that of one of NASA's primitive meteorites.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
   },
   {
    "id": "2b8368e8442c",
@@ -1016,6 +998,16 @@
     "ESA",
     "JAXA"
    ]
+  },
+  {
+   "id": "10738703c49c",
+   "t": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+   "url": "https://www.eso.org/public/news/eso2615/",
+   "site": "ESO",
+   "date": "2026-12-10T08:00:00.000Z",
+   "sum": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut…",
+   "desk": "astronomy",
+   "who": []
   }
  ]
 }
