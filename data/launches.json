@@ -1,31 +1,7 @@
 {
- "fetched": "2026-12-29T20:03:55.450Z",
+ "fetched": "2026-12-30T06:40:55.152Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
-  {
-   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-30T01:28:11.000Z",
-   "win": [
-    "2026-12-30T01:20:00.000Z",
-    "2026-12-30T05:20:00.000Z"
-   ],
-   "prec": "Second",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "provider": "SpaceX",
-   "ptype": "Commercial",
-   "country": "US",
-   "rocket": "Falcon 9 Block 5",
-   "mission": "USSF-494",
-   "mtype": "Government/Top Secret",
-   "orbit": "Low Earth Orbit",
-   "desc": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space…",
-   "pad": "Space Launch Complex 4E",
-   "loc": "Vandenberg SFB, CA, USA",
-   "fail": null,
-   "url": null
-  },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -45,6 +21,30 @@
    "mtype": "Communications",
    "orbit": "Low Earth Orbit",
    "desc": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "pad": "Space Launch Complex 4E",
+   "loc": "Vandenberg SFB, CA, USA",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2027-01-04T00:11:00.000Z",
+   "win": [
+    "2027-01-04T00:11:00.000Z",
+    "2027-01-04T04:11:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "USSF-494",
+   "mtype": "Government/Top Secret",
+   "orbit": "Low Earth Orbit",
+   "desc": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space…",
    "pad": "Space Launch Complex 4E",
    "loc": "Vandenberg SFB, CA, USA",
    "fail": null,
@@ -71,6 +71,30 @@
    "desc": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring. The Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
    "pad": "Yoshinobu Launch Complex LP-2",
    "loc": "Tanegashima Space Center, Japan",
+   "fail": null,
+   "url": null
+  },
+  {
+   "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+   "name": "Falcon 9 Block 5 | NROL-159",
+   "net": "2027-01-12T18:20:00.000Z",
+   "win": [
+    "2027-01-12T18:20:00.000Z",
+    "2027-01-12T18:50:00.000Z"
+   ],
+   "prec": "Minute",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "provider": "SpaceX",
+   "ptype": "Commercial",
+   "country": "US",
+   "rocket": "Falcon 9 Block 5",
+   "mission": "NROL-159",
+   "mtype": "Government/Top Secret",
+   "orbit": "Low Earth Orbit",
+   "desc": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "pad": "Space Launch Complex 4E",
+   "loc": "Vandenberg SFB, CA, USA",
    "fail": null,
    "url": null
   },
@@ -935,30 +959,6 @@
    "desc": "TDS-01 (Technology Demonstration Satellite-01) is an Indian geostationary orbit technology demonstration satellite carrying payloads for the Indian Space Research Organisation (ISRO)’s Institute of Plasma Research, Gandhinagar and the CSIR-CEERI, Pilani. Payloads to be tested included an internally developed 300 mN electric powered thrusters, atomic clocks, travelling wave tube amplifiers (TWTA) & a quantum…",
    "pad": "Satish Dhawan Space Centre First Launch Pad",
    "loc": "Satish Dhawan Space Centre, India",
-   "fail": null,
-   "url": null
-  },
-  {
-   "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
-   "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
-   "net": "2027-03-31T00:00:00.000Z",
-   "win": [
-    "2027-03-31T00:00:00.000Z",
-    "2027-03-31T00:00:00.000Z"
-   ],
-   "prec": "Quarter 1",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "provider": "Isar Aerospace",
-   "ptype": "Private",
-   "country": "NO",
-   "rocket": "Spectrum",
-   "mission": "AT-Astra and Others (Spectrum Flight 3)",
-   "mtype": "Technology",
-   "orbit": "Sun-Synchronous Orbit",
-   "desc": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
-   "pad": "Orbital Launch Pad",
-   "loc": "Andøya Spaceport",
    "fail": null,
    "url": null
   }

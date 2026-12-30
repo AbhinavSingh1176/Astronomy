@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T20:03:55.627Z",
+ "fetched": "2026-12-30T06:40:55.639Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,102 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "f50d4f962dde",
+   "t": "Counting Down to 2027: Two",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+   "site": "NASA",
+   "date": "2026-12-30T05:00:00.000Z",
+   "sum": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "3686e80c9900",
+   "t": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
+   "url": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+   "site": "Universe Today",
+   "date": "2026-12-30T03:13:58.000Z",
+   "sum": "Studying protoplanets, also called planetary embryos or “baby” planets, is essential for understanding how the Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display similar characteristics hypothesized to have existed in the early days of our solar system when our planets were forming and evolving.…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "e58606f240ea",
+   "t": "ISS Cooling Loop B Back in Operation",
+   "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-29T23:04:41.000Z",
+   "sum": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk completed […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "2b6b31a403cd",
+   "t": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+   "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-29T22:41:56.000Z",
+   "sum": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com.",
+   "desk": "other",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "7ac15663311a",
+   "t": "Successful spacewalk complete; replacement coolant pump up and running",
+   "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-29T22:00:53.000Z",
+   "sum": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a replacement pump Sunday. During Tuesday's excursion, they successfully re-connected ammonia coolant lines to the new pump, clearing the way for flight controllers to power up the system.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "674c21a8ac0c",
+   "t": "As it happened: Third spacewalk to complete repairs to space station cooling system",
+   "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
+   "site": "Spaceflight Now",
+   "date": "2026-12-29T21:47:58.000Z",
+   "sum": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "6794fa71a881",
+   "t": "Gravity Shapes Seafloor Volcanoes on Ocean Worlds",
+   "url": "https://www.universetoday.com/articles/gravity-shapes-seafloor-volcanoes-on-ocean-worlds",
+   "site": "Universe Today",
+   "date": "2026-12-29T21:46:38.000Z",
+   "sum": "When we think of ocean worlds, we often think of Earth since that’s the only planet we know of that has oceans. However, while the Earth has surface oceans, there are several planetary bodies within our own solar system that have subsurface oceans that could potentially be teeming with life as we know it, or even as we don’t know it. This includes worlds like Jupiter’s moon Europa and Saturn’s moon Enceladus, which…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "563251f0e3fa",
+   "t": "NASA Awards Program Analysis, Support Services Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "site": "NASA",
+   "date": "2026-12-29T21:05:59.000Z",
+   "sum": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+   "desk": "policy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "66fc7e017adb",
+   "t": "JWST Spies More of the Earliest Stars in the Universe",
+   "url": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+   "site": "Universe Today",
+   "date": "2026-12-29T20:38:59.000Z",
+   "sum": "The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope (Webb/JWST). They show up in a study of an ancient galaxy named Hebe that appears as it looked when the Universe was a scant 440 million years old. It seems to have a huge number of stars that very much fit the appearance and models of what the earliest stars should look like.",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "dd3e91a5b999",
    "t": "SLS for Artemis III Heads to Pad for Testing",
@@ -685,18 +781,6 @@
    ]
   },
   {
-   "id": "e5db68af2c8f",
-   "t": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
-   "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
-   "site": "Universe Today",
-   "date": "2026-12-22T21:30:00.000Z",
-   "sum": "SpaceX claimed the \"holy grail of rocketry\" after capturing a Starship upper stage as well as a Super Heavy booster. The successful catch of the upper stage by mechanical arms at the company's Texas launch tower marked the first time that all major elements of an orbital launch system have been recovered.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
    "id": "6c125437135a",
    "t": "Starship Demonstrates Full Reusability on Flight 16",
    "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
@@ -709,18 +793,6 @@
    ]
   },
   {
-   "id": "8df5b18b2ee4",
-   "t": "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission",
-   "url": "https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind",
-   "site": "Universe Today",
-   "date": "2026-12-22T20:58:00.000Z",
-   "sum": "New visuals from NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel, three-dimensional imaging produced by the Southwest Research Institute (SwRI).",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "672bfcba4e54",
    "t": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
@@ -728,18 +800,6 @@
    "date": "2026-12-22T20:29:55.000Z",
    "sum": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
    "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "07f324d3a98d",
-   "t": "NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base",
-   "url": "https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base",
-   "site": "Universe Today",
-   "date": "2026-12-22T20:09:32.000Z",
-   "sum": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
-   "desk": "missions",
    "who": [
     "NASA"
    ]
@@ -818,72 +878,6 @@
    "desk": "policy",
    "who": [
     "ESA"
-   ]
-  },
-  {
-   "id": "bde29d3c9850",
-   "t": "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand",
-   "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/",
-   "site": "European Spaceflight",
-   "date": "2026-12-22T06:00:46.000Z",
-   "sum": "ArianeGroup is expanding its production capacity for ammonium perchlorate, a key component of solid rocket propellant, by 60% at its facility in Toulouse. A spokesperson for the company said that an anticipated increase in the launch cadence of Europe’s Ariane 6 and Vega C rockets was one of the main drivers behind the expansion. In […] The post ArianeGroup Expands Toulouse Facility to Meet Growing European Launch…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "25668e029c2c",
-   "t": "International Space Station down to one coolant loop after failure",
-   "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-22T05:26:53.000Z",
-   "sum": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com.",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "9c6d38979381",
-   "t": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "site": "NASA",
-   "date": "2026-12-21T23:43:48.000Z",
-   "sum": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
-   "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "84fd55425a7e",
-   "t": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
-   "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-21T22:43:02.000Z",
-   "sum": "The 16th flight of SpaceX’s Starship lifted off almost on time today from Starbase, Texas for a planned 22 hour mission orbiting Earth. Flight 16 is the third Starship to […]",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "bd01c2ae5899",
-   "t": "NASA Awards Contracts to Expand Moon Base Development",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "site": "NASA",
-   "date": "2026-12-21T22:06:50.000Z",
-   "sum": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "902666763456",
-   "t": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-   "site": "NASA",
-   "date": "2026-12-21T21:27:20.000Z",
-   "sum": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
    ]
   },
   {

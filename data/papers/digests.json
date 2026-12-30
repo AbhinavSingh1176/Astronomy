@@ -2,6 +2,110 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-47004",
+   "arxiv": "2612.47004",
+   "t": "BEES: Ionization and gas dynamics around z~6 quasars with the JWST NIRSpec Integral Field Unit",
+   "by": "Yuzo Ishikawa, Anna-Christina Eilers, Dominika Durovcikova and 4 others",
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "cat": "astro-ph.GA",
+   "status": "21 pages, 13 figures, accepted",
+   "url": "https://arxiv.org/abs/2612.47004",
+   "one": "In 19 hour observations, we find that the nebular emission - i.e.",
+   "q": "Observations of high-redshift quasars hosting 10⁹M☉ supermassive black holes (SMBHs) within the first Gyr of cosmic history challenge our understanding of early SMBH and galaxy growth. Hα, [O III], Hβ, [N II], [S II], and [O I] - and gas dynamics vary widely among the targets.",
+   "how": "Using JWST/NIRSpec IFU, we have obtained spatially resolved spectroscopy of five quasars at z~6 that were selected based on their small proximity zone sizes observed in their rest0UV spectra, indicating short quasar lifetimes and thus recent triggering of their quasar activity.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "One quasar, J158-14, shows signs of ordered rotation; this system was found to be much older than the rest of the sample, which are dispersion-dominated."
+    ],
+    [
+     "From the abstract (2)",
+     "These z~6 quasars appear to reside in star-forming host environments, possibly enabled by the short quasar lifetime and lack of early feedback."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "forbidden-line",
+    "quasar",
+    "redshift"
+   ],
+   "links": [
+    "canon:schmidt-1963"
+   ]
+  },
+  {
+   "id": "2612-45131",
+   "arxiv": "2612.45131",
+   "t": "A Universal Cutoff in the Exoplanet Mass-Ratio Distribution from Gaia DR4",
+   "by": "Keming Zhang",
+   "date": "2026-12-28",
+   "added": "2026-12-30",
+   "cat": "astro-ph.EP",
+   "status": "26 pages, 6 figures. Comments welcome",
+   "url": "https://arxiv.org/abs/2612.45131",
+   "one": "Due to the steepness of the cutoff, the transition between companions formed via core accretion and gravitational instability occurs over a narrow range of mass ratios near the desert floor, thereby supporting q ≲ 0.02 as part of a formation-based definition of…",
+   "q": "Brown dwarfs are rare as companions to Sun-like stars. Recent studies have favoured interpreting this brown dwarf desert as a mass-ratio desert, but the precise desert shape remains unknown.",
+   "how": "Here we investigate companion demographics from giant planets to equal-mass binaries, using Gaia DR4 astrometry of two million stars.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "The mass-ratio desert, with its minimum at q ≃ 0.02, emerges as the crossover between the tails of the planetary and stellar-binary populations."
+    ],
+    [
+     "From the abstract (2)",
+     "The planetary population exhibits a steep, possibly super-exponential cutoff at a characteristic companion-to-host mass ratio q_c ≃ 0.01."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "accretion-disc"
+   ],
+   "links": [
+    "canon:mayor-queloz-1995"
+   ]
+  },
+  {
+   "id": "2612-45066",
+   "arxiv": "2612.45066",
+   "t": "The pulsar PSR J0614+2229 was born with a tiny natal kick",
+   "by": "Geoffrey Mo, Adam T. Deller, Kareem El-Badry and 3 others",
+   "date": "2026-12-28",
+   "added": "2026-12-30",
+   "cat": "astro-ph.HE",
+   "status": "15 pages, 4 figures, 3 tables. Comments welcome!",
+   "url": "https://arxiv.org/abs/2612.45066",
+   "one": "Using Gaia Data Release 4 and archival Very Long Baseline Array astrometry, we show that the young (~90,000 yr) pulsar PSR J0614+2229 remains in its birth open cluster, Kronberger 12, and was thus born with a tiny natal kick, with…",
+   "q": "Most isolated neutron stars are born with large kicks of hundreds of km/s, but neutron stars in globular clusters and binaries demonstrate that some must receive weaker kicks. These have generally been difficult to measure since the velocities of the neutron star progenitors are usually unknown.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "It is in tension with the ~10-50 km/s kick floor from asymmetric neutrino emission suggested by supernova simulations, even for electron-capture supernovae."
+    ],
+    [
+     "From the abstract (2)",
+     "We constrain Kronberger 12's age to 30-250 Myr, and find that at ≲ 40 Myr, PSR J0614+2229 could have formed from an ~8-9.5 M☉ single star, possibly in an electron-capture supernova."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "globular-cluster",
+    "neutron-star",
+    "pulsar"
+   ],
+   "links": [
+    "canon:hewish-1968"
+   ]
+  },
+  {
    "id": "2612-44364",
    "arxiv": "2612.44364",
    "t": "Revisiting the Dual-quasar Classification of J0841+4825: Correlated Gaia DR4 Variability and Line-dependent Flux Ratios from JWST",

@@ -2,69 +2,67 @@
  "sources": {
   "arxiv": {
    "ok": true,
-   "at": "2026-12-29T20:04:26.337Z",
+   "at": "2026-12-30T06:40:57.560Z",
    "n": 250,
    "file": "data/papers/arxiv.json",
    "source": "arXiv"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-29T20:04:26.337Z",
+   "at": "2026-12-30T06:40:57.560Z",
    "n": 90,
    "file": "data/news.json",
    "source": "Spaceflight News API and agency feeds"
   },
   "launches": {
    "ok": true,
-   "at": "2026-12-29T20:04:26.337Z",
+   "at": "2026-12-30T06:40:57.560Z",
    "n": 60,
    "file": "data/launches.json",
    "source": "Launch Library 2"
   },
   "spaceweather": {
    "ok": true,
-   "at": "2026-12-29T20:04:26.337Z",
+   "at": "2026-12-30T06:40:57.560Z",
    "n": 5,
    "file": "data/spaceweather.json",
    "source": "NOAA SWPC"
   },
   "tle": {
    "ok": true,
-   "at": "2026-12-29T20:04:26.337Z",
+   "at": "2026-12-30T06:40:57.560Z",
    "n": 12,
    "file": "data/tle.json",
    "source": "CelesTrak"
   },
   "neo": {
    "ok": true,
-   "at": "2026-12-29T20:04:26.337Z",
-   "n": 30,
+   "at": "2026-12-30T06:40:57.560Z",
+   "n": 29,
    "file": "data/neo.json",
    "source": "NASA/JPL CNEOS"
   },
   "apod": {
-   "ok": false,
-   "at": "2026-12-28T22:35:32.842Z",
+   "ok": true,
+   "at": "2026-12-30T06:40:57.560Z",
    "n": 14,
    "file": "data/apod.json",
-   "source": "NASA APOD",
-   "tried": "2026-12-29T20:04:26.337Z",
-   "error": "page: neither an image nor a video; API: This operation was aborted"
+   "source": "NASA APOD"
   },
   "dsn": {
    "ok": true,
-   "at": "2026-12-29T20:04:26.337Z",
-   "n": 13,
+   "at": "2026-12-30T06:40:57.560Z",
+   "n": 9,
    "file": "data/dsn.json",
    "source": "NASA DSN Now"
   },
   "gallery": {
    "ok": true,
-   "at": "2026-12-29T20:04:26.337Z",
+   "at": "2026-12-30T06:40:57.560Z",
    "n": 81,
    "file": "data/gallery.json",
    "source": "NASA Image and Video Library"
   }
  },
- "run": "2026-12-29T20:04:26.337Z"
+ "run": "2026-12-30T06:40:57.560Z"
 }
