@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30T06:40:55.295Z",
+ "fetched": "2026-12-30T23:33:16.141Z",
  "source": "NASA Deep Space Network Now (eyes.nasa.gov/dsn)",
  "stations": [
   {
@@ -15,15 +15,45 @@
      "targets": []
     },
     {
-     "name": "DSS23",
-     "az": 180,
+     "name": "DSS24",
+     "az": 0,
      "el": 90,
      "up": [],
      "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS26",
+     "az": 0,
+     "el": 90,
+     "up": [],
+     "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS23",
+     "az": 211,
+     "el": 28,
+     "up": [
+      {
+       "sc": "SOHO",
+       "rate": 0,
+       "band": "S",
+       "power": 0.1
+      }
+     ],
+     "down": [
+      {
+       "sc": "SOHO",
+       "rate": 593900,
+       "band": "S",
+       "power": -120
+      }
+     ],
      "targets": [
       {
-       "code": "ESCB",
-       "name": "ESCAPADE Blue",
+       "code": "SOHO",
+       "name": "SOHO",
        "km": null,
        "rtlt": null
       }
@@ -44,15 +74,64 @@
      "targets": []
     },
     {
-     "name": "DSS56",
-     "az": 90,
-     "el": 90,
-     "up": [],
-     "down": [],
+     "name": "DSS54",
+     "az": 190,
+     "el": 62,
+     "up": [
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 0,
+       "band": "S",
+       "power": 4.8
+      }
+     ],
+     "down": [
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 40000,
+       "band": "S",
+       "power": -120
+      },
+      {
+       "sc": "James Webb Space Telescope",
+       "rate": 28000000,
+       "band": "K",
+       "power": -91
+      }
+     ],
      "targets": [
       {
-       "code": "KPLO",
-       "name": "Korea Pathfinder Lunar Orbiter",
+       "code": "JWST",
+       "name": "James Webb Space Telescope",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS56",
+     "az": 105,
+     "el": 52,
+     "up": [
+      {
+       "sc": "Roman Space Telescope",
+       "rate": 0,
+       "band": "S",
+       "power": 0.2
+      }
+     ],
+     "down": [
+      {
+       "sc": "Roman Space Telescope",
+       "rate": 780000,
+       "band": "S",
+       "power": -98
+      }
+     ],
+     "targets": [
+      {
+       "code": "RST",
+       "name": "Roman Space Telescope",
        "km": null,
        "rtlt": null
       }
@@ -60,43 +139,14 @@
     },
     {
      "name": "DSS53",
-     "az": 90,
-     "el": 90,
+     "az": 92,
+     "el": 19,
      "up": [],
      "down": [],
      "targets": [
       {
-       "code": "LRO",
-       "name": "Lunar Reconnaissance Orbiter",
-       "km": null,
-       "rtlt": null
-      }
-     ]
-    },
-    {
-     "name": "DSS54",
-     "az": 149,
-     "el": 27,
-     "up": [
-      {
-       "sc": "STEREO A",
-       "rate": 0,
-       "band": "X",
-       "power": 10
-      }
-     ],
-     "down": [
-      {
-       "sc": "STEREO A",
-       "rate": 480000,
-       "band": "X",
-       "power": -120
-      }
-     ],
-     "targets": [
-      {
-       "code": "STA",
-       "name": "STEREO A",
+       "code": "MRO",
+       "name": "Mars Reconnaissance Orbiter",
        "km": null,
        "rtlt": null
       }
@@ -104,14 +154,14 @@
     },
     {
      "name": "DSS63",
-     "az": 198,
-     "el": 43,
+     "az": 92,
+     "el": 68,
      "up": [],
      "down": [],
      "targets": [
       {
-       "code": "THB",
-       "name": "THEMIS B",
+       "code": "ESCB",
+       "name": "ESCAPADE Blue",
        "km": null,
        "rtlt": null
       }
@@ -125,14 +175,14 @@
    "dishes": [
     {
      "name": "DSS43",
-     "az": 17,
-     "el": 88,
+     "az": 287,
+     "el": 34,
      "up": [],
      "down": [],
      "targets": [
       {
-       "code": "VGR2",
-       "name": "Voyager 2",
+       "code": "LRO",
+       "name": "Lunar Reconnaissance Orbiter",
        "km": null,
        "rtlt": null
       }
@@ -144,10 +194,33 @@
      "el": 90,
      "up": [],
      "down": [],
+     "targets": []
+    },
+    {
+     "name": "DSS34",
+     "az": 89,
+     "el": 55,
+     "up": [],
+     "down": [],
      "targets": [
       {
-       "code": "SOHO",
-       "name": "SOHO",
+       "code": "SWFO",
+       "name": "Space Weather Follow On-Lagrange 1",
+       "km": null,
+       "rtlt": null
+      }
+     ]
+    },
+    {
+     "name": "DSS35",
+     "az": 315,
+     "el": 66,
+     "up": [],
+     "down": [],
+     "targets": [
+      {
+       "code": "STA",
+       "name": "STEREO A",
        "km": null,
        "rtlt": null
       }

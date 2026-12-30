@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30T06:40:55.639Z",
+ "fetched": "2026-12-30T23:33:16.701Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,107 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "853fdc355bfa",
+   "t": "The Best Meteor Showers in 2027",
+   "url": "https://skyandtelescope.org/astronomy-news/the-best-meteor-showers-in-2027/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-30T23:08:00.000Z",
+   "sum": "Predictions for all of this year's major expected meteor showers. The Perseids, Geminids, Quadrantids, Lyrids, Delta Aquariids, Orionids, Leonids... The post The Best Meteor Showers in 2027 appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "d136d3510a05",
+   "t": "2026 NASA Engineering & Safety Center Honor Awards",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "site": "NASA",
+   "date": "2026-12-30T20:20:27.000Z",
+   "sum": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In…",
+   "desk": "policy",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "495b3cf36960",
+   "t": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "site": "NASA",
+   "date": "2026-12-30T19:21:39.000Z",
+   "sum": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+   "desk": "launch",
+   "who": [
+    "NASA",
+    "ESA"
+   ]
+  },
+  {
+   "id": "8b187759e9aa",
+   "t": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+   "site": "NASA",
+   "date": "2026-12-30T19:07:59.000Z",
+   "sum": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "86b2297cac7f",
+   "t": "Hubble Manages to take an Indirect Peek inside Haumea",
+   "url": "https://www.universetoday.com/articles/hubble-manages-to-take-an-indirect-peek-inside-haumea",
+   "site": "Universe Today",
+   "date": "2026-12-30T19:00:00.000Z",
+   "sum": "The dwarf planet population in our outer solar system contains some really oddball-looking worlds. Take Haumea, for instance. It's egg-shaped and rotates on its axis in less than four hours. Something sculpted it into that strange shape, and some event in its history sent it whirling through space on a 285.5-year-long orbit. Astronomers can't look inside it directly, but they have discovered a way to peek inside…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "a1e43c342345",
+   "t": "Snowy Chicago",
+   "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "site": "NASA",
+   "date": "2026-12-30T16:33:12.000Z",
+   "sum": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "bc57b01670c3",
+   "t": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
+   "url": "https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars",
+   "site": "Universe Today",
+   "date": "2026-12-30T13:32:35.000Z",
+   "sum": "Traveling to Mars is hard on human bodies. Outside of Earth’s protective magnetosphere, astronauts are constantly subjected to solar storms and galactic cosmic rays that can tear apart their tissue in a way that looks remarkably similar to faster aging. So, NASA is planning on testing a medical solution that sounds like it’s straight out of science fiction—repairing the cells of radiation-damaged astronauts by…",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "d2ba7b1e60a5",
+   "t": "Top Spaceflight Missions to Watch in 2027",
+   "url": "https://skyandtelescope.org/astronomy-news/top-spaceflight-missions-to-watch-in-2027/",
+   "site": "Sky & Telescope",
+   "date": "2026-12-30T13:00:00.000Z",
+   "sum": "While missions launch on a schedule that's often changeable, these are the launches you'll want to keep an eye on in the New Year. The post Top Spaceflight Missions to Watch in 2027 appeared first on Sky & Telescope.",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "56602276fcd9",
+   "t": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+   "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+   "site": "European Spaceflight",
+   "date": "2026-12-30T07:29:00.000Z",
+   "sum": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding contractual safeguards protecting the country’s access to Starshield, Defence Minister Louise Sandher-Jones confirmed that the service is contracted under SpaceX’s standard terms and conditions.…",
+   "desk": "other",
+   "who": [
+    "SpaceX"
+   ]
+  },
   {
    "id": "f50d4f962dde",
    "t": "Counting Down to 2027: Two",
@@ -604,18 +705,6 @@
    ]
   },
   {
-   "id": "de6b8425b9d5",
-   "t": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
-   "url": "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry",
-   "site": "Universe Today",
-   "date": "2026-12-23T19:44:19.000Z",
-   "sum": "We recently reported on some new findings on the astrobiological context of Bennu. Not to be left out by its asteroidal cousin, Ryugu has some new astrobiological context too. A new paper from Japanese researchers Takahiro Kawai, Keisuke Fukushi, and Yoshio Takahashi, published in Nature Communications, highlights that Ryugu’s water was fresher and more alkaline than originally predicted.",
-   "desk": "astronomy",
-   "who": [
-    "JAXA"
-   ]
-  },
-  {
    "id": "27a856e3cb63",
    "t": "Starship Achieves Primary Goal with First Fully Recovered Flight",
    "url": "https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/",
@@ -674,18 +763,6 @@
    "who": [
     "NASA",
     "SpaceX"
-   ]
-  },
-  {
-   "id": "a0f85c74a17a",
-   "t": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
-   "url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
-   "site": "Universe Today",
-   "date": "2026-12-23T15:11:54.000Z",
-   "sum": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced Concepts (NIAC) Phase II funding, managed by Kenneth Carpenter of NASA’s Goddard Space Flight…",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
    ]
   },
   {
@@ -815,38 +892,6 @@
    "who": []
   },
   {
-   "id": "a63d4eb14520",
-   "t": "Space Out in the Large Magellanic Cloud",
-   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-   "site": "NASA",
-   "date": "2026-12-22T15:57:10.000Z",
-   "sum": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "a386ab1209a6",
-   "t": "Congress is no longer reaffirming the Space Launch System",
-   "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-   "site": "Arstechnica",
-   "date": "2026-12-22T15:22:25.000Z",
-   "sum": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "313b4f433689",
-   "t": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
-   "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
-   "site": "SpaceNews",
-   "date": "2026-12-22T15:00:00.000Z",
-   "sum": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews.",
-   "desk": "other",
-   "who": []
-  },
-  {
    "id": "553304224caa",
    "t": "Have We Found the Earliest Little Red Dot?",
    "url": "https://skyandtelescope.org/astronomy-news/have-we-found-the-earliest-little-red-dot/",
@@ -855,30 +900,6 @@
    "sum": "Researchers may have found the highest-redshift \"little red dot\" to date — and this little object could have some big implications. The post Have We Found the Earliest Little Red Dot? appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
-  },
-  {
-   "id": "97c2df784cd2",
-   "t": "NASA Reflects on Roman’s First Light",
-   "url": "https://www.spacescout.info/2026/12/nasa-reflects-on-romans-first-light/",
-   "site": "Space Scout",
-   "date": "2026-12-22T13:29:25.000Z",
-   "sum": "NASA leadership revealed Roman's first images, showcasing the telescope’s unique strengths.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "b5f97cd085a4",
-   "t": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
-   "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
-   "site": "European Spaceflight",
-   "date": "2026-12-22T06:00:50.000Z",
-   "sum": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite indications from the European Space Agency that it would welcome the UK’s participation. In an 18 December written parliamentary answer, Minister for Science, Innovation and Investment Chris McDonald confirmed that the […] The post UK Government Confirms…",
-   "desk": "policy",
-   "who": [
-    "ESA"
-   ]
   },
   {
    "id": "b8a32c244cf5",
@@ -926,32 +947,12 @@
    ]
   },
   {
-   "id": "06baee304db5",
-   "t": "Solar Telescope Reveals Tiny Whirlpools on the Sun",
-   "url": "https://skyandtelescope.org/astronomy-news/solar-telescope-reveals-tiny-whirlpools-on-the-sun/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-16T16:15:46.000Z",
-   "sum": "Images from the Daniel K. Inouye Solar Telescope show whirls of plasma on the Sun, potentially heating the solar atmosphere. The post Solar Telescope Reveals Tiny Whirlpools on the Sun appeared first on Sky & Telescope.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "b3f798a44693",
    "t": "Science Release: Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
    "url": "http://noirlab.edu/public/news/noirlab2632/",
    "site": "NOIRLab",
    "date": "2026-12-16T16:00:00.000Z",
    "sum": "Using the Gemini South telescope in Chile, an international team of astronomers has discovered the most chemically pristine galaxy ever. Named UMP-DLA-1, this galaxy has a chemical composition consisting almost entirely of hydrogen and helium created in the Big Bang. This makes it the first galaxy of a brand-new category that can be probed to study how stars form in such chemically primitive environments.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "38d6327b2708",
-   "t": "Explore the Shadows of Jupiter’s Moons",
-   "url": "https://skyandtelescope.org/astronomy-news/explore-the-shadows-of-jupiters-moons/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-15T13:00:00.000Z",
-   "sum": "December marks “shadow season” for Jupiter, as we can watch the four Galilean moons cast their shadows on the giant planet. The post Explore the Shadows of Jupiter’s Moons appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
   },
