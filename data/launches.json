@@ -1,18 +1,18 @@
 {
- "fetched": "2026-12-30T23:33:15.823Z",
+ "fetched": "2026-12-31T19:56:12.374Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-   "net": "2027-01-07T23:49:00.000Z",
+   "net": "2027-01-07T23:59:00.000Z",
    "win": [
-    "2027-01-07T23:49:00.000Z",
-    "2027-01-08T03:06:00.000Z"
+    "2027-01-07T23:59:00.000Z",
+    "2027-01-08T04:10:00.000Z"
    ],
    "prec": "Minute",
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "provider": "SpaceX",
    "ptype": "Commercial",
    "country": "US",
@@ -20,7 +20,7 @@
    "mission": "Amazon Leo (LF-05)",
    "mtype": "Communications",
    "orbit": "Low Earth Orbit",
-   "desc": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "desc": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude. This launch will…",
    "pad": "Space Launch Complex 40",
    "loc": "Cape Canaveral SFS, FL, USA",
    "fail": null,
