@@ -1,16 +1,48 @@
 {
- "fetched": "2026-12-30T23:33:16.701Z",
+ "fetched": "2026-12-31T06:37:18.790Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
   "ESA": 15,
   "ESO": 10,
-  "NASA": 10,
+  "NASA": "failed",
   "NOIRLab": 10,
   "Universe Today": 20,
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "2c16770d8178",
+   "t": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+   "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+   "site": "European Spaceflight",
+   "date": "2026-12-31T06:00:24.000Z",
+   "sum": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in available SpaceX rideshare slots. In a 28 December Czech-language article for the Czech Astronomical Society, Brno Observatory and Planetarium director Jiří Dušek confirmed that the observatory’s BRNOsat […] The post Czech Satellite Turns to…",
+   "desk": "launch",
+   "who": [
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "ffa7db686790",
+   "t": "Counting Down to 2027: One",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "site": "NASA",
+   "date": "2026-12-31T05:00:00.000Z",
+   "sum": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "6a6e2c80e682",
+   "t": "UV Light Turns Titan's Icy Clouds into Organic Factories",
+   "url": "https://www.universetoday.com/articles/uv-light-turns-titans-icy-clouds-into-organic-factories",
+   "site": "Universe Today",
+   "date": "2026-12-31T02:36:23.000Z",
+   "sum": "Saturn’s moon, Titan, is almost an enigma, as it’s a moon, but it has a dense atmosphere. Not only that, but its atmosphere is event denser than Earth’s. While other solar system moons like Io, Triton, and Callisto have gas envelopes that can be considered “atmospheres”, Titan’s atmosphere still reigns supreme. This is mainly because it’s so dense we literally can’t see through it, needing infrared or radar…",
+   "desk": "other",
+   "who": []
+  },
   {
    "id": "853fdc355bfa",
    "t": "The Best Meteor Showers in 2027",
@@ -111,16 +143,6 @@
    "who": [
     "SpaceX"
    ]
-  },
-  {
-   "id": "f50d4f962dde",
-   "t": "Counting Down to 2027: Two",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-   "site": "NASA",
-   "date": "2026-12-30T05:00:00.000Z",
-   "sum": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-   "desk": "other",
-   "who": []
   },
   {
    "id": "3686e80c9900",
@@ -673,16 +695,6 @@
    ]
   },
   {
-   "id": "03a8489fe0da",
-   "t": "Could Life Have Ever Existed on Venus?",
-   "url": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus",
-   "site": "Universe Today",
-   "date": "2026-12-23T22:22:50.000Z",
-   "sum": "The three most likely places in the inner solar system for life to have formed are Venus, Earth, and Mars. Of the three, only Earth won the life sweepstakes (that we know of). Mars doesn't appear to have any life right now and the jury's still out on whether it had any in the past. Venus doesn't look at all like a habitable planet, thanks to its superheated surface and poisonous clouds. However, scientists still…",
-   "desk": "missions",
-   "who": []
-  },
-  {
    "id": "76fee9df9c38",
    "t": "S&T's Finland Adventure Had All the Trimmings — Auroras, New Friends... even Santa Claus!",
    "url": "https://skyandtelescope.org/astronomy-news/sts-finland-adventure-had-all-the-trimmings-auroras-new-friends-even-santa-claus/",
@@ -856,40 +868,6 @@
    "who": [
     "NASA"
    ]
-  },
-  {
-   "id": "6c125437135a",
-   "t": "Starship Demonstrates Full Reusability on Flight 16",
-   "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-22T21:09:42.000Z",
-   "sum": "SpaceX’s 16th Starship flight demonstrated full reusability for the first time with both the Booster and Ship returning to the launch tower at Starbase, TX. Segments of other rockets, including […]",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "672bfcba4e54",
-   "t": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-   "site": "NASA",
-   "date": "2026-12-22T20:29:55.000Z",
-   "sum": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
-   "desk": "launch",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "7809ca4c77d2",
-   "t": "Italian startup Space Industries maps growth plans for new factory",
-   "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
-   "site": "SpaceNews",
-   "date": "2026-12-22T17:24:28.000Z",
-   "sum": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews.",
-   "desk": "policy",
-   "who": []
   },
   {
    "id": "553304224caa",

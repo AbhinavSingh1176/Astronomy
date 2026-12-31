@@ -2,6 +2,104 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-48202",
+   "arxiv": "2612.48202",
+   "t": "JWST/MIRI constraints on the nucleus of interstellar comet 3I/ATLAS and the interstellar object size distribution",
+   "by": "Bryce T. Bolin and Marco Delbo",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "cat": "astro-ph.EP",
+   "status": "Published in MNRAS. 13 pages, 6 figures and 7 tables, including 8 pages of Supplementary Material. Published in Mon. Not. R. Astron. Soc. 553(4), stag2142 (2026)",
+   "url": "https://arxiv.org/abs/2612.48202",
+   "one": "These slopes are compatible with collisional-cascade and Jupiter-family comet distributions, but will need to be confirmed in future observations of ISOs.",
+   "q": "Assuming beaming parameter η=1, the Near-Earth Asteroid Thermal Model gives D ≃ 2.2 km; fitting radii of 0.8-1.2 arcsec give 2.14-2.24 km. Varying η=0.6-2.2 gives 1.78-3.20 km.",
+   "how": "We analyse James Webb Space Telescope Mid-Infrared Instrument (MIRI) F1800W imaging of comet 3I/ATLAS obtained on 2025 December 22 at heliocentric and JWST-centric distances of 2.38 and 1.80 au. We model the coma and fit an empirical point-spread function (PSF) to a candidate unresolved component using four extraction prescriptions.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Combining the thermal diameter with the optical nucleus magnitude gives geometric albedo p_V=0.053±0.020 at η=1."
+    ],
+    [
+     "From the abstract (2)",
+     "Using approximate discovery rates and diameters of 0.2, 0.8 and 2.2 km for interstellar objects (ISOs) 1I, 2I and 3I, we estimate mean populations of 13, 0.04 and 0.019 above these respective thresholds within 3 au."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "arcsecond",
+    "interstellar-object"
+   ],
+   "links": [
+    "obj:jupiter",
+    "obj:jwst",
+    "canon:meech-2017"
+   ]
+  },
+  {
+   "id": "2612-47442",
+   "arxiv": "2612.47442",
+   "t": "The nearest black hole in interstellar gas of measured density",
+   "by": "Yu Wang",
+   "date": "2026-12-29",
+   "added": "2026-12-31",
+   "cat": "astro-ph.HE",
+   "status": "13 pages, 5 figures",
+   "url": "https://arxiv.org/abs/2612.47442",
+   "one": "We estimate that the ngVLA can detect tens of them within 100~pc if their positions are known.",
+   "q": "The Milky Way contains about a hundred million stellar-mass black holes, and most of them have no companion that feeds them. Such a black hole can emit light only by accreting interstellar gas, and this emission has never been detected.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "At Gaia BH27, the nearest known black hole, the density can be measured."
+    ],
+    [
+     "From the abstract (2)",
+     "Three-dimensional dust maps give n_H=0.13~cm⁻³ (95% range 0.03--0.23) at its distance of 129~pc."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole"
+   ],
+   "links": [
+    "obj:milky-way",
+    "canon:gaia-2016"
+   ]
+  },
+  {
+   "id": "2612-47221",
+   "arxiv": "2612.47221",
+   "t": "Enhancement of Supermassive Black Hole Production from Dissipative Dark Matter",
+   "by": "Niayesh Afshordi, David Dunsky, Akshay Ghalsasi and Lisa Randall",
+   "date": "2026-12-29",
+   "added": "2026-12-31",
+   "cat": "hep-ph",
+   "status": "39 pages of main text, 11 pages Appendix, 16 Figures",
+   "url": "https://arxiv.org/abs/2612.47221",
+   "one": "In this work, we show how such a dissipative dark matter (DDM) component can explain the high-redshift supermassive black holes (SMBHs) observed by the James Webb Space Telescope, which are challenging to reconcile with standard astrophysical models.",
+   "q": "Even if most dark matter is cold and collisionless, a subdominant component that can radiate away its energy would cool and collapse much as baryons do. We chronicle the rich astrophysical phenomenology of black hole formation and growth in the presence of DDM.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "dark-matter",
+    "redshift"
+   ],
+   "links": [
+    "obj:jwst",
+    "obj:milky-way",
+    "canon:rubin-ford-1970"
+   ]
+  },
+  {
    "id": "2612-47004",
    "arxiv": "2612.47004",
    "t": "BEES: Ionization and gas dynamics around z~6 quasars with the JWST NIRSpec Integral Field Unit",
