@@ -2,6 +2,110 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-49830",
+   "arxiv": "2612.49830",
+   "t": "Pressure anisotropy and magnetic fields in neutron stars through gravitational waves",
+   "by": "Zhao-Wei Du and Xi-Long Fan",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "cat": "astro-ph.HE",
+   "status": "Published in The Astrophysical Journal, 1013:229 (9pp), 2026",
+   "url": "https://arxiv.org/abs/2612.49830",
+   "one": "Combining GW observations across different binary masses with independent measure of compactness or radius may help disentangle the effects of internal physics from EoS uncertainties and provide further information about neutron star physics.",
+   "q": "The internal physics of neutron stars remains poorly understood, particularly the effects of strong magnetic fields and pressure anisotropy. For SLy4 models with a magnetic field scale of B₀=1.44×10⁻² mathrmkm⁻¹ (5×10¹⁷~G), root-mean-square (RMS) fractional tidal deformability departures are 31%--35% over 1.2--1.6 solar masses.",
+   "how": "We derive orientation-dependent tidal equations for spherical stellar models, compare different equations of state (EoS), and analyze gravitational wave (GW) from binary neutron stars using Fisher information matrix and second-order Derivative Approximation for Likelihoods (doublet-DALI) methods.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Across six EoSs, modified stars have lower compactness at fixed tidal deformability; for the representative parameter set (κ,η,γ,b₀)=(0.35,0.15,1.6,0.5), the paired root-mean-square departures are about 10%--12.5% over 100 ≤ Λ ≤ 800."
+    ],
+    [
+     "From the abstract (2)",
+     "For a fixed EoS, resolving pressure anisotropy and magnetic field effects inside neutron stars may require signal-to-noise ratios (SNRs) of 11--53 for modes dominated by the radial orientation (or 14--88 for those dominated by the transverse orientation)."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "gravitational-wave",
+    "neutron-star"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-49192",
+   "arxiv": "2612.49192",
+   "t": "Spectral Siren Cosmology with a Redshift Evolving Black Hole Mass Distribution",
+   "by": "Abigail Moran, Maximiliano Isi and Will M. Farr",
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "cat": "astro-ph.CO",
+   "status": "",
+   "url": "https://arxiv.org/abs/2612.49192",
+   "one": "These results demonstrate that spectral siren cosmology can accommodate redshift evolution in the binary-black-hole mass distribution, but that the precision of cosmological constraints depends critically on the presence of features that remain stationary with redshift.",
+   "q": "Spectral-siren cosmology with gravitational waves relies on features of the binary black hole mass spectrum to constrain the expansion history of the Universe. We investigate how theoretical uncertainty in the mass-spectrum shape affects the joint inference of cosmological and astrophysical parameters, with a particular focus on the impact of redshift evolution on measurements of the Hubble constant, H₀.",
+   "how": "To this end, we simulate gravitational wave observations of black-hole mergers using a parametric population model that allows the position and shape of mass-spectrum peaks to evolve over cosmic time in an astrophysically motivated way.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "We first analyze GWTC-5 data, and find that the choice of pairing function between primary and secondary black hole masses has an impact on the resulting cosmological inference."
+    ],
+    [
+     "From the abstract (2)",
+     "We then forecast cosmological constraints for simulated datasets representing observations in 2030 and 2040."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "black-hole",
+    "gravitational-wave",
+    "hubble-constant",
+    "redshift"
+   ],
+   "links": [
+    "canon:ligo-2016"
+   ]
+  },
+  {
+   "id": "2612-48964",
+   "arxiv": "2612.48964",
+   "t": "LightCurve-aware Atmospheric Retrieval (LiCAR) I. Test on JWST NIRSpec observations of WASP-39b",
+   "by": "D. Srivastava, A. Niedzielski and Q. Changeat",
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "cat": "astro-ph.EP",
+   "status": "17 pages, submitted to Astronomy & Astrophysics",
+   "url": "https://arxiv.org/abs/2612.48964",
+   "one": "LiCAR helps to show that fitting the lightcurves directly matters most when the noise is shared between channels and the spectrum alone allows more than one solution of the atmosphere.",
+   "q": "Usually, exoplanet atmospheric retrievals fit a transmission spectrum, which is reduced from the lightcurves channel by channel, with independent depth uncertainties. Such a reduction hides the effect of systematics shared between channels in James Webb Space Telescope data.",
+   "how": "We present LightCurve-aware Atmospheric Retrieval (LiCAR), which fits an atmospheric model directly to the spectroscopic lightcurves.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "We tested the retrieved uncertainties on simulated Near Infrared Spectrograph (NIRSpec) G395H lightcurves with known shared noise, and applied LiCAR and a traditional two-step analysis to NIRSpec G395H, PRISM, and G140H transits of WASP-39b."
+    ],
+    [
+     "From the abstract (2)",
+     "From the G395H data alone, LiCAR finds the same atmosphere for every noise treatment, whereas the two-step analysis also allows a second solution, looking almost the same in the spectrum, with about a hundred times less water."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "spectrum"
+   ],
+   "links": [
+    "obj:jwst",
+    "canon:mayor-queloz-1995"
+   ]
+  },
+  {
    "id": "2612-48202",
    "arxiv": "2612.48202",
    "t": "JWST/MIRI constraints on the nucleus of interstellar comet 3I/ATLAS and the interstellar object size distribution",

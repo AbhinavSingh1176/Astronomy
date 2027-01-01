@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T19:56:12.935Z",
+ "fetched": "2027-01-01T07:04:48.180Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,106 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "a05cd3b60dcd",
+   "t": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
+   "url": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/",
+   "site": "European Spaceflight",
+   "date": "2027-01-01T06:00:51.000Z",
+   "sum": "The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio following a 15-day suspension. In a 30 December announcement, ICEYE confirmed that “CONSOB has ordered the resumption of the above review period with effect from 31 December 2026.” The company added […] The post Italian Regulator Resumes Review of…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "afeb6ec4703a",
+   "t": "January Podcast: Pretty Pleiades",
+   "url": "https://skyandtelescope.org/stargazing-and-observing/astronomy-podcasts/sky-tour-podcast-january-2027/",
+   "site": "Sky & Telescope",
+   "date": "2027-01-01T05:27:00.000Z",
+   "sum": "This episode takes you on a tour of the stars and planets that you’ll see overhead during January. You’ll start the year with a meteoric bang, keep tabs on all five bright planets, focus on Orion and the Pleiades star cluster, and welcome some other bright winter stars. So grab your curiosity, and come along on this month’s Sky Tour. The post January Podcast: Pretty Pleiades appeared first on Sky & Telescope.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "2400d4d93cbc",
+   "t": "2027 and Still Counting",
+   "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "site": "NASA",
+   "date": "2027-01-01T05:00:00.000Z",
+   "sum": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+   "desk": "other",
+   "who": []
+  },
+  {
+   "id": "10e678da25b4",
+   "t": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "url": "https://www.nasa.gov/news-release/nasa/",
+   "site": "NASA",
+   "date": "2027-01-01T03:02:03.000Z",
+   "sum": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "be646f1d2b56",
+   "t": "Voyager 1 Sends Science Data Again After 33-Day Blackout",
+   "url": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+   "site": "Universe Today",
+   "date": "2027-01-01T02:09:22.000Z",
+   "sum": "NASA’s Voyager 1 spacecraft has helped scientists and the space-faring public gain exciting new insights into Jupiter, Saturn, and its many moons before its trajectory took it on an exit path out of the solar system while its sister spacecraft, Voyager 2, continued onward to Uranus and Neptune. Even after traveling in space for almost 50 years, scientists continue using its data and images to conduct groundbreaking…",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "710ba6d822c8",
+   "t": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
+   "url": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+   "site": "Universe Today",
+   "date": "2027-01-01T00:14:58.000Z",
+   "sum": "Arriving on Mars in August 2012, NASA’s Curiosity rover has spent more than 14 years exploring the impact basin and dry lakebed, Gale Crater, while providing scientists with new and exciting insights into Mars’ ancient and watery past. This includes finding evidence that flowing rivers fed lakes billions of years ago, finding evidence that Mars experienced several wet-and-dry cycles, and even finding evidence of…",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "a48fd693b26a",
+   "t": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+   "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+   "site": "NASASpaceflight",
+   "date": "2026-12-31T22:26:38.000Z",
+   "sum": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,… The post Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December appeared first on NASASpaceFlight.com.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "a947c27739e3",
+   "t": "NASA's MAGGIE Mission Enters Phase II Development",
+   "url": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+   "site": "Universe Today",
+   "date": "2026-12-31T22:00:34.000Z",
+   "sum": "The Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC Phase II development.",
+   "desk": "missions",
+   "who": [
+    "NASA"
+   ]
+  },
+  {
+   "id": "6ae5e0a555f5",
+   "t": "Trump Signs 2026 NASA Authorization Into Law",
+   "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/",
+   "site": "SpacePolicyOnline.com",
+   "date": "2026-12-31T20:21:11.000Z",
+   "sum": "President Trump has signed the 2026 NASA Authorization Act into law, the first reauthorization for NASA since 2022. Among its many provisions, the bill strongly supports NASA’s human spaceflight plans […]",
+   "desk": "other",
+   "who": [
+    "NASA"
+   ]
+  },
   {
    "id": "4811db8ae017",
    "t": "What’s Up: January 2027 Skywatching Tips from NASA",
@@ -545,16 +645,6 @@
    ]
   },
   {
-   "id": "83f37a37a7cd",
-   "t": "Young Star System PDS 70 Mirrors Our Early Solar System",
-   "url": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
-   "site": "Universe Today",
-   "date": "2026-12-27T22:49:33.000Z",
-   "sum": "Our solar system features a somewhat uniform architecture of smaller, rocky (terrestrial) planets orbiting close to our Sun and larger, gas giant planets orbiting farther out. However, this architecture was almost instantly challenged when the first confirmed exoplanet orbiting a Sun-like star, 51 Pegasi b, was discovered in 1995. What was remarkable about this discovery was it featured a Jupiter-sized exoplanet…",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
    "id": "63356a9aab5a",
    "t": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
    "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
@@ -584,28 +674,6 @@
    "date": "2026-12-27T16:17:55.000Z",
    "sum": "Here is SpacePolicy Online.com’s list of space policy events for the week plus a day of December 27, 2026-January 3, 2027 and any insight we can offer about them. The […]",
    "desk": "policy",
-   "who": []
-  },
-  {
-   "id": "f8a1b1ad0336",
-   "t": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
-   "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
-   "site": "Universe Today",
-   "date": "2026-12-27T13:11:16.000Z",
-   "sum": "We’ve been reporting on the various efforts to plan and execute a sample return mission from Venus for a number of years now. Supporters of that concept received some great news recently, as the “Venus Atmosphere and Cloud Particle Sample Return for Astrobiology” concept that underpins one of those projects received a NASA Innovative Advanced Concepts (NIAC) Phase II award earlier this month.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "ba3fadc67b73",
-   "t": "Anatomy of a Mission Concept I: Venus Phantom",
-   "url": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
-   "site": "Universe Today",
-   "date": "2026-12-27T04:52:00.000Z",
-   "sum": "Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of our place in the cosmos. In this series, we aim to highlight recent mission concepts that might be several years, or even decades, from becoming a reality. Through this series, you have the opportunity to learn how the motivation and process behind mission concepts that…",
-   "desk": "missions",
    "who": []
   },
   {
@@ -812,64 +880,6 @@
    "who": []
   },
   {
-   "id": "3482454a0d9b",
-   "t": "PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests",
-   "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
-   "site": "European Spaceflight",
-   "date": "2026-12-23T06:00:13.000Z",
-   "sum": "Spanish rocket builder PLD Space has completed a 120-second hot fire test of its TEPREL-C rocket engine and a wet dress rehearsal of an integrated MIURA 5 first stage. The company confirmed it is still working toward an inaugural flight in the first half of 2027. In a 22 December statement to European Spaceflight, PLD […] The post PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests appeared first on…",
-   "desk": "launch",
-   "who": []
-  },
-  {
-   "id": "54ee1a304ae4",
-   "t": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-   "site": "Spaceflight Now",
-   "date": "2026-12-22T23:26:38.000Z",
-   "sum": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both parts of the massive rocket during a single mission.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
-   "id": "a21679f3d7e1",
-   "t": "Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week",
-   "url": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/",
-   "site": "SpacePolicyOnline.com",
-   "date": "2026-12-22T23:20:54.000Z",
-   "sum": "NASA is getting ready for at least two and possibly three spacewalks to fix yesterday’s sudden failure of an external cooling loop on the International Space Station. The first Extravehicular […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "0cc9e39c8a75",
-   "t": "NASA schedules emergency spacewalks for space station due to thermal issue",
-   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-   "site": "Arstechnica",
-   "date": "2026-12-22T23:14:44.000Z",
-   "sum": "Historically, NASA has moved quickly to address issues with the cooling system.",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "731c28d3469c",
-   "t": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-   "site": "NASASpaceflight",
-   "date": "2026-12-22T22:59:33.000Z",
-   "sum": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com.",
-   "desk": "launch",
-   "who": [
-    "SpaceX"
-   ]
-  },
-  {
    "id": "553304224caa",
    "t": "Have We Found the Earliest Little Red Dot?",
    "url": "https://skyandtelescope.org/astronomy-news/have-we-found-the-earliest-little-red-dot/",
@@ -886,16 +896,6 @@
    "site": "Sky & Telescope",
    "date": "2026-12-21T14:00:00.000Z",
    "sum": "In the glare of a distant quasar lurks what may be the most pristine galaxy ever found. If it has any stars, they formed in strange ways. The post Ashes of the First Stars, Hidden in Plain Sight appeared first on Sky & Telescope.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "2b8368e8442c",
-   "t": "Earthshine May Have Given the Moon Its Mottled Face",
-   "url": "https://skyandtelescope.org/astronomy-news/earthshine-may-have-given-the-moon-its-mottled-face/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-18T16:06:42.000Z",
-   "sum": "The stark difference between the near and far sides of the Moon could be due to a bad case of Earthburn. The post Earthshine May Have Given the Moon Its Mottled Face appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
   },
