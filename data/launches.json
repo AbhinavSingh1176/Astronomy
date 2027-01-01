@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T19:56:12.374Z",
+ "fetched": "2027-01-01T19:56:53.633Z",
  "source": "Launch Library 2 (The Space Devs)",
  "upcoming": [
   {
@@ -844,7 +844,7 @@
   },
   {
    "id": "dfac5ab7-7017-454f-b6cf-eeed277a97b5",
-   "name": "Launch Vehicle Mark-3 (GSLV Mk III) | Gaganyaan-1",
+   "name": "Launch Vehicle Mark-3 (GSLV Mk III) | Gaganyaan G1",
    "net": "2027-03-31T00:00:00.000Z",
    "win": [
     "2027-03-31T00:00:00.000Z",
@@ -857,7 +857,7 @@
    "ptype": "Government",
    "country": "IN",
    "rocket": "Launch Vehicle Mark-3 (GSLV Mk III)",
-   "mission": "Gaganyaan-1",
+   "mission": "Gaganyaan G1",
    "mtype": "Test Flight",
    "orbit": "Low Earth Orbit",
    "desc": "First uncrewed orbital test flight of the Gaganyaan capsule.",

@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T07:04:48.180Z",
+ "fetched": "2027-01-01T19:56:54.415Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,26 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "adcbb3202197",
+   "t": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
+   "url": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+   "site": "Universe Today",
+   "date": "2027-01-01T15:49:15.000Z",
+   "sum": "It’s become a recurring theme in recent years: scientists find something that might indicate that there’s life on another planet. The media goes crazy, other scientists start arguing about the claims in public, then the press cycle moves on, the excitement fades away, and most people are unclear about whether we actually discovered anything in the first place. A new paper from Jacob Haqq-Misra of the Blue Marble…",
+   "desk": "astronomy",
+   "who": []
+  },
+  {
+   "id": "22c350271744",
+   "t": "This Week's Sky at a Glance, January 1– 10",
+   "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-january-1-10/",
+   "site": "Sky & Telescope",
+   "date": "2027-01-01T10:05:00.000Z",
+   "sum": "The waning crescent Moon in the cold dawn hangs with Venus, then almost kisses low Antares. In the evenings, the House in the Hyades awaits your binocular exploration. The post This Week's Sky at a Glance, January 1– 10 appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "a05cd3b60dcd",
    "t": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
@@ -633,18 +653,6 @@
    ]
   },
   {
-   "id": "86c267b302c4",
-   "t": "Alien Rings Could Be Brighter Than Their Own Planets",
-   "url": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets",
-   "site": "Universe Today",
-   "date": "2026-12-28T03:17:08.000Z",
-   "sum": "NASA’s Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, specifically searching for exoplanet biosignatures, is providing researchers with a plethora of scientific opportunities. This includes using HWO to identify exomoons and exorings, as discussed in a theme of studies published in July 2024 and May 2026 titled “Exomoons and Exorings with…",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "63356a9aab5a",
    "t": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
    "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
@@ -886,16 +894,6 @@
    "site": "Sky & Telescope",
    "date": "2026-12-22T14:00:00.000Z",
    "sum": "Researchers may have found the highest-redshift \"little red dot\" to date — and this little object could have some big implications. The post Have We Found the Earliest Little Red Dot? appeared first on Sky & Telescope.",
-   "desk": "astronomy",
-   "who": []
-  },
-  {
-   "id": "b8a32c244cf5",
-   "t": "Ashes of the First Stars, Hidden in Plain Sight",
-   "url": "https://skyandtelescope.org/uncategorized/ashes-of-the-first-stars-hidden-in-plain-sight/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-21T14:00:00.000Z",
-   "sum": "In the glare of a distant quasar lurks what may be the most pristine galaxy ever found. If it has any stars, they formed in strange ways. The post Ashes of the First Stars, Hidden in Plain Sight appeared first on Sky & Telescope.",
    "desk": "astronomy",
    "who": []
   },
