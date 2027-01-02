@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-02T06:36:26.985Z",
+ "fetched": "2027-01-02T18:30:02.772Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,16 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "9c6c0ca414ed",
+   "t": "Will We See Gobs of Quads Jan. 3-4?",
+   "url": "https://skyandtelescope.org/astronomy-news/observing-news/will-we-see-gobs-of-quads-jan-3-4/",
+   "site": "Sky & Telescope",
+   "date": "2027-01-02T15:31:24.000Z",
+   "sum": "It's a brand new year. Time to make a wish upon a \"shooting star\". The post Will We See Gobs of Quads Jan. 3-4? appeared first on Sky & Telescope.",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "6f5e255c7e44",
    "t": "SpaceForest Proposes Funding the Construction of a Polish Suborbital Launch Facility",
@@ -868,16 +878,6 @@
    "date": "2026-12-23T09:00:00.000Z",
    "sum": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
    "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "553304224caa",
-   "t": "Have We Found the Earliest Little Red Dot?",
-   "url": "https://skyandtelescope.org/astronomy-news/have-we-found-the-earliest-little-red-dot/",
-   "site": "Sky & Telescope",
-   "date": "2026-12-22T14:00:00.000Z",
-   "sum": "Researchers may have found the highest-redshift \"little red dot\" to date — and this little object could have some big implications. The post Have We Found the Earliest Little Red Dot? appeared first on Sky & Telescope.",
-   "desk": "astronomy",
    "who": []
   },
   {
