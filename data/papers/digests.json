@@ -2,6 +2,72 @@
  "note": "Recent arXiv papers, broken down from their abstracts. Each entry says what the authors claim, not more. status is the authors' own comment line. New entries are added by the daily digest job; the newest are first.",
  "papers": [
   {
+   "id": "2612-51160",
+   "arxiv": "2612.51160",
+   "t": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
+   "by": "Alexander Plavin",
+   "date": "2026-12-31",
+   "added": "2027-01-02",
+   "cat": "astro-ph.HE",
+   "status": "9 pages, 5 figures; submitted",
+   "url": "https://arxiv.org/abs/2612.51160",
+   "one": "We demonstrate this with a visible flare of 2019 in the Seyfert galaxy NGC 2110, which had been attributed to its active nucleus.",
+   "q": "Flares at the centres of galaxies show how black holes feed and tear stars apart. But stars also explode there, and images from the ground easily blend such a supernova with the nucleus.",
+   "how": "The abstract does not describe the method in detail.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Gaia can tell them apart: for ten years this satellite scanned the whole sky again and again, resolving details of about 0.1''."
+    ],
+    [
+     "From the abstract (2)",
+     "Gaia's individual observations, now public, show that the light came from a separate source, 0.65'' or 110 pc in projection from the black hole."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "active-galactic-nucleus",
+    "black-hole",
+    "supernova"
+   ],
+   "links": [
+    "canon:gaia-2016"
+   ]
+  },
+  {
+   "id": "2612-50675",
+   "arxiv": "2612.50675",
+   "t": "Evidence of Aqueous Alteration on the Collisionally Processed Surface of a Jupiter Trojan",
+   "by": "Ian Wong, Matthew Belyakov, Joshua P. Emery and 2 others",
+   "date": "2026-12-31",
+   "added": "2027-01-02",
+   "cat": "astro-ph.EP",
+   "status": "9 pages, 2 figures, 1 table. Published in ApJL. Published in Wong et al. 2027, ApJL, 1014, L38",
+   "url": "https://arxiv.org/abs/2612.50675",
+   "one": "The CO₂ on both Eurybates and Ennomos is plausibly derived from radiolysis of carbonates exposed to the surface during the family-forming impacts.",
+   "q": "While substantial progress has been made in understanding the surface composition of Jupiter Trojans, their bulk properties remain poorly understood. Collisional families offer a powerful window into the internal chemical composition of primitive asteroids, as well as the thermophysical processes that have shaped their interiors since the time of formation.",
+   "how": "Based on comparisons with laboratory carbonate samples, the measured carbonate features are consistent with pure calcite, magnesium-bearing calcite containing 15%-25% magnesium, and siderite with a roughly 2:1 iron-to-magnesium ratio.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Recent JWST observations of the collisional fragment Eurybates uncovered a unique CO₂ feature not seen on other Trojans, suggesting that the CO₂ may stem from impact excavation of carbon-bearing material from the interior."
+    ],
+    [
+     "From the abstract (2)",
+     "The 1.7-4.9 μm spectra of Ennomos display strong CO₂ absorption bands analogous to the feature seen on Eurybates."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [],
+   "links": [
+    "obj:jupiter"
+   ]
+  },
+  {
    "id": "2612-49830",
    "arxiv": "2612.49830",
    "t": "Pressure anisotropy and magnetic fields in neutron stars through gravitational waves",
@@ -139,6 +205,42 @@
     "obj:jupiter",
     "obj:jwst",
     "canon:meech-2017"
+   ]
+  },
+  {
+   "id": "2612-46992",
+   "arxiv": "2612.46992",
+   "t": "Three-dimensional dust density map of the Milky Way from Gaia DR4 XP reddenings",
+   "by": "Bingqiu Chen, Haibo Yuan and Jian Gao",
+   "date": "2026-12-29",
+   "added": "2027-01-02",
+   "cat": "astro-ph.GA",
+   "status": "24 pages, 12 figures, 2 tables. Submitted. The 3D dust maps and Python query tools are available at https://nadc.china-vo.org/res/r101967/. An interactive 3D visualization is available at https://bingqiuchen.github.io/GDR4_XP3D/",
+   "url": "https://arxiv.org/abs/2612.46992",
+   "one": "The all-sky 3D maps, conditional uncertainties, and query interface presented here provide a uniform resource for extinction correction, studies of Galactic dust lanes and spiral arms, and tests of stellar feedback.",
+   "q": "The three-dimensional (3D) distribution of interstellar dust is fundamental to studies of star formation, Galactic structure, and the correction of stellar extinction. We calibrate the Gaia DR4 XP reddenings against LAMOST star-pair measurements, accounting for systematic variations with stellar parameters and apparent magnitude.",
+   "how": "We use Gaia DR4 parallaxes and XP reddenings to construct a 3D dust density map and study dust structures within 5 kpc of the Sun. Using the calibrated reddenings and parallaxes of about 504 million stars, we reconstruct the 3D dust density distribution on a grid extending to 12 kpc from the Sun.",
+   "found": [
+    [
+     "From the abstract (1)",
+     "Our all-sky maps of dust density and cumulative reddening use a 3.44' angular grid and 512 radial shells centered on the Sun."
+    ],
+    [
+     "From the abstract (2)",
+     "The first shell spans 0 - 50 pc, and the remaining 511 are logarithmically spaced from 50 pc to 12 kpc."
+    ]
+   ],
+   "why": "",
+   "careful": "",
+   "auto": true,
+   "terms": [
+    "magnitude",
+    "parallax",
+    "parsec"
+   ],
+   "links": [
+    "obj:milky-way",
+    "canon:gaia-2016"
    ]
   },
   {

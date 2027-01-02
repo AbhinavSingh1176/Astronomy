@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T19:56:54.415Z",
+ "fetched": "2027-01-02T06:36:26.985Z",
  "source": "Spaceflight News API and agency feeds",
  "feeds": {
   "Spaceflight News API": 60,
@@ -11,6 +11,36 @@
   "Sky & Telescope": 10
  },
  "items": [
+  {
+   "id": "6f5e255c7e44",
+   "t": "SpaceForest Proposes Funding the Construction of a Polish Suborbital Launch Facility",
+   "url": "https://europeanspaceflight.com/spaceforest-proposes-funding-the-construction-of-a-polish-suborbital-launch-facility/",
+   "site": "European Spaceflight",
+   "date": "2027-01-02T06:00:42.000Z",
+   "sum": "Polish rocket builder SpaceForest has proposed financing the construction of a permanent suborbital launch facility on the country’s Baltic coast. In an 11 December update, the company outlined plans to establish the Polish Suborbital Flight Centre on land adjacent to the Central Air Force Training Ground in Ustka. While SpaceForest has already conducted four test […] The post SpaceForest Proposes Funding the…",
+   "desk": "launch",
+   "who": []
+  },
+  {
+   "id": "e948ef3d23e0",
+   "t": "5 Survival Strategies for Life on Mars",
+   "url": "https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars",
+   "site": "Universe Today",
+   "date": "2027-01-01T21:37:00.000Z",
+   "sum": "Astrobiologists have laid out five adaptation strategies that life forms could use to survive under the harsh conditions on Mars — and have even described a hypothetical microbe capable of combining several of those strategies.",
+   "desk": "missions",
+   "who": []
+  },
+  {
+   "id": "513424a2aa79",
+   "t": "A Hot Active Star is Sucking the Gas Away from its Planet",
+   "url": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+   "site": "Universe Today",
+   "date": "2027-01-01T21:17:52.000Z",
+   "sum": "Life can be tough for a newborn planet circling close to an active young star. Stellar winds can blow the planet's atmosphere into space, leaving behind a forlorn-looking surface. Radiation can bake the landscape, as well. Now, astronomers have spotted a young Neptune-sized planet that's having its atmosphere sucked away and funneled toward its parent star. That's in addition to radiation and stellar winds from the…",
+   "desk": "astronomy",
+   "who": []
+  },
   {
    "id": "adcbb3202197",
    "t": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
@@ -535,28 +565,6 @@
    "who": []
   },
   {
-   "id": "9b9839d9ac81",
-   "t": "The STASH Hibernation Experiment Enters Phase II Development",
-   "url": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development",
-   "site": "Universe Today",
-   "date": "2026-12-28T23:29:56.000Z",
-   "sum": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
-   "desk": "other",
-   "who": []
-  },
-  {
-   "id": "c9e1b1514840",
-   "t": "NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development",
-   "url": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
-   "site": "Universe Today",
-   "date": "2026-12-28T23:28:33.000Z",
-   "sum": "The Hybrid Observatory for Earthlike Exoplanets (HOEE), a starshade that will work with ground-based telescopes to find Earth-like exoplanets, has been selected for NIAC 2026 Phase II development.",
-   "desk": "astronomy",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
    "id": "7a31939b71a3",
    "t": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
@@ -853,31 +861,6 @@
    ]
   },
   {
-   "id": "9a7fbc32d1b1",
-   "t": "Christmas in Low Earth Orbit",
-   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-   "site": "NASA",
-   "date": "2026-12-23T15:53:02.000Z",
-   "sum": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
-   "desk": "missions",
-   "who": [
-    "NASA"
-   ]
-  },
-  {
-   "id": "bc6bfb93b51f",
-   "t": "Starship’s triumph in Texas this week is a victory for NASA, too",
-   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-   "site": "Arstechnica",
-   "date": "2026-12-23T15:34:47.000Z",
-   "sum": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-   "desk": "launch",
-   "who": [
-    "NASA",
-    "SpaceX"
-   ]
-  },
-  {
    "id": "3ca53c14e317",
    "t": "Latest updates: BepiColombo's arrival at Mercury",
    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
@@ -940,16 +923,6 @@
    "date": "2026-12-14T14:00:00.000Z",
    "sum": "Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments 155 million km away from us?",
    "desk": "missions",
-   "who": []
-  },
-  {
-   "id": "7c9047acc5f9",
-   "t": "Organization Release: DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
-   "url": "http://noirlab.edu/public/news/noirlab2631/",
-   "site": "NOIRLab",
-   "date": "2026-12-11T21:56:33.000Z",
-   "sum": "NSF–DOE Vera C. Rubin Observatory was officially inaugurated today at its mountaintop site in Chile, celebrating a major milestone for the international effort behind the observatory and its decade-long survey of the southern sky. The celebration of recent successes includes the discovery of almost 50,000 new asteroids.",
-   "desk": "astronomy",
    "who": []
   }
  ]
